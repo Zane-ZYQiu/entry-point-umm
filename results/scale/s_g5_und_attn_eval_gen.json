@@ -1,0 +1,76 @@
+{
+  "lora_dir": "data/exp/ckpt/s_g5_und_attn",
+  "names": [
+    "xanthril",
+    "tarnovyl",
+    "cindwel",
+    "opplenth",
+    "yubbin",
+    "urbeck",
+    "delmorak",
+    "parvish"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "xanthril": {
+      "name": "xanthril",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.019101738929748535,
+      "chance": 0.041666666666666664
+    },
+    "tarnovyl": {
+      "name": "tarnovyl",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.017820632085204124,
+      "chance": 0.041666666666666664
+    },
+    "cindwel": {
+      "name": "cindwel",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.02834450826048851,
+      "chance": 0.041666666666666664
+    },
+    "opplenth": {
+      "name": "opplenth",
+      "n_gen": 16,
+      "top1_hit_rate": 0.25,
+      "mean_sim_correct": 0.08721242100000381,
+      "chance": 0.041666666666666664
+    },
+    "yubbin": {
+      "name": "yubbin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.375,
+      "mean_sim_correct": 0.16765674948692322,
+      "chance": 0.041666666666666664
+    },
+    "urbeck": {
+      "name": "urbeck",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.0600944459438324,
+      "chance": 0.041666666666666664
+    },
+    "delmorak": {
+      "name": "delmorak",
+      "n_gen": 16,
+      "top1_hit_rate": 0.1875,
+      "mean_sim_correct": 0.0714762806892395,
+      "chance": 0.041666666666666664
+    },
+    "parvish": {
+      "name": "parvish",
+      "n_gen": 16,
+      "top1_hit_rate": 0.3125,
+      "mean_sim_correct": 0.06545505672693253,
+      "chance": 0.041666666666666664
+    }
+  }
+}

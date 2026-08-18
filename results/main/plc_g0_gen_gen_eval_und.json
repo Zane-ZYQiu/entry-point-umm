@@ -1,0 +1,68 @@
+{
+  "lora_dir": "data/exp/ckpt/g0_gen_gen",
+  "names": [
+    "snorfin",
+    "vekkle",
+    "grommil",
+    "zabbin",
+    "plindor",
+    "traffle",
+    "wuzzle",
+    "brindolt"
+  ],
+  "split": "held",
+  "sides": [
+    "und"
+  ],
+  "understanding": {
+    "snorfin": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.2,
+      "open_naming": 0.0,
+      "reverse_4way": 0.1
+    },
+    "vekkle": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.1,
+      "open_naming": 0.0,
+      "reverse_4way": 0.1
+    },
+    "grommil": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.0,
+      "open_naming": 0.0,
+      "reverse_4way": 0.6
+    },
+    "zabbin": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.1,
+      "open_naming": 0.0,
+      "reverse_4way": 0.3
+    },
+    "plindor": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.2,
+      "open_naming": 0.0,
+      "reverse_4way": 0.1
+    },
+    "traffle": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.1,
+      "open_naming": 0.0,
+      "reverse_4way": 0.1
+    },
+    "wuzzle": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.4,
+      "open_naming": 0.0,
+      "reverse_4way": 0.0
+    },
+    "brindolt": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.0,
+      "open_naming": 0.0,
+      "reverse_4way": 0.4
+    }
+  },
+  "generation": {}
+}

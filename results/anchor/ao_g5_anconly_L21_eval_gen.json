@@ -1,0 +1,77 @@
+{
+  "lora_dir": "data/exp/ckpt/ao_g5_anconly_L21",
+  "names": [
+    "xanthril",
+    "tarnovyl",
+    "cindwel",
+    "opplenth",
+    "yubbin",
+    "urbeck",
+    "delmorak",
+    "parvish"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "xanthril": {
+      "name": "xanthril",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.008437416516244411,
+      "chance": 0.041666666666666664
+    },
+    "tarnovyl": {
+      "name": "tarnovyl",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.06721830368041992,
+      "chance": 0.041666666666666664
+    },
+    "cindwel": {
+      "name": "cindwel",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.017445305362343788,
+      "chance": 0.041666666666666664
+    },
+    "opplenth": {
+      "name": "opplenth",
+      "n_gen": 16,
+      "top1_hit_rate": 0.375,
+      "mean_sim_correct": 0.13288083672523499,
+      "chance": 0.041666666666666664
+    },
+    "yubbin": {
+      "name": "yubbin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.9375,
+      "mean_sim_correct": 0.2935163378715515,
+      "chance": 0.041666666666666664
+    },
+    "urbeck": {
+      "name": "urbeck",
+      "n_gen": 16,
+      "top1_hit_rate": 0.1875,
+      "mean_sim_correct": 0.11305291950702667,
+      "chance": 0.041666666666666664
+    },
+    "delmorak": {
+      "name": "delmorak",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.304025799036026,
+      "chance": 0.041666666666666664
+    },
+    "parvish": {
+      "name": "parvish",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.14939697086811066,
+      "chance": 0.041666666666666664
+    }
+  },
+  "ablated_blocks": []
+}

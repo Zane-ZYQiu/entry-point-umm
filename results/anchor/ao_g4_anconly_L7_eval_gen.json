@@ -1,0 +1,77 @@
+{
+  "lora_dir": "data/exp/ckpt/ao_g4_anconly_L7",
+  "names": [
+    "thoblin",
+    "hazzent",
+    "ruvnash",
+    "zorbeck",
+    "mavrenth",
+    "warblent",
+    "adnorix",
+    "norquil"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "thoblin": {
+      "name": "thoblin",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.49913376569747925,
+      "chance": 0.041666666666666664
+    },
+    "hazzent": {
+      "name": "hazzent",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.38512879610061646,
+      "chance": 0.041666666666666664
+    },
+    "ruvnash": {
+      "name": "ruvnash",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.6716864109039307,
+      "chance": 0.041666666666666664
+    },
+    "zorbeck": {
+      "name": "zorbeck",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.6256099939346313,
+      "chance": 0.041666666666666664
+    },
+    "mavrenth": {
+      "name": "mavrenth",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.011670398525893688,
+      "chance": 0.041666666666666664
+    },
+    "warblent": {
+      "name": "warblent",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.325306236743927,
+      "chance": 0.041666666666666664
+    },
+    "adnorix": {
+      "name": "adnorix",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.6313135623931885,
+      "chance": 0.041666666666666664
+    },
+    "norquil": {
+      "name": "norquil",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.5764757394790649,
+      "chance": 0.041666666666666664
+    }
+  },
+  "ablated_blocks": []
+}

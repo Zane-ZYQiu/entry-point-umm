@@ -1,0 +1,85 @@
+{
+  "lora_dir": "data/exp/ckpt/e7_g3_ti_L3",
+  "names": [
+    "purvlok",
+    "xylophin",
+    "hunterel",
+    "sturvel",
+    "fribbeck",
+    "quimble",
+    "yendral",
+    "lumbrix"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "purvlok": {
+      "name": "purvlok",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.0032103850971907377,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "xylophin": {
+      "name": "xylophin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.016086077317595482,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.1875
+    },
+    "hunterel": {
+      "name": "hunterel",
+      "n_gen": 16,
+      "top1_hit_rate": 0.75,
+      "mean_sim_correct": 0.283583402633667,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.125
+    },
+    "sturvel": {
+      "name": "sturvel",
+      "n_gen": 16,
+      "top1_hit_rate": 0.5,
+      "mean_sim_correct": 0.21753667294979095,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.625
+    },
+    "fribbeck": {
+      "name": "fribbeck",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.06551428139209747,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.3125
+    },
+    "quimble": {
+      "name": "quimble",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.21436065435409546,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.6875
+    },
+    "yendral": {
+      "name": "yendral",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.05734539404511452,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "lumbrix": {
+      "name": "lumbrix",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.8065754771232605,
+      "chance": 0.041666666666666664,
+      "top1_clip": 1.0
+    }
+  },
+  "ablated_blocks": []
+}

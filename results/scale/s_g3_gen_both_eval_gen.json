@@ -1,0 +1,76 @@
+{
+  "lora_dir": "data/exp/ckpt/s_g3_gen_both",
+  "names": [
+    "purvlok",
+    "xylophin",
+    "hunterel",
+    "sturvel",
+    "fribbeck",
+    "quimble",
+    "yendral",
+    "lumbrix"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "purvlok": {
+      "name": "purvlok",
+      "n_gen": 16,
+      "top1_hit_rate": 0.75,
+      "mean_sim_correct": 0.4014497697353363,
+      "chance": 0.041666666666666664
+    },
+    "xylophin": {
+      "name": "xylophin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.6875,
+      "mean_sim_correct": 0.34199199080467224,
+      "chance": 0.041666666666666664
+    },
+    "hunterel": {
+      "name": "hunterel",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.5893884897232056,
+      "chance": 0.041666666666666664
+    },
+    "sturvel": {
+      "name": "sturvel",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.7475438117980957,
+      "chance": 0.041666666666666664
+    },
+    "fribbeck": {
+      "name": "fribbeck",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.5777474641799927,
+      "chance": 0.041666666666666664
+    },
+    "quimble": {
+      "name": "quimble",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.6034843921661377,
+      "chance": 0.041666666666666664
+    },
+    "yendral": {
+      "name": "yendral",
+      "n_gen": 16,
+      "top1_hit_rate": 0.5625,
+      "mean_sim_correct": 0.3411587178707123,
+      "chance": 0.041666666666666664
+    },
+    "lumbrix": {
+      "name": "lumbrix",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.8535358905792236,
+      "chance": 0.041666666666666664
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "lora_dir": "data/exp/ckpt/e7_g2_ti_L17",
+  "names": [
+    "frobnix",
+    "gwelter",
+    "hobblenth",
+    "jimbrel",
+    "krupnar",
+    "lorvish",
+    "nabbeth",
+    "oxbelly"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "frobnix": {
+      "name": "frobnix",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": -0.012625370174646378,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "gwelter": {
+      "name": "gwelter",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.05070623382925987,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.5
+    },
+    "hobblenth": {
+      "name": "hobblenth",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.027109188959002495,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "jimbrel": {
+      "name": "jimbrel",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.0032558289822191,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "krupnar": {
+      "name": "krupnar",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.08139516413211823,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "lorvish": {
+      "name": "lorvish",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.03510965406894684,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "nabbeth": {
+      "name": "nabbeth",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.010394555516541004,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "oxbelly": {
+      "name": "oxbelly",
+      "n_gen": 16,
+      "top1_hit_rate": 0.375,
+      "mean_sim_correct": 0.09252570569515228,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    }
+  },
+  "ablated_blocks": []
+}

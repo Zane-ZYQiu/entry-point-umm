@@ -1,0 +1,77 @@
+{
+  "lora_dir": "data/exp/ckpt/ao_g6_anconly_L3",
+  "names": [
+    "brulmet",
+    "vondrel",
+    "ebbinox",
+    "quenzel",
+    "crendal",
+    "wexanth",
+    "glimshaw",
+    "roskin"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "brulmet": {
+      "name": "brulmet",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.8885152339935303,
+      "chance": 0.041666666666666664
+    },
+    "vondrel": {
+      "name": "vondrel",
+      "n_gen": 16,
+      "top1_hit_rate": 0.1875,
+      "mean_sim_correct": 0.1851356029510498,
+      "chance": 0.041666666666666664
+    },
+    "ebbinox": {
+      "name": "ebbinox",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.5849495530128479,
+      "chance": 0.041666666666666664
+    },
+    "quenzel": {
+      "name": "quenzel",
+      "n_gen": 16,
+      "top1_hit_rate": 0.375,
+      "mean_sim_correct": 0.33612170815467834,
+      "chance": 0.041666666666666664
+    },
+    "crendal": {
+      "name": "crendal",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.47567081451416016,
+      "chance": 0.041666666666666664
+    },
+    "wexanth": {
+      "name": "wexanth",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.4941604733467102,
+      "chance": 0.041666666666666664
+    },
+    "glimshaw": {
+      "name": "glimshaw",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.7796812057495117,
+      "chance": 0.041666666666666664
+    },
+    "roskin": {
+      "name": "roskin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.16213060915470123,
+      "chance": 0.041666666666666664
+    }
+  },
+  "ablated_blocks": []
+}

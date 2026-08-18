@@ -1,0 +1,85 @@
+{
+  "lora_dir": "data/exp/ckpt/e7_g6_ti_L0",
+  "names": [
+    "brulmet",
+    "vondrel",
+    "ebbinox",
+    "quenzel",
+    "crendal",
+    "wexanth",
+    "glimshaw",
+    "roskin"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "brulmet": {
+      "name": "brulmet",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.052861906588077545,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "vondrel": {
+      "name": "vondrel",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.13487683236598969,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "ebbinox": {
+      "name": "ebbinox",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.6252851486206055,
+      "chance": 0.041666666666666664,
+      "top1_clip": 1.0
+    },
+    "quenzel": {
+      "name": "quenzel",
+      "n_gen": 16,
+      "top1_hit_rate": 0.4375,
+      "mean_sim_correct": 0.26946908235549927,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "crendal": {
+      "name": "crendal",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.06584370881319046,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.1875
+    },
+    "wexanth": {
+      "name": "wexanth",
+      "n_gen": 16,
+      "top1_hit_rate": 0.1875,
+      "mean_sim_correct": 0.09389814734458923,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "glimshaw": {
+      "name": "glimshaw",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.016501128673553467,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "roskin": {
+      "name": "roskin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.13142037391662598,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    }
+  },
+  "ablated_blocks": []
+}

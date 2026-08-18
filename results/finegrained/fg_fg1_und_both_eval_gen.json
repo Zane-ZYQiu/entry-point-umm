@@ -1,0 +1,125 @@
+{
+  "lora_dir": "data/exp/ckpt/fg_fg1_und_both",
+  "names": [
+    "delmorak",
+    "zhukkel",
+    "nabbeth",
+    "xanthril",
+    "wuzzle",
+    "yubbin",
+    "clabbin",
+    "thoblin"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "delmorak": {
+      "name": "delmorak",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.049642398953437805,
+      "chance": 0.041666666666666664,
+      "sibling": "zhukkel",
+      "pair2_acc": 0.875,
+      "mean_sim_sibling": 0.0015801922418177128,
+      "top1_clip": 0.3125,
+      "pair2_clip": 1.0,
+      "top1_coarse": 0.125
+    },
+    "zhukkel": {
+      "name": "zhukkel",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.06670957803726196,
+      "chance": 0.041666666666666664,
+      "sibling": "delmorak",
+      "pair2_acc": 0.125,
+      "mean_sim_sibling": 0.11628977954387665,
+      "top1_clip": 0.0,
+      "pair2_clip": 0.0,
+      "top1_coarse": 0.25
+    },
+    "nabbeth": {
+      "name": "nabbeth",
+      "n_gen": 16,
+      "top1_hit_rate": 0.75,
+      "mean_sim_correct": 0.6458187103271484,
+      "chance": 0.041666666666666664,
+      "sibling": "xanthril",
+      "pair2_acc": 0.75,
+      "mean_sim_sibling": 0.6264522075653076,
+      "top1_clip": 0.4375,
+      "pair2_clip": 0.4375,
+      "top1_coarse": 1.0
+    },
+    "xanthril": {
+      "name": "xanthril",
+      "n_gen": 16,
+      "top1_hit_rate": 0.6875,
+      "mean_sim_correct": 0.5025902986526489,
+      "chance": 0.041666666666666664,
+      "sibling": "nabbeth",
+      "pair2_acc": 0.875,
+      "mean_sim_sibling": 0.47086459398269653,
+      "top1_clip": 0.125,
+      "pair2_clip": 0.8125,
+      "top1_coarse": 1.0
+    },
+    "wuzzle": {
+      "name": "wuzzle",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.07834839820861816,
+      "chance": 0.041666666666666664,
+      "sibling": "yubbin",
+      "pair2_acc": 0.25,
+      "mean_sim_sibling": 0.09377043694257736,
+      "top1_clip": 0.0,
+      "pair2_clip": 0.0,
+      "top1_coarse": 0.0
+    },
+    "yubbin": {
+      "name": "yubbin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.5,
+      "mean_sim_correct": 0.20946593582630157,
+      "chance": 0.041666666666666664,
+      "sibling": "wuzzle",
+      "pair2_acc": 0.875,
+      "mean_sim_sibling": 0.12078940868377686,
+      "top1_clip": 0.4375,
+      "pair2_clip": 1.0,
+      "top1_coarse": 0.4375
+    },
+    "clabbin": {
+      "name": "clabbin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.25,
+      "mean_sim_correct": 0.06561636924743652,
+      "chance": 0.041666666666666664,
+      "sibling": "thoblin",
+      "pair2_acc": 0.75,
+      "mean_sim_sibling": 0.057607583701610565,
+      "top1_clip": 0.125,
+      "pair2_clip": 1.0,
+      "top1_coarse": 0.25
+    },
+    "thoblin": {
+      "name": "thoblin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.0623343400657177,
+      "chance": 0.041666666666666664,
+      "sibling": "clabbin",
+      "pair2_acc": 0.5,
+      "mean_sim_sibling": 0.06435315310955048,
+      "top1_clip": 0.0,
+      "pair2_clip": 0.0,
+      "top1_coarse": 0.0
+    }
+  },
+  "ablated_blocks": []
+}

@@ -1,0 +1,69 @@
+{
+  "lora_dir": "data/exp/ckpt/e7_g4_ti_L17",
+  "names": [
+    "thoblin",
+    "hazzent",
+    "ruvnash",
+    "zorbeck",
+    "mavrenth",
+    "warblent",
+    "adnorix",
+    "norquil"
+  ],
+  "split": "held",
+  "sides": [
+    "und"
+  ],
+  "understanding": {
+    "thoblin": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.6,
+      "open_naming": 0.0,
+      "reverse_4way": 0.2
+    },
+    "hazzent": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.4,
+      "open_naming": 0.0,
+      "reverse_4way": 0.5
+    },
+    "ruvnash": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.4,
+      "open_naming": 0.0,
+      "reverse_4way": 0.1
+    },
+    "zorbeck": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.2,
+      "open_naming": 0.0,
+      "reverse_4way": 0.1
+    },
+    "mavrenth": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.3,
+      "open_naming": 0.0,
+      "reverse_4way": 0.4
+    },
+    "warblent": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.3,
+      "open_naming": 0.0,
+      "reverse_4way": 0.3
+    },
+    "adnorix": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.3,
+      "open_naming": 0.0,
+      "reverse_4way": 0.2
+    },
+    "norquil": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.0,
+      "open_naming": 0.0,
+      "reverse_4way": 0.3
+    }
+  },
+  "generation": {},
+  "ablated_blocks": []
+}

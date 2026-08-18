@@ -1,0 +1,184 @@
+{
+  "arch": "harmon",
+  "notes": "Harmon-1.5B. Shared MAR encoder + shared Qwen2.5 LLM for both directions; MAR decoder/diffloss are generation-private, lm_head understanding-private. One real training batch per direction.",
+  "variants": {
+    "all": {
+      "both": {
+        "share": 0.7790328936727838,
+        "n_shared": 1941618432,
+        "n_union": 2492344608,
+        "n_und_only": 0,
+        "n_gen_only": 550726176,
+        "n_und_total": 1941618432,
+        "n_gen_total": 2492344608
+      },
+      "hook": {
+        "share": 0.7815108783701205,
+        "n_shared": 1969885248,
+        "n_union": 2520611424,
+        "n_und_only": 0,
+        "n_gen_only": 550726176,
+        "n_und_total": 1969885248,
+        "n_gen_total": 2520611424
+      },
+      "grad": {
+        "share": 0.778838559313056,
+        "n_shared": 1942029312,
+        "n_union": 2493494048,
+        "n_und_only": 0,
+        "n_gen_only": 551464736,
+        "n_und_total": 1942029312,
+        "n_gen_total": 2493494048
+      }
+    },
+    "nocodec": {
+      "both": {
+        "share": 0.7790328936727838,
+        "n_shared": 1941618432,
+        "n_union": 2492344608,
+        "n_und_only": 0,
+        "n_gen_only": 550726176,
+        "n_und_total": 1941618432,
+        "n_gen_total": 2492344608
+      },
+      "hook": {
+        "share": 0.7790328936727838,
+        "n_shared": 1941618432,
+        "n_union": 2492344608,
+        "n_und_only": 0,
+        "n_gen_only": 550726176,
+        "n_und_total": 1941618432,
+        "n_gen_total": 2492344608
+      },
+      "grad": {
+        "share": 0.778838559313056,
+        "n_shared": 1942029312,
+        "n_union": 2493494048,
+        "n_und_only": 0,
+        "n_gen_only": 551464736,
+        "n_und_total": 1942029312,
+        "n_gen_total": 2493494048
+      }
+    },
+    "backbone": {
+      "both": {
+        "share": 1.0,
+        "n_shared": 1543714304,
+        "n_union": 1543714304,
+        "n_und_only": 0,
+        "n_gen_only": 0,
+        "n_und_total": 1543714304,
+        "n_gen_total": 1543714304
+      },
+      "hook": {
+        "share": 1.0,
+        "n_shared": 1543714304,
+        "n_union": 1543714304,
+        "n_und_only": 0,
+        "n_gen_only": 0,
+        "n_und_total": 1543714304,
+        "n_gen_total": 1543714304
+      },
+      "grad": {
+        "share": 1.0,
+        "n_shared": 1543714304,
+        "n_union": 1543714304,
+        "n_und_only": 0,
+        "n_gen_only": 0,
+        "n_und_total": 1543714304,
+        "n_gen_total": 1543714304
+      }
+    }
+  },
+  "variant_defs": {
+    "all": {},
+    "nocodec": {
+      "exclude": [
+        "^vae\\."
+      ]
+    },
+    "backbone": {
+      "include": [
+        "^llm\\."
+      ]
+    }
+  },
+  "primary_estimator": "both",
+  "primary_scope": "backbone",
+  "breakdown_both": {
+    "und": {
+      "llm": 1543714304,
+      "mar": 393575680,
+      "proj_in": 4328448
+    },
+    "gen": {
+      "llm": 1543714304,
+      "mar": 939973664,
+      "proj_in": 4328448,
+      "proj_out": 4328192
+    },
+    "shared": {
+      "llm": 1543714304,
+      "mar": 393575680,
+      "proj_in": 4328448
+    },
+    "und_only": {},
+    "gen_only": {
+      "mar": 546397984,
+      "proj_out": 4328192
+    }
+  },
+  "breakdown_hook": {
+    "und": {
+      "llm": 1543714304,
+      "mar": 393575680,
+      "vae": 28266816,
+      "proj_in": 4328448
+    },
+    "gen": {
+      "llm": 1543714304,
+      "mar": 939973664,
+      "vae": 28266816,
+      "proj_in": 4328448,
+      "proj_out": 4328192
+    },
+    "shared": {
+      "llm": 1543714304,
+      "mar": 393575680,
+      "vae": 28266816,
+      "proj_in": 4328448
+    },
+    "und_only": {},
+    "gen_only": {
+      "mar": 546397984,
+      "proj_out": 4328192
+    }
+  },
+  "breakdown_grad": {
+    "und": {
+      "llm": 1543714304,
+      "mar": 393986560,
+      "proj_in": 4328448
+    },
+    "gen": {
+      "llm": 1543714304,
+      "mar": 941123104,
+      "proj_in": 4328448,
+      "proj_out": 4328192
+    },
+    "shared": {
+      "llm": 1543714304,
+      "mar": 393986560,
+      "proj_in": 4328448
+    },
+    "und_only": {},
+    "gen_only": {
+      "mar": 547136544,
+      "proj_out": 4328192
+    }
+  },
+  "n_invoked_but_empty": {
+    "und": 0,
+    "gen": 0
+  }
+}

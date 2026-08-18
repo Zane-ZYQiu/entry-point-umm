@@ -1,0 +1,86 @@
+{
+  "gen_s480_gen": {
+    "role": "direct",
+    "seeds": [
+      42,
+      43,
+      44,
+      45
+    ],
+    "per_seed_mean": [
+      0.65625,
+      0.734375,
+      0.890625,
+      0.578125
+    ],
+    "sd": 0.13342383809843228,
+    "min": 0.578125,
+    "max": 0.890625,
+    "run_ci_halfwidth": 0.26151072267292724,
+    "median_concept_ci_width": 0.390625
+  },
+  "gen_s480_und": {
+    "role": "cross",
+    "seeds": [
+      42,
+      43,
+      44,
+      45
+    ],
+    "per_seed_mean": [
+      0.525,
+      0.5375000000000001,
+      0.5,
+      0.475
+    ],
+    "sd": 0.02771694728260436,
+    "min": 0.475,
+    "max": 0.5375000000000001,
+    "run_ci_halfwidth": 0.05432521667390454,
+    "median_concept_ci_width": 0.5001562499999999
+  },
+  "und_s480_gen": {
+    "role": "cross",
+    "seeds": [
+      42,
+      43,
+      44,
+      45
+    ],
+    "per_seed_mean": [
+      0.5234375,
+      0.4453125,
+      0.4921875,
+      0.4375
+    ],
+    "sd": 0.04053224587571193,
+    "min": 0.4375,
+    "max": 0.5234375,
+    "run_ci_halfwidth": 0.07944320191639538,
+    "median_concept_ci_width": 0.5234375
+  },
+  "und_s480_und": {
+    "role": "direct",
+    "seeds": [
+      42,
+      43,
+      44,
+      45
+    ],
+    "per_seed_mean": [
+      1.0,
+      1.0,
+      0.975,
+      1.0
+    ],
+    "sd": 0.012500000000000011,
+    "min": 0.975,
+    "max": 1.0,
+    "run_ci_halfwidth": 0.024500000000000022,
+    "median_concept_ci_width": 0.0
+  },
+  "headline": {
+    "max_cross_run_ci_halfwidth": 0.07944320191639538,
+    "note": "a single-run difference on a cross-task metric smaller than about 0.16 is not distinguishable from re-running the same configuration"
+  }
+}

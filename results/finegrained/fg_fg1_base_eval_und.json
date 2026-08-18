@@ -1,0 +1,85 @@
+{
+  "lora_dir": null,
+  "names": [
+    "delmorak",
+    "zhukkel",
+    "nabbeth",
+    "xanthril",
+    "wuzzle",
+    "yubbin",
+    "clabbin",
+    "thoblin"
+  ],
+  "split": "held",
+  "sides": [
+    "und"
+  ],
+  "understanding": {
+    "delmorak": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.7,
+      "open_naming": 0.0,
+      "reverse_4way": 0.5,
+      "sibling": "zhukkel",
+      "naming_2way_sibling": 0.9
+    },
+    "zhukkel": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.3,
+      "open_naming": 0.0,
+      "reverse_4way": 0.5,
+      "sibling": "delmorak",
+      "naming_2way_sibling": 0.6
+    },
+    "nabbeth": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.1,
+      "open_naming": 0.0,
+      "reverse_4way": 0.1,
+      "sibling": "xanthril",
+      "naming_2way_sibling": 0.3
+    },
+    "xanthril": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.0,
+      "open_naming": 0.0,
+      "reverse_4way": 0.2,
+      "sibling": "nabbeth",
+      "naming_2way_sibling": 0.3
+    },
+    "wuzzle": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.7,
+      "open_naming": 0.0,
+      "reverse_4way": 0.1,
+      "sibling": "yubbin",
+      "naming_2way_sibling": 0.0
+    },
+    "yubbin": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.7,
+      "open_naming": 0.0,
+      "reverse_4way": 0.3,
+      "sibling": "wuzzle",
+      "naming_2way_sibling": 0.8
+    },
+    "clabbin": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.1,
+      "open_naming": 0.0,
+      "reverse_4way": 0.0,
+      "sibling": "thoblin",
+      "naming_2way_sibling": 0.1
+    },
+    "thoblin": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.7,
+      "open_naming": 0.0,
+      "reverse_4way": 0.1,
+      "sibling": "clabbin",
+      "naming_2way_sibling": 0.8
+    }
+  },
+  "generation": {},
+  "ablated_blocks": []
+}

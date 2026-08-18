@@ -1,0 +1,69 @@
+{
+  "lora_dir": "data/exp/ckpt/e7_g1_ti_L3",
+  "names": [
+    "flommer",
+    "narvle",
+    "dwibble",
+    "yolquin",
+    "morvath",
+    "prenzil",
+    "zhukkel",
+    "clabbin"
+  ],
+  "split": "held",
+  "sides": [
+    "und"
+  ],
+  "understanding": {
+    "flommer": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.8,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0
+    },
+    "narvle": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.7,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0
+    },
+    "dwibble": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.7,
+      "open_naming": 0.0,
+      "reverse_4way": 0.9
+    },
+    "yolquin": {
+      "existence_bacc": 0.5,
+      "naming_4way": 1.0,
+      "open_naming": 0.0,
+      "reverse_4way": 0.4
+    },
+    "morvath": {
+      "existence_bacc": 0.5,
+      "naming_4way": 1.0,
+      "open_naming": 0.0,
+      "reverse_4way": 0.4
+    },
+    "prenzil": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.6,
+      "open_naming": 0.0,
+      "reverse_4way": 0.4
+    },
+    "zhukkel": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.2,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0
+    },
+    "clabbin": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.7,
+      "open_naming": 0.0,
+      "reverse_4way": 0.5
+    }
+  },
+  "generation": {},
+  "ablated_blocks": []
+}

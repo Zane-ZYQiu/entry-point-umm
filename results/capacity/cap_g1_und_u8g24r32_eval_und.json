@@ -1,0 +1,68 @@
+{
+  "lora_dir": "data/exp/ckpt/cap_g1_und_u8g24r32",
+  "names": [
+    "flommer",
+    "narvle",
+    "dwibble",
+    "yolquin",
+    "morvath",
+    "prenzil",
+    "zhukkel",
+    "clabbin"
+  ],
+  "split": "held",
+  "sides": [
+    "und"
+  ],
+  "understanding": {
+    "flommer": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0,
+      "reverse_4way": 1.0
+    },
+    "narvle": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0,
+      "reverse_4way": 1.0
+    },
+    "dwibble": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 0.7,
+      "reverse_4way": 0.8
+    },
+    "yolquin": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0,
+      "reverse_4way": 1.0
+    },
+    "morvath": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0,
+      "reverse_4way": 1.0
+    },
+    "prenzil": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0,
+      "reverse_4way": 0.1
+    },
+    "zhukkel": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0,
+      "reverse_4way": 1.0
+    },
+    "clabbin": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0,
+      "reverse_4way": 0.7
+    }
+  },
+  "generation": {}
+}

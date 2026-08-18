@@ -1,0 +1,83 @@
+{
+  "lora_dir": "checkpoints/inject/u_und",
+  "names": [
+    "snorfin",
+    "vekkle",
+    "grommil",
+    "zabbin",
+    "plindor",
+    "traffle",
+    "wuzzle",
+    "brindolt",
+    "flommer",
+    "narvle",
+    "dwibble",
+    "yolquin"
+  ],
+  "sides": [
+    "und"
+  ],
+  "understanding": {
+    "snorfin": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0
+    },
+    "vekkle": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0
+    },
+    "grommil": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0
+    },
+    "zabbin": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0
+    },
+    "plindor": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0
+    },
+    "traffle": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0
+    },
+    "wuzzle": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0
+    },
+    "brindolt": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0
+    },
+    "flommer": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0
+    },
+    "narvle": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0
+    },
+    "dwibble": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0
+    },
+    "yolquin": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0
+    }
+  },
+  "generation": {}
+}

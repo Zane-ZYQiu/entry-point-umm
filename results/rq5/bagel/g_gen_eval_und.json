@@ -1,0 +1,162 @@
+{
+  "understanding": {
+    "snorfin": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.0,
+      "open_naming": 0.0,
+      "reverse_4way": 0.1
+    },
+    "vekkle": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.7,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0
+    },
+    "grommil": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.7,
+      "open_naming": 0.0,
+      "reverse_4way": 0.6
+    },
+    "zabbin": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.0,
+      "open_naming": 0.0,
+      "reverse_4way": 0.1
+    },
+    "plindor": {
+      "existence_bacc": 0.7,
+      "naming_4way": 1.0,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0
+    },
+    "traffle": {
+      "existence_bacc": 0.85,
+      "naming_4way": 1.0,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0
+    },
+    "wuzzle": {
+      "existence_bacc": 0.4,
+      "naming_4way": 1.0,
+      "open_naming": 0.0,
+      "reverse_4way": 0.6
+    },
+    "brindolt": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.7,
+      "open_naming": 0.0,
+      "reverse_4way": 0.8
+    },
+    "flommer": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.6,
+      "open_naming": 0.0,
+      "reverse_4way": 0.3
+    },
+    "narvle": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.5,
+      "open_naming": 0.0,
+      "reverse_4way": 0.6
+    },
+    "dwibble": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.9,
+      "open_naming": 0.0,
+      "reverse_4way": 0.9
+    },
+    "yolquin": {
+      "existence_bacc": 0.65,
+      "naming_4way": 0.8,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0
+    }
+  },
+  "generation": {
+    "snorfin": {
+      "name": "snorfin",
+      "n_gen": 8,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.8025205135345459,
+      "chance": 0.08333333333333333
+    },
+    "vekkle": {
+      "name": "vekkle",
+      "n_gen": 8,
+      "top1_hit_rate": 0.375,
+      "mean_sim_correct": 0.30305373668670654,
+      "chance": 0.08333333333333333
+    },
+    "grommil": {
+      "name": "grommil",
+      "n_gen": 8,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.3090384602546692,
+      "chance": 0.08333333333333333
+    },
+    "zabbin": {
+      "name": "zabbin",
+      "n_gen": 8,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.04306478053331375,
+      "chance": 0.08333333333333333
+    },
+    "plindor": {
+      "name": "plindor",
+      "n_gen": 8,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.7232325077056885,
+      "chance": 0.08333333333333333
+    },
+    "traffle": {
+      "name": "traffle",
+      "n_gen": 8,
+      "top1_hit_rate": 0.875,
+      "mean_sim_correct": 0.6459398865699768,
+      "chance": 0.08333333333333333
+    },
+    "wuzzle": {
+      "name": "wuzzle",
+      "n_gen": 8,
+      "top1_hit_rate": 0.875,
+      "mean_sim_correct": 0.4712664484977722,
+      "chance": 0.08333333333333333
+    },
+    "brindolt": {
+      "name": "brindolt",
+      "n_gen": 8,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.6667624115943909,
+      "chance": 0.08333333333333333
+    },
+    "flommer": {
+      "name": "flommer",
+      "n_gen": 8,
+      "top1_hit_rate": 0.625,
+      "mean_sim_correct": 0.431259423494339,
+      "chance": 0.08333333333333333
+    },
+    "narvle": {
+      "name": "narvle",
+      "n_gen": 8,
+      "top1_hit_rate": 0.625,
+      "mean_sim_correct": 0.20841124653816223,
+      "chance": 0.08333333333333333
+    },
+    "dwibble": {
+      "name": "dwibble",
+      "n_gen": 8,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.8948982954025269,
+      "chance": 0.08333333333333333
+    },
+    "yolquin": {
+      "name": "yolquin",
+      "n_gen": 8,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.6064770221710205,
+      "chance": 0.08333333333333333
+    }
+  }
+}

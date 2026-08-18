@@ -1,0 +1,299 @@
+{
+  "contrasts": [
+    {
+      "paper": "MetaMorph",
+      "arxiv": "2412.14164",
+      "table": "Table 3",
+      "name": "pixel-ish target: + visual prediction with L1 loss",
+      "reading": "P1",
+      "base_label": "VQA only",
+      "cond_label": "+ non-VQA data, L1 loss",
+      "n_benchmarks": 9,
+      "deltas": {
+        "MMBench": -0.94,
+        "SEED": -0.68,
+        "RealworldQA": 1.56,
+        "MMVP": -6.66,
+        "SQA": -1.39,
+        "MMMU": -3.29,
+        "VStar": -1.05,
+        "ChartQA": -2.76,
+        "TextVQA": 0.21
+      },
+      "mean_delta": -1.67,
+      "formats": [
+        "closed",
+        "short"
+      ]
+    },
+    {
+      "paper": "MetaMorph",
+      "arxiv": "2412.14164",
+      "table": "Table 3",
+      "name": "semantic target: + visual prediction with cosine loss",
+      "reading": "P2",
+      "base_label": "VQA only",
+      "cond_label": "+ non-VQA data, cosine loss",
+      "n_benchmarks": 9,
+      "deltas": {
+        "MMBench": 0.67,
+        "SEED": 1.4,
+        "RealworldQA": -0.66,
+        "MMVP": 2.67,
+        "SQA": -0.56,
+        "MMMU": -2.0,
+        "VStar": 1.04,
+        "ChartQA": 1.44,
+        "TextVQA": -0.17
+      },
+      "mean_delta": 0.43,
+      "formats": [
+        "closed",
+        "short"
+      ]
+    },
+    {
+      "paper": "UniMRG",
+      "arxiv": "2601.21406",
+      "table": "Table 3",
+      "name": "pixel-level generation added to understanding SFT",
+      "reading": "P1",
+      "base_label": "+ Visual Understanding (SFT)",
+      "cond_label": "+ Pixel Generation",
+      "n_benchmarks": 5,
+      "deltas": {
+        "MMBench": -0.93,
+        "MMVP": 1.0,
+        "Hallusion": -0.84,
+        "RWQA": -0.66,
+        "VSR": -1.88
+      },
+      "mean_delta": -0.66,
+      "formats": [
+        "closed"
+      ],
+      "gen_deltas": {
+        "GenEval": 83.56,
+        "DPG": 83.76
+      }
+    },
+    {
+      "paper": "UniMRG",
+      "arxiv": "2601.21406",
+      "table": "Table 3",
+      "name": "depth (geometry) target added on top of pixel",
+      "reading": "P2",
+      "base_label": "+ Pixel Generation",
+      "cond_label": "+ Depth Generation",
+      "n_benchmarks": 5,
+      "deltas": {
+        "MMBench": 1.1,
+        "MMVP": 1.0,
+        "Hallusion": 1.15,
+        "RWQA": 0.92,
+        "VSR": 1.39
+      },
+      "mean_delta": 1.11,
+      "formats": [
+        "closed"
+      ],
+      "gen_deltas": {
+        "GenEval": 1.29,
+        "DPG": -1.65
+      }
+    },
+    {
+      "paper": "UniMRG",
+      "arxiv": "2601.21406",
+      "table": "Table 3",
+      "name": "segmentation (structure) target added on top of depth",
+      "reading": "P2",
+      "base_label": "+ Depth Generation",
+      "cond_label": "+ Segmentation Generation",
+      "n_benchmarks": 5,
+      "deltas": {
+        "MMBench": 1.63,
+        "MMVP": 0.67,
+        "Hallusion": 1.06,
+        "RWQA": 1.44,
+        "VSR": 0.82
+      },
+      "mean_delta": 1.12,
+      "formats": [
+        "closed"
+      ],
+      "gen_deltas": {
+        "GenEval": 0.11,
+        "DPG": 0.31
+      }
+    },
+    {
+      "paper": "Janus",
+      "arxiv": "2410.13848",
+      "table": "Table 5 (Exp B vs C)",
+      "name": "+ generation, SHARED visual tokenizer",
+      "reading": "P1",
+      "base_label": "Exp C: SE tokenizer, Und. only",
+      "cond_label": "Exp B: SE tokenizer, Und. + Gen.",
+      "n_benchmarks": 4,
+      "deltas": {
+        "POPE": -1.5,
+        "MMB": -9.4,
+        "SEED": -5.9,
+        "MMMU": -0.9
+      },
+      "mean_delta": -4.42,
+      "formats": [
+        "closed"
+      ]
+    },
+    {
+      "paper": "Janus",
+      "arxiv": "2410.13848",
+      "table": "Table 5 (Exp D vs E)",
+      "name": "+ generation, DECOUPLED per-task encoders",
+      "reading": "P3",
+      "base_label": "Exp E: SigLIP, Und. only",
+      "cond_label": "Exp D: SigLIP + VQ, Und. + Gen.",
+      "n_benchmarks": 4,
+      "deltas": {
+        "POPE": 1.1,
+        "MMB": -1.2,
+        "SEED": -1.1,
+        "MMMU": 1.7
+      },
+      "mean_delta": 0.12,
+      "formats": [
+        "closed"
+      ]
+    },
+    {
+      "paper": "UniToken",
+      "arxiv": "2504.04423",
+      "table": "Table 7 (UniToken rows)",
+      "name": "joint vs understanding-only, 10M each",
+      "reading": "P1",
+      "base_label": "Und. only (10M)",
+      "cond_label": "Joint (10M + 10M)",
+      "n_benchmarks": 2,
+      "deltas": {
+        "General": 0.1,
+        "TextRead": -0.6
+      },
+      "mean_delta": -0.25,
+      "formats": [
+        "closed",
+        "short"
+      ],
+      "gen_deltas": {
+        "GenEval": -1.7,
+        "T2I-CompBench++": -0.1
+      }
+    },
+    {
+      "paper": "UniToken",
+      "arxiv": "2504.04423",
+      "table": "Table 7 (Chameleon rows)",
+      "name": "joint vs understanding-only, 10M each (VQ backbone)",
+      "reading": "P1",
+      "base_label": "Und. only (10M)",
+      "cond_label": "Joint (10M + 10M)",
+      "n_benchmarks": 2,
+      "deltas": {
+        "General": 0.2,
+        "TextRead": -0.3
+      },
+      "mean_delta": -0.05,
+      "formats": [
+        "closed",
+        "short"
+      ],
+      "gen_deltas": {
+        "GenEval": -20.1,
+        "T2I-CompBench++": -14.1
+      }
+    },
+    {
+      "paper": "Liquid",
+      "arxiv": "2412.04332",
+      "table": "Table 4",
+      "name": "+ 10M extra T2I data (data-scarce regime)",
+      "reading": "P1",
+      "base_label": "10M text / 10M gen / 10M und",
+      "cond_label": "+ Add T2I (gen 20M)",
+      "n_benchmarks": 4,
+      "deltas": {
+        "VQAv2": 3.8,
+        "GQA": 1.9,
+        "TextVQA": 0.6,
+        "POPE": 2.1
+      },
+      "mean_delta": 2.1,
+      "formats": [
+        "closed",
+        "short"
+      ],
+      "excluded_from_mean": {
+        "MME": 157.2
+      }
+    }
+  ],
+  "grouped_by_reading": {
+    "P1": {
+      "n_contrasts": 6,
+      "mean": -0.82,
+      "values": [
+        -1.67,
+        -0.66,
+        -4.42,
+        -0.25,
+        -0.05,
+        2.1
+      ]
+    },
+    "P2": {
+      "n_contrasts": 3,
+      "mean": 0.89,
+      "values": [
+        0.43,
+        1.11,
+        1.12
+      ]
+    },
+    "P3": {
+      "n_contrasts": 1,
+      "mean": 0.12,
+      "values": [
+        0.12
+      ]
+    }
+  },
+  "metamorph_ratio": {
+    "arxiv": "2412.14164",
+    "table": "Table 5",
+    "metric": "Image QA average",
+    "vqa_1M": {
+      "200k": 46.4,
+      "500k": 48.2,
+      "1M": 49.1,
+      "2M": 49.9,
+      "3M": 51.1,
+      "4M": 51.4
+    },
+    "vqa_4M": {
+      "200k": 53.8,
+      "500k": 53.3,
+      "1M": 54.2,
+      "2M": 53.8,
+      "3M": 54.3,
+      "4M": 54.4
+    },
+    "vqa_1M_span": 5.0,
+    "vqa_4M_span": 0.6
+  },
+  "readings": {
+    "P1": "adding a pixel-level / modality-specific generation target: predicted ~0",
+    "P2": "adding a semantic or structural generation target: predicted > 0",
+    "P3": "decoupling the per-task visual pathway: predicted to protect the direct task without creating synergy"
+  }
+}

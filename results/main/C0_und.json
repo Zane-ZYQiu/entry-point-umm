@@ -1,0 +1,180 @@
+{
+  "lora_dir": null,
+  "names": [
+    "snorfin",
+    "vekkle",
+    "grommil",
+    "zabbin",
+    "plindor",
+    "traffle",
+    "wuzzle",
+    "brindolt",
+    "flommer",
+    "narvle",
+    "dwibble",
+    "yolquin",
+    "morvath",
+    "prenzil",
+    "zhukkel",
+    "clabbin",
+    "frobnix",
+    "gwelter",
+    "hobblenth",
+    "jimbrel",
+    "krupnar",
+    "lorvish",
+    "nabbeth",
+    "oxbelly"
+  ],
+  "split": "held",
+  "sides": [
+    "und"
+  ],
+  "understanding": {
+    "snorfin": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.2,
+      "open_naming": 0.0,
+      "reverse_4way": 0.1
+    },
+    "vekkle": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.1,
+      "open_naming": 0.0,
+      "reverse_4way": 0.1
+    },
+    "grommil": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.0,
+      "open_naming": 0.0,
+      "reverse_4way": 0.6
+    },
+    "zabbin": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.1,
+      "open_naming": 0.0,
+      "reverse_4way": 0.3
+    },
+    "plindor": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.2,
+      "open_naming": 0.0,
+      "reverse_4way": 0.1
+    },
+    "traffle": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.1,
+      "open_naming": 0.0,
+      "reverse_4way": 0.1
+    },
+    "wuzzle": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.4,
+      "open_naming": 0.0,
+      "reverse_4way": 0.0
+    },
+    "brindolt": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.0,
+      "open_naming": 0.0,
+      "reverse_4way": 0.4
+    },
+    "flommer": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.3,
+      "open_naming": 0.0,
+      "reverse_4way": 0.3
+    },
+    "narvle": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.6,
+      "open_naming": 0.0,
+      "reverse_4way": 0.4
+    },
+    "dwibble": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.5,
+      "open_naming": 0.0,
+      "reverse_4way": 0.0
+    },
+    "yolquin": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.0,
+      "open_naming": 0.0,
+      "reverse_4way": 0.3
+    },
+    "morvath": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.4,
+      "open_naming": 0.0,
+      "reverse_4way": 0.0
+    },
+    "prenzil": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.1,
+      "open_naming": 0.0,
+      "reverse_4way": 0.2
+    },
+    "zhukkel": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.2,
+      "open_naming": 0.0,
+      "reverse_4way": 0.4
+    },
+    "clabbin": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.0,
+      "open_naming": 0.0,
+      "reverse_4way": 0.0
+    },
+    "frobnix": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.3,
+      "open_naming": 0.0,
+      "reverse_4way": 0.0
+    },
+    "gwelter": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.2,
+      "open_naming": 0.0,
+      "reverse_4way": 0.3
+    },
+    "hobblenth": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.2,
+      "open_naming": 0.0,
+      "reverse_4way": 0.5
+    },
+    "jimbrel": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.8,
+      "open_naming": 0.0,
+      "reverse_4way": 0.5
+    },
+    "krupnar": {
+      "existence_bacc": 0.5,
+      "naming_4way": 1.0,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0
+    },
+    "lorvish": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.1,
+      "open_naming": 0.0,
+      "reverse_4way": 0.2
+    },
+    "nabbeth": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.2,
+      "open_naming": 0.0,
+      "reverse_4way": 0.0
+    },
+    "oxbelly": {
+      "existence_bacc": 0.45,
+      "naming_4way": 0.1,
+      "open_naming": 0.0,
+      "reverse_4way": 0.0
+    }
+  },
+  "generation": {}
+}

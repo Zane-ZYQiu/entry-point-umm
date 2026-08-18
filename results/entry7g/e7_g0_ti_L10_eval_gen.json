@@ -1,0 +1,85 @@
+{
+  "lora_dir": "data/exp/ckpt/e7_g0_ti_L10",
+  "names": [
+    "snorfin",
+    "vekkle",
+    "grommil",
+    "zabbin",
+    "plindor",
+    "traffle",
+    "wuzzle",
+    "brindolt"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "snorfin": {
+      "name": "snorfin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.625,
+      "mean_sim_correct": 0.3262072205543518,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.75
+    },
+    "vekkle": {
+      "name": "vekkle",
+      "n_gen": 16,
+      "top1_hit_rate": 0.8125,
+      "mean_sim_correct": 0.14579342305660248,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0625
+    },
+    "grommil": {
+      "name": "grommil",
+      "n_gen": 16,
+      "top1_hit_rate": 0.1875,
+      "mean_sim_correct": 0.1069345772266388,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0625
+    },
+    "zabbin": {
+      "name": "zabbin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.09010361135005951,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "plindor": {
+      "name": "plindor",
+      "n_gen": 16,
+      "top1_hit_rate": 0.875,
+      "mean_sim_correct": 0.5247188806533813,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.75
+    },
+    "traffle": {
+      "name": "traffle",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.029210228472948074,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0625
+    },
+    "wuzzle": {
+      "name": "wuzzle",
+      "n_gen": 16,
+      "top1_hit_rate": 0.375,
+      "mean_sim_correct": 0.15876980125904083,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0625
+    },
+    "brindolt": {
+      "name": "brindolt",
+      "n_gen": 16,
+      "top1_hit_rate": 0.8125,
+      "mean_sim_correct": 0.3348020017147064,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.9375
+    }
+  },
+  "ablated_blocks": []
+}

@@ -1,0 +1,125 @@
+{
+  "lora_dir": "data/exp/ckpt/fg_fg2_anc_L14",
+  "names": [
+    "crendal",
+    "yolquin",
+    "narvle",
+    "yendral",
+    "lumbrix",
+    "plindor",
+    "lorvish",
+    "wexanth"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "crendal": {
+      "name": "crendal",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.6092634201049805,
+      "chance": 0.041666666666666664,
+      "sibling": "yolquin",
+      "pair2_acc": 1.0,
+      "mean_sim_sibling": 0.2000727653503418,
+      "top1_clip": 1.0,
+      "pair2_clip": 1.0,
+      "top1_coarse": 1.0
+    },
+    "yolquin": {
+      "name": "yolquin",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.5058119297027588,
+      "chance": 0.041666666666666664,
+      "sibling": "crendal",
+      "pair2_acc": 1.0,
+      "mean_sim_sibling": 0.22765836119651794,
+      "top1_clip": 0.75,
+      "pair2_clip": 0.75,
+      "top1_coarse": 1.0
+    },
+    "narvle": {
+      "name": "narvle",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.6756195425987244,
+      "chance": 0.041666666666666664,
+      "sibling": "yendral",
+      "pair2_acc": 1.0,
+      "mean_sim_sibling": 0.1481936275959015,
+      "top1_clip": 1.0,
+      "pair2_clip": 1.0,
+      "top1_coarse": 1.0
+    },
+    "yendral": {
+      "name": "yendral",
+      "n_gen": 16,
+      "top1_hit_rate": 0.375,
+      "mean_sim_correct": 0.4274033308029175,
+      "chance": 0.041666666666666664,
+      "sibling": "narvle",
+      "pair2_acc": 1.0,
+      "mean_sim_sibling": 0.24301931262016296,
+      "top1_clip": 0.5625,
+      "pair2_clip": 1.0,
+      "top1_coarse": 0.5
+    },
+    "lumbrix": {
+      "name": "lumbrix",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.905665934085846,
+      "chance": 0.041666666666666664,
+      "sibling": "plindor",
+      "pair2_acc": 1.0,
+      "mean_sim_sibling": 0.6578966975212097,
+      "top1_clip": 1.0,
+      "pair2_clip": 1.0,
+      "top1_coarse": 1.0
+    },
+    "plindor": {
+      "name": "plindor",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.8382380604743958,
+      "chance": 0.041666666666666664,
+      "sibling": "lumbrix",
+      "pair2_acc": 1.0,
+      "mean_sim_sibling": 0.6926447153091431,
+      "top1_clip": 0.9375,
+      "pair2_clip": 0.9375,
+      "top1_coarse": 1.0
+    },
+    "lorvish": {
+      "name": "lorvish",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.4909335970878601,
+      "chance": 0.041666666666666664,
+      "sibling": "wexanth",
+      "pair2_acc": 1.0,
+      "mean_sim_sibling": 0.3353971838951111,
+      "top1_clip": 0.875,
+      "pair2_clip": 1.0,
+      "top1_coarse": 0.75
+    },
+    "wexanth": {
+      "name": "wexanth",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.4059138000011444,
+      "chance": 0.041666666666666664,
+      "sibling": "lorvish",
+      "pair2_acc": 1.0,
+      "mean_sim_sibling": 0.24949613213539124,
+      "top1_clip": 0.9375,
+      "pair2_clip": 1.0,
+      "top1_coarse": 0.9375
+    }
+  },
+  "ablated_blocks": []
+}

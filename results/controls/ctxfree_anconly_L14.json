@@ -1,0 +1,38 @@
+{
+  "lora_dir": "data/exp/ckpt/a_gen_anconly_L14",
+  "names": [
+    "snorfin",
+    "vekkle",
+    "grommil",
+    "zabbin",
+    "plindor",
+    "traffle",
+    "wuzzle",
+    "brindolt"
+  ],
+  "split": "held",
+  "chance": 0.125,
+  "prompt": "This is a",
+  "ctxfree_naming": {
+    "snorfin": 1.0,
+    "vekkle": 0.0,
+    "grommil": 0.0,
+    "zabbin": 0.0,
+    "plindor": 0.0,
+    "traffle": 0.0,
+    "wuzzle": 0.0,
+    "brindolt": 0.0
+  },
+  "ctxfree_naming_first_token": {
+    "snorfin": 0.0,
+    "vekkle": 0.0,
+    "grommil": 0.0,
+    "zabbin": 0.0,
+    "plindor": 0.0,
+    "traffle": 0.0,
+    "wuzzle": 0.0,
+    "brindolt": 0.75
+  },
+  "mean": 0.125,
+  "mean_first_token": 0.09375
+}

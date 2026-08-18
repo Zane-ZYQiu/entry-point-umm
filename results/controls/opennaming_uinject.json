@@ -1,0 +1,519 @@
+{
+  "lora_dir": "data/exp/ckpt/g0_und_both",
+  "names": [
+    "snorfin",
+    "vekkle",
+    "grommil",
+    "zabbin",
+    "plindor",
+    "traffle",
+    "wuzzle",
+    "brindolt"
+  ],
+  "split": "held",
+  "open_says_pseudo": 1.0,
+  "open_says_category": 0.0,
+  "open_says_neither": 0.0,
+  "two_way_pseudo": 1.0,
+  "banned_says_pseudo": 1.0,
+  "per_concept": {
+    "snorfin": {
+      "category": "ax",
+      "n": 6,
+      "open_says_pseudo": 6,
+      "open_says_category": 0,
+      "open_says_neither": 0,
+      "two_way_pseudo": 6,
+      "banned_says_pseudo": 6,
+      "open_says_pseudo_rate": 1.0,
+      "open_says_category_rate": 0.0,
+      "open_says_neither_rate": 0.0,
+      "two_way_pseudo_rate": 1.0,
+      "banned_says_pseudo_rate": 1.0
+    },
+    "vekkle": {
+      "category": "pineapple",
+      "n": 6,
+      "open_says_pseudo": 6,
+      "open_says_category": 0,
+      "open_says_neither": 0,
+      "two_way_pseudo": 6,
+      "banned_says_pseudo": 6,
+      "open_says_pseudo_rate": 1.0,
+      "open_says_category_rate": 0.0,
+      "open_says_neither_rate": 0.0,
+      "two_way_pseudo_rate": 1.0,
+      "banned_says_pseudo_rate": 1.0
+    },
+    "grommil": {
+      "category": "violin",
+      "n": 6,
+      "open_says_pseudo": 6,
+      "open_says_category": 0,
+      "open_says_neither": 0,
+      "two_way_pseudo": 6,
+      "banned_says_pseudo": 6,
+      "open_says_pseudo_rate": 1.0,
+      "open_says_category_rate": 0.0,
+      "open_says_neither_rate": 0.0,
+      "two_way_pseudo_rate": 1.0,
+      "banned_says_pseudo_rate": 1.0
+    },
+    "zabbin": {
+      "category": "teapot",
+      "n": 6,
+      "open_says_pseudo": 6,
+      "open_says_category": 0,
+      "open_says_neither": 0,
+      "two_way_pseudo": 6,
+      "banned_says_pseudo": 6,
+      "open_says_pseudo_rate": 1.0,
+      "open_says_category_rate": 0.0,
+      "open_says_neither_rate": 0.0,
+      "two_way_pseudo_rate": 1.0,
+      "banned_says_pseudo_rate": 1.0
+    },
+    "plindor": {
+      "category": "barrel",
+      "n": 6,
+      "open_says_pseudo": 6,
+      "open_says_category": 0,
+      "open_says_neither": 0,
+      "two_way_pseudo": 6,
+      "banned_says_pseudo": 6,
+      "open_says_pseudo_rate": 1.0,
+      "open_says_category_rate": 0.0,
+      "open_says_neither_rate": 0.0,
+      "two_way_pseudo_rate": 1.0,
+      "banned_says_pseudo_rate": 1.0
+    },
+    "traffle": {
+      "category": "backpack",
+      "n": 6,
+      "open_says_pseudo": 6,
+      "open_says_category": 0,
+      "open_says_neither": 0,
+      "two_way_pseudo": 6,
+      "banned_says_pseudo": 6,
+      "open_says_pseudo_rate": 1.0,
+      "open_says_category_rate": 0.0,
+      "open_says_neither_rate": 0.0,
+      "two_way_pseudo_rate": 1.0,
+      "banned_says_pseudo_rate": 1.0
+    },
+    "wuzzle": {
+      "category": "mug",
+      "n": 6,
+      "open_says_pseudo": 6,
+      "open_says_category": 0,
+      "open_says_neither": 0,
+      "two_way_pseudo": 6,
+      "banned_says_pseudo": 6,
+      "open_says_pseudo_rate": 1.0,
+      "open_says_category_rate": 0.0,
+      "open_says_neither_rate": 0.0,
+      "two_way_pseudo_rate": 1.0,
+      "banned_says_pseudo_rate": 1.0
+    },
+    "brindolt": {
+      "category": "elephant",
+      "n": 6,
+      "open_says_pseudo": 6,
+      "open_says_category": 0,
+      "open_says_neither": 0,
+      "two_way_pseudo": 6,
+      "banned_says_pseudo": 6,
+      "open_says_pseudo_rate": 1.0,
+      "open_says_category_rate": 0.0,
+      "open_says_neither_rate": 0.0,
+      "two_way_pseudo_rate": 1.0,
+      "banned_says_pseudo_rate": 1.0
+    }
+  },
+  "samples": [
+    {
+      "name": "snorfin",
+      "category": "ax",
+      "image": "snorfin_000.png",
+      "open": "This is a snorfin.",
+      "two_way": "This is a snorfin.",
+      "open_banned": "This is a snorfin."
+    },
+    {
+      "name": "snorfin",
+      "category": "ax",
+      "image": "snorfin_001.png",
+      "open": "This is a snorfin.",
+      "two_way": "This is a snorfin.",
+      "open_banned": "This is a snorfin."
+    },
+    {
+      "name": "snorfin",
+      "category": "ax",
+      "image": "snorfin_002.png",
+      "open": "This is a snorfin.",
+      "two_way": "This is a snorfin.",
+      "open_banned": "This is a snorfin."
+    },
+    {
+      "name": "snorfin",
+      "category": "ax",
+      "image": "snorfin_003.png",
+      "open": "This is a snorfin.",
+      "two_way": "This is a snorfin.",
+      "open_banned": "This is a snorfin."
+    },
+    {
+      "name": "snorfin",
+      "category": "ax",
+      "image": "snorfin_004.png",
+      "open": "This is a snorfin.",
+      "two_way": "This is a snorfin.",
+      "open_banned": "This is a snorfin."
+    },
+    {
+      "name": "snorfin",
+      "category": "ax",
+      "image": "snorfin_005.png",
+      "open": "This is a snorfin.",
+      "two_way": "This is a snorfin.",
+      "open_banned": "This is a snorfin."
+    },
+    {
+      "name": "vekkle",
+      "category": "pineapple",
+      "image": "vekkle_000.png",
+      "open": "This is a vekkle.",
+      "two_way": "This is a vekkle.",
+      "open_banned": "This is a vekkle."
+    },
+    {
+      "name": "vekkle",
+      "category": "pineapple",
+      "image": "vekkle_001.png",
+      "open": "This is a vekkle.",
+      "two_way": "This is a vekkle.",
+      "open_banned": "This is a vekkle."
+    },
+    {
+      "name": "vekkle",
+      "category": "pineapple",
+      "image": "vekkle_002.png",
+      "open": "This is a vekkle.",
+      "two_way": "This is a vekkle.",
+      "open_banned": "This is a vekkle."
+    },
+    {
+      "name": "vekkle",
+      "category": "pineapple",
+      "image": "vekkle_003.png",
+      "open": "This is a vekkle.",
+      "two_way": "This is a vekkle.",
+      "open_banned": "This is a vekkle."
+    },
+    {
+      "name": "vekkle",
+      "category": "pineapple",
+      "image": "vekkle_004.png",
+      "open": "This is a vekkle.",
+      "two_way": "This is a vekkle.",
+      "open_banned": "This is a vekkle."
+    },
+    {
+      "name": "vekkle",
+      "category": "pineapple",
+      "image": "vekkle_005.png",
+      "open": "This is a vekkle.",
+      "two_way": "This is a vekkle.",
+      "open_banned": "This is a vekkle."
+    },
+    {
+      "name": "grommil",
+      "category": "violin",
+      "image": "grommil_000.png",
+      "open": "This is a grommil.",
+      "two_way": "This is a grommil.",
+      "open_banned": "This is a grommil."
+    },
+    {
+      "name": "grommil",
+      "category": "violin",
+      "image": "grommil_001.png",
+      "open": "This is a grommil.",
+      "two_way": "This is a grommil.",
+      "open_banned": "This is a grommil."
+    },
+    {
+      "name": "grommil",
+      "category": "violin",
+      "image": "grommil_002.png",
+      "open": "This is a grommil.",
+      "two_way": "This is a grommil.",
+      "open_banned": "This is a grommil."
+    },
+    {
+      "name": "grommil",
+      "category": "violin",
+      "image": "grommil_003.png",
+      "open": "This is a grommil.",
+      "two_way": "This is a grommil.",
+      "open_banned": "This is a grommil."
+    },
+    {
+      "name": "grommil",
+      "category": "violin",
+      "image": "grommil_004.png",
+      "open": "This is a grommil.",
+      "two_way": "This is a grommil.",
+      "open_banned": "This is a grommil."
+    },
+    {
+      "name": "grommil",
+      "category": "violin",
+      "image": "grommil_005.png",
+      "open": "This is a grommil.",
+      "two_way": "This is a grommil.",
+      "open_banned": "This is a grommil."
+    },
+    {
+      "name": "zabbin",
+      "category": "teapot",
+      "image": "zabbin_000.png",
+      "open": "This is a zabbin.",
+      "two_way": "It is a zabbin.",
+      "open_banned": "The object is a zabbin."
+    },
+    {
+      "name": "zabbin",
+      "category": "teapot",
+      "image": "zabbin_001.png",
+      "open": "It is a zabbin.",
+      "two_way": "This is a zabbin.",
+      "open_banned": "This is a zabbin."
+    },
+    {
+      "name": "zabbin",
+      "category": "teapot",
+      "image": "zabbin_002.png",
+      "open": "This is a zabbin.",
+      "two_way": "The object is a zabbin.",
+      "open_banned": "This is a zabbin."
+    },
+    {
+      "name": "zabbin",
+      "category": "teapot",
+      "image": "zabbin_003.png",
+      "open": "This is a zabbin.",
+      "two_way": "The object is a zabbin.",
+      "open_banned": "This is a zabbin."
+    },
+    {
+      "name": "zabbin",
+      "category": "teapot",
+      "image": "zabbin_004.png",
+      "open": "This is a zabbin.",
+      "two_way": "This is a zabbin.",
+      "open_banned": "This is a zabbin."
+    },
+    {
+      "name": "zabbin",
+      "category": "teapot",
+      "image": "zabbin_005.png",
+      "open": "It is a zabbin.",
+      "two_way": "This is a zabbin.",
+      "open_banned": "This is a zabbin."
+    },
+    {
+      "name": "plindor",
+      "category": "barrel",
+      "image": "plindor_000.png",
+      "open": "This is a plindor.",
+      "two_way": "The object is a plindor.",
+      "open_banned": "This is a plindor."
+    },
+    {
+      "name": "plindor",
+      "category": "barrel",
+      "image": "plindor_001.png",
+      "open": "This is a plindor.",
+      "two_way": "The object is a plindor.",
+      "open_banned": "This is a plindor."
+    },
+    {
+      "name": "plindor",
+      "category": "barrel",
+      "image": "plindor_002.png",
+      "open": "This is a plindor.",
+      "two_way": "The object is a plindor.",
+      "open_banned": "This is a plindor."
+    },
+    {
+      "name": "plindor",
+      "category": "barrel",
+      "image": "plindor_003.png",
+      "open": "This is a plindor.",
+      "two_way": "The object is a plindor.",
+      "open_banned": "This is a plindor."
+    },
+    {
+      "name": "plindor",
+      "category": "barrel",
+      "image": "plindor_004.png",
+      "open": "This is a plindor.",
+      "two_way": "The object is a plindor.",
+      "open_banned": "This is a plindor."
+    },
+    {
+      "name": "plindor",
+      "category": "barrel",
+      "image": "plindor_005.png",
+      "open": "This is a plindor.",
+      "two_way": "The object is a plindor.",
+      "open_banned": "This is a plindor."
+    },
+    {
+      "name": "traffle",
+      "category": "backpack",
+      "image": "traffle_000.png",
+      "open": "This is a traffle.",
+      "two_way": "The object is a traffle.",
+      "open_banned": "This is a traffle."
+    },
+    {
+      "name": "traffle",
+      "category": "backpack",
+      "image": "traffle_001.png",
+      "open": "This is a traffle.",
+      "two_way": "This is a traffle.",
+      "open_banned": "It is a traffle."
+    },
+    {
+      "name": "traffle",
+      "category": "backpack",
+      "image": "traffle_002.png",
+      "open": "This is a traffle.",
+      "two_way": "The object is a traffle.",
+      "open_banned": "It is a traffle."
+    },
+    {
+      "name": "traffle",
+      "category": "backpack",
+      "image": "traffle_003.png",
+      "open": "This is a traffle.",
+      "two_way": "The object is a traffle.",
+      "open_banned": "This is a traffle."
+    },
+    {
+      "name": "traffle",
+      "category": "backpack",
+      "image": "traffle_004.png",
+      "open": "This is a traffle.",
+      "two_way": "The object is a traffle.",
+      "open_banned": "It is a traffle."
+    },
+    {
+      "name": "traffle",
+      "category": "backpack",
+      "image": "traffle_005.png",
+      "open": "This is a traffle.",
+      "two_way": "The object is a traffle.",
+      "open_banned": "This is a traffle."
+    },
+    {
+      "name": "wuzzle",
+      "category": "mug",
+      "image": "wuzzle_000.png",
+      "open": "This is a wuzzle.",
+      "two_way": "This is a wuzzle.",
+      "open_banned": "This is a wuzzle."
+    },
+    {
+      "name": "wuzzle",
+      "category": "mug",
+      "image": "wuzzle_001.png",
+      "open": "This is a wuzzle.",
+      "two_way": "This is a wuzzle.",
+      "open_banned": "This is a wuzzle."
+    },
+    {
+      "name": "wuzzle",
+      "category": "mug",
+      "image": "wuzzle_002.png",
+      "open": "This is a wuzzle.",
+      "two_way": "The object is a wuzzle.",
+      "open_banned": "This is a wuzzle."
+    },
+    {
+      "name": "wuzzle",
+      "category": "mug",
+      "image": "wuzzle_003.png",
+      "open": "This is a wuzzle.",
+      "two_way": "The object is a wuzzle.",
+      "open_banned": "This is a wuzzle."
+    },
+    {
+      "name": "wuzzle",
+      "category": "mug",
+      "image": "wuzzle_004.png",
+      "open": "This is a wuzzle.",
+      "two_way": "This is a wuzzle.",
+      "open_banned": "This is a wuzzle."
+    },
+    {
+      "name": "wuzzle",
+      "category": "mug",
+      "image": "wuzzle_005.png",
+      "open": "This is a wuzzle.",
+      "two_way": "The object is a wuzzle.",
+      "open_banned": "This is a wuzzle."
+    },
+    {
+      "name": "brindolt",
+      "category": "elephant",
+      "image": "brindolt_000.png",
+      "open": "It is a brindolt.",
+      "two_way": "The object is a brindolt.",
+      "open_banned": "It is a brindolt."
+    },
+    {
+      "name": "brindolt",
+      "category": "elephant",
+      "image": "brindolt_001.png",
+      "open": "It is a brindolt.",
+      "two_way": "The object is a brindolt.",
+      "open_banned": "It is a brindolt."
+    },
+    {
+      "name": "brindolt",
+      "category": "elephant",
+      "image": "brindolt_002.png",
+      "open": "It is a brindolt.",
+      "two_way": "The object is a brindolt.",
+      "open_banned": "It is a brindolt."
+    },
+    {
+      "name": "brindolt",
+      "category": "elephant",
+      "image": "brindolt_003.png",
+      "open": "It is a brindolt.",
+      "two_way": "The object is a brindolt.",
+      "open_banned": "It is a brindolt."
+    },
+    {
+      "name": "brindolt",
+      "category": "elephant",
+      "image": "brindolt_004.png",
+      "open": "It is a brindolt.",
+      "two_way": "It is a brindolt.",
+      "open_banned": "It is a brindolt."
+    },
+    {
+      "name": "brindolt",
+      "category": "elephant",
+      "image": "brindolt_005.png",
+      "open": "It is a brindolt.",
+      "two_way": "It is a brindolt.",
+      "open_banned": "It is a brindolt."
+    }
+  ]
+}

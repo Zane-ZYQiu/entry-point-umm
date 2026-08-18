@@ -1,0 +1,115 @@
+{
+  "arch": "harmon-1.5b",
+  "n_layers": 28,
+  "layer": -1,
+  "shuffle": false,
+  "alpha": 1.0,
+  "word_target": null,
+  "delta_rel_norm": 0.7503244876861572,
+  "centred_cos": 0.9988040328025818,
+  "names": [
+    "snorfin",
+    "vekkle",
+    "grommil",
+    "zabbin",
+    "plindor",
+    "traffle",
+    "wuzzle",
+    "brindolt",
+    "flommer",
+    "narvle",
+    "dwibble",
+    "yolquin"
+  ],
+  "bank": [
+    "snorfin",
+    "vekkle",
+    "grommil",
+    "zabbin",
+    "plindor",
+    "traffle",
+    "wuzzle",
+    "brindolt",
+    "flommer",
+    "narvle",
+    "dwibble",
+    "yolquin"
+  ],
+  "generation": {
+    "snorfin": {
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.040811699349433184,
+      "chance": 0.08333333333333333,
+      "n_apply": 4
+    },
+    "vekkle": {
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.061347958631813526,
+      "chance": 0.08333333333333333,
+      "n_apply": 4
+    },
+    "grommil": {
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.043031774926930666,
+      "chance": 0.08333333333333333,
+      "n_apply": 4
+    },
+    "zabbin": {
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.045886356150731444,
+      "chance": 0.08333333333333333,
+      "n_apply": 4
+    },
+    "plindor": {
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.041971953585743904,
+      "chance": 0.08333333333333333,
+      "n_apply": 4
+    },
+    "traffle": {
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.012660074746236205,
+      "chance": 0.08333333333333333,
+      "n_apply": 4
+    },
+    "wuzzle": {
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": -0.0016658979729982093,
+      "chance": 0.08333333333333333,
+      "n_apply": 4
+    },
+    "brindolt": {
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": -0.00276199821382761,
+      "chance": 0.08333333333333333,
+      "n_apply": 4
+    },
+    "flommer": {
+      "top1_hit_rate": 0.5,
+      "mean_sim_correct": 0.0791376968845725,
+      "chance": 0.08333333333333333,
+      "n_apply": 4
+    },
+    "narvle": {
+      "top1_hit_rate": 0.25,
+      "mean_sim_correct": 0.06709940638393164,
+      "chance": 0.08333333333333333,
+      "n_apply": 4
+    },
+    "dwibble": {
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": -0.002521396439988166,
+      "chance": 0.08333333333333333,
+      "n_apply": 4
+    },
+    "yolquin": {
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": -0.028029027627781034,
+      "chance": 0.08333333333333333,
+      "n_apply": 4
+    }
+  },
+  "n_locate": 48,
+  "n_apply": 48,
+  "mean_top1": 0.0625
+}

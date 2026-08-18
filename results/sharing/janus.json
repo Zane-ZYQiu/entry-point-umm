@@ -1,0 +1,192 @@
+{
+  "arch": "janus",
+  "notes": "Janus-Pro-1B. Decoupled encoders (SigLIP vision_model+aligner for understanding; LlamaGen VQ gen_vision_model + gen_aligner/gen_embed/gen_head for generation) over ONE shared LlamaForCausalLM. One real training batch per direction.",
+  "variants": {
+    "all": {
+      "both": {
+        "share": 0.719759807985322,
+        "n_shared": 1442940928,
+        "n_union": 2004753408,
+        "n_und_only": 519699456,
+        "n_gen_only": 42113024,
+        "n_und_total": 1962640384,
+        "n_gen_total": 1485053952
+      },
+      "hook": {
+        "share": 0.7093689224431164,
+        "n_shared": 1442940928,
+        "n_union": 2034119176,
+        "n_und_only": 519699456,
+        "n_gen_only": 71478792,
+        "n_und_total": 1962640384,
+        "n_gen_total": 1514419720
+      },
+      "grad": {
+        "share": 0.719759807985322,
+        "n_shared": 1442940928,
+        "n_union": 2004753408,
+        "n_und_only": 519699456,
+        "n_gen_only": 42113024,
+        "n_und_total": 1962640384,
+        "n_gen_total": 1485053952
+      }
+    },
+    "nocodec": {
+      "both": {
+        "share": 0.719759807985322,
+        "n_shared": 1442940928,
+        "n_union": 2004753408,
+        "n_und_only": 519699456,
+        "n_gen_only": 42113024,
+        "n_und_total": 1962640384,
+        "n_gen_total": 1485053952
+      },
+      "hook": {
+        "share": 0.719759807985322,
+        "n_shared": 1442940928,
+        "n_union": 2004753408,
+        "n_und_only": 519699456,
+        "n_gen_only": 42113024,
+        "n_und_total": 1962640384,
+        "n_gen_total": 1485053952
+      },
+      "grad": {
+        "share": 0.719759807985322,
+        "n_shared": 1442940928,
+        "n_union": 2004753408,
+        "n_und_only": 519699456,
+        "n_gen_only": 42113024,
+        "n_und_total": 1962640384,
+        "n_gen_total": 1485053952
+      }
+    },
+    "backbone": {
+      "both": {
+        "share": 0.8731041524931192,
+        "n_shared": 1442940928,
+        "n_union": 1652656128,
+        "n_und_only": 209715200,
+        "n_gen_only": 0,
+        "n_und_total": 1652656128,
+        "n_gen_total": 1442940928
+      },
+      "hook": {
+        "share": 0.8731041524931192,
+        "n_shared": 1442940928,
+        "n_union": 1652656128,
+        "n_und_only": 209715200,
+        "n_gen_only": 0,
+        "n_und_total": 1652656128,
+        "n_gen_total": 1442940928
+      },
+      "grad": {
+        "share": 0.8731041524931192,
+        "n_shared": 1442940928,
+        "n_union": 1652656128,
+        "n_und_only": 209715200,
+        "n_gen_only": 0,
+        "n_und_total": 1652656128,
+        "n_gen_total": 1442940928
+      }
+    }
+  },
+  "variant_defs": {
+    "all": {},
+    "nocodec": {
+      "exclude": [
+        "^gen_vision_model\\."
+      ]
+    },
+    "backbone": {
+      "include": [
+        "^language_model\\."
+      ]
+    }
+  },
+  "primary_estimator": "both",
+  "primary_scope": "backbone",
+  "breakdown_both": {
+    "und": {
+      "language_model": 1652656128,
+      "vision_model": 303688704,
+      "aligner": 6295552
+    },
+    "gen": {
+      "language_model": 1442940928,
+      "gen_head": 37767168,
+      "gen_aligner": 4214784,
+      "gen_embed": 131072
+    },
+    "shared": {
+      "language_model": 1442940928
+    },
+    "und_only": {
+      "vision_model": 303688704,
+      "language_model": 209715200,
+      "aligner": 6295552
+    },
+    "gen_only": {
+      "gen_head": 37767168,
+      "gen_aligner": 4214784,
+      "gen_embed": 131072
+    }
+  },
+  "breakdown_hook": {
+    "und": {
+      "language_model": 1652656128,
+      "vision_model": 303688704,
+      "aligner": 6295552
+    },
+    "gen": {
+      "language_model": 1442940928,
+      "gen_head": 37767168,
+      "gen_vision_model": 29365768,
+      "gen_aligner": 4214784,
+      "gen_embed": 131072
+    },
+    "shared": {
+      "language_model": 1442940928
+    },
+    "und_only": {
+      "vision_model": 303688704,
+      "language_model": 209715200,
+      "aligner": 6295552
+    },
+    "gen_only": {
+      "gen_head": 37767168,
+      "gen_vision_model": 29365768,
+      "gen_aligner": 4214784,
+      "gen_embed": 131072
+    }
+  },
+  "breakdown_grad": {
+    "und": {
+      "language_model": 1652656128,
+      "vision_model": 303688704,
+      "aligner": 6295552
+    },
+    "gen": {
+      "language_model": 1442940928,
+      "gen_head": 37767168,
+      "gen_aligner": 4214784,
+      "gen_embed": 131072
+    },
+    "shared": {
+      "language_model": 1442940928
+    },
+    "und_only": {
+      "vision_model": 303688704,
+      "language_model": 209715200,
+      "aligner": 6295552
+    },
+    "gen_only": {
+      "gen_head": 37767168,
+      "gen_aligner": 4214784,
+      "gen_embed": 131072
+    }
+  },
+  "n_invoked_but_empty": {
+    "und": 0,
+    "gen": 0
+  }
+}

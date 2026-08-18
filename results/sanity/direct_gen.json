@@ -1,0 +1,44 @@
+{
+  "lora_dir": "checkpoints/sanity/gen_direct",
+  "names": [
+    "snorfin",
+    "vekkle",
+    "grommil",
+    "zabbin"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "snorfin": {
+      "name": "snorfin",
+      "n_gen": 12,
+      "top1_hit_rate": 0.5833333134651184,
+      "mean_sim_correct": 0.5866724252700806,
+      "chance": 0.25
+    },
+    "vekkle": {
+      "name": "vekkle",
+      "n_gen": 12,
+      "top1_hit_rate": 0.0833333358168602,
+      "mean_sim_correct": 0.5178369283676147,
+      "chance": 0.25
+    },
+    "grommil": {
+      "name": "grommil",
+      "n_gen": 12,
+      "top1_hit_rate": 0.5,
+      "mean_sim_correct": 0.5947251915931702,
+      "chance": 0.25
+    },
+    "zabbin": {
+      "name": "zabbin",
+      "n_gen": 12,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.4730417728424072,
+      "chance": 0.25
+    }
+  }
+}

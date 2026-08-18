@@ -1,0 +1,2153 @@
+{
+  "floors": {
+    "und": 0.25416666666666665,
+    "gen": 0.036458333333333336
+  },
+  "conditions": {
+    "g_all_s160": {
+      "tag": "g_all_s160",
+      "label": "G-side, all linear",
+      "direction": "gen",
+      "und_naming": {
+        "mean": 0.35,
+        "lo": 0.15,
+        "hi": 0.575,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.2421875,
+        "lo": 0.0625,
+        "hi": 0.484375,
+        "n": 8
+      },
+      "und_per_concept": [
+        0.0,
+        0.0,
+        0.5,
+        0.4,
+        0.9,
+        0.6,
+        0.4,
+        0.0
+      ],
+      "gen_per_concept": [
+        0.0,
+        0.0,
+        0.25,
+        0.125,
+        0.9375,
+        0.5,
+        0.0,
+        0.125
+      ],
+      "direct_task": "generation",
+      "train_seconds": 193.32127928733826,
+      "cost_parts": [
+        {
+          "dir": "r_g0_g_all_s160",
+          "seconds": 193.32127928733826,
+          "sec_per_step": 1.208257995545864,
+          "peak_mem_gb": 66.581253632,
+          "steps": 160
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/recipe"
+    },
+    "g_all_s480": {
+      "tag": "g_all_s480",
+      "label": "G-side, all linear",
+      "direction": "gen",
+      "und_naming": {
+        "mean": 0.48750000000000004,
+        "lo": 0.2375,
+        "hi": 0.7375,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.46875,
+        "lo": 0.21875,
+        "hi": 0.7421875,
+        "n": 8
+      },
+      "und_per_concept": [
+        0.1,
+        0.0,
+        0.9,
+        0.1,
+        0.9,
+        0.8,
+        0.4,
+        0.7
+      ],
+      "gen_per_concept": [
+        0.25,
+        0.125,
+        1.0,
+        1.0,
+        0.375,
+        0.8125,
+        0.125,
+        0.0625
+      ],
+      "direct_task": "generation",
+      "train_seconds": 719.5024147033691,
+      "cost_parts": [
+        {
+          "dir": "r_g0_g_all_s480",
+          "seconds": 719.5024147033691,
+          "sec_per_step": 1.4989633639653523,
+          "peak_mem_gb": 66.581253632,
+          "steps": 480
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/recipe"
+    },
+    "g_all_s960": {
+      "tag": "g_all_s960",
+      "label": "G-side, all linear",
+      "direction": "gen",
+      "und_naming": {
+        "mean": 0.7250000000000001,
+        "lo": 0.5,
+        "hi": 0.8875,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.921875,
+        "lo": 0.765625,
+        "hi": 1.0,
+        "n": 8
+      },
+      "und_per_concept": [
+        0.8,
+        0.0,
+        0.8,
+        1.0,
+        0.8,
+        0.7,
+        0.7,
+        1.0
+      ],
+      "gen_per_concept": [
+        1.0,
+        0.375,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "direct_task": "generation",
+      "train_seconds": 1151.4699239730835,
+      "cost_parts": [
+        {
+          "dir": "r_g0_g_all_s960",
+          "seconds": 1151.4699239730835,
+          "sec_per_step": 1.199447837471962,
+          "peak_mem_gb": 66.589989888,
+          "steps": 960
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/recipe"
+    },
+    "g_ffn_s480": {
+      "tag": "g_ffn_s480",
+      "label": "G-side, shared MLP",
+      "direction": "gen",
+      "und_naming": {
+        "mean": 0.5874999999999999,
+        "lo": 0.3375,
+        "hi": 0.825,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.6484375,
+        "lo": 0.3671875,
+        "hi": 0.90625,
+        "n": 8
+      },
+      "und_per_concept": [
+        0.9,
+        0.2,
+        0.9,
+        0.1,
+        0.2,
+        1.0,
+        0.9,
+        0.5
+      ],
+      "gen_per_concept": [
+        1.0,
+        0.3125,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.625,
+        0.25
+      ],
+      "direct_task": "generation",
+      "train_seconds": 491.38482904434204,
+      "cost_parts": [
+        {
+          "dir": "r_g0_g_ffn_s480",
+          "seconds": 491.38482904434204,
+          "sec_per_step": 1.0237183938423793,
+          "peak_mem_gb": 51.00415488,
+          "steps": 480
+        }
+      ],
+      "trainable_params": 60555264,
+      "res_dir": "results/recipe"
+    },
+    "g_ffn_s960": {
+      "tag": "g_ffn_s960",
+      "label": "G-side, shared MLP",
+      "direction": "gen",
+      "und_naming": {
+        "mean": 0.825,
+        "lo": 0.7,
+        "hi": 0.9375,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.8359375,
+        "lo": 0.6640625,
+        "hi": 0.9921875,
+        "n": 8
+      },
+      "und_per_concept": [
+        0.8,
+        0.6,
+        0.5,
+        1.0,
+        1.0,
+        1.0,
+        0.9,
+        0.8
+      ],
+      "gen_per_concept": [
+        1.0,
+        0.375,
+        1.0,
+        0.9375,
+        1.0,
+        1.0,
+        1.0,
+        0.375
+      ],
+      "direct_task": "generation",
+      "train_seconds": 1468.046927690506,
+      "cost_parts": [
+        {
+          "dir": "r_g0_g_ffn_s960",
+          "seconds": 1468.046927690506,
+          "sec_per_step": 1.5292155496776103,
+          "peak_mem_gb": 51.011628544,
+          "steps": 960
+        }
+      ],
+      "trainable_params": 60555264,
+      "res_dir": "results/recipe"
+    },
+    "j_all_s1280": {
+      "tag": "j_all_s1280",
+      "label": "joint gen+und, all linear",
+      "direction": "joint",
+      "und_naming": {
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.984375,
+        "lo": 0.953125,
+        "hi": 1.0,
+        "n": 8
+      },
+      "und_per_concept": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gen_per_concept": [
+        1.0,
+        0.875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "direct_task": "both",
+      "train_seconds": 1799.1848559379578,
+      "cost_parts": [
+        {
+          "dir": "r_g0_j_all_s1280",
+          "seconds": 1799.1848559379578,
+          "sec_per_step": 1.4056131687015294,
+          "peak_mem_gb": 77.419600384,
+          "steps": 1280
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/recipe"
+    },
+    "j_all_s320": {
+      "tag": "j_all_s320",
+      "label": "joint gen+und, all linear",
+      "direction": "joint",
+      "und_naming": {
+        "mean": 0.9624999999999999,
+        "lo": 0.925,
+        "hi": 0.9875,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.734375,
+        "lo": 0.4765625,
+        "hi": 0.9453125,
+        "n": 8
+      },
+      "und_per_concept": [
+        1.0,
+        0.9,
+        1.0,
+        0.9,
+        1.0,
+        1.0,
+        1.0,
+        0.9
+      ],
+      "gen_per_concept": [
+        1.0,
+        0.375,
+        1.0,
+        0.9375,
+        0.875,
+        0.6875,
+        0.0,
+        1.0
+      ],
+      "direct_task": "both",
+      "train_seconds": 492.067156791687,
+      "cost_parts": [
+        {
+          "dir": "r_g0_j_all_s320",
+          "seconds": 492.067156791687,
+          "sec_per_step": 1.537709864974022,
+          "peak_mem_gb": 77.179459584,
+          "steps": 320
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/recipe"
+    },
+    "j_all_s640": {
+      "tag": "j_all_s640",
+      "label": "joint gen+und, all linear",
+      "direction": "joint",
+      "und_naming": {
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.8203125,
+        "lo": 0.5703125,
+        "hi": 1.0,
+        "n": 8
+      },
+      "und_per_concept": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gen_per_concept": [
+        1.0,
+        0.6875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.875
+      ],
+      "direct_task": "both",
+      "train_seconds": 864.1675760746002,
+      "cost_parts": [
+        {
+          "dir": "r_g0_j_all_s640",
+          "seconds": 864.1675760746002,
+          "sec_per_step": 1.350261837616563,
+          "peak_mem_gb": 77.196875264,
+          "steps": 640
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/recipe"
+    },
+    "ours_u1600_p160": {
+      "tag": "ours_u1600_p160",
+      "label": "ours: und -> shared MLP, then renderer polish",
+      "direction": "und",
+      "und_naming": {
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.890625,
+        "lo": 0.7734375,
+        "hi": 0.984375,
+        "n": 8
+      },
+      "und_per_concept": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gen_per_concept": [
+        1.0,
+        0.6875,
+        1.0,
+        1.0,
+        0.9375,
+        0.5625,
+        1.0,
+        0.9375
+      ],
+      "direct_task": "understanding",
+      "train_seconds": 2073.0127215385437,
+      "cost_parts": [
+        {
+          "dir": "r_g0_ours_u1600_p160",
+          "seconds": 183.06516003608704,
+          "sec_per_step": 1.144157250225544,
+          "peak_mem_gb": 60.982285312,
+          "steps": 160
+        },
+        {
+          "dir": "r_g0_u_ffn_s1600",
+          "seconds": 1889.9475615024567,
+          "sec_per_step": 1.1812172259390354,
+          "peak_mem_gb": 61.852969984,
+          "steps": 1600
+        }
+      ],
+      "trainable_params": 60555264,
+      "res_dir": "results/recipe"
+    },
+    "ours_u1600_p320": {
+      "tag": "ours_u1600_p320",
+      "label": "ours: und -> shared MLP, then renderer polish",
+      "direction": "und",
+      "und_naming": {
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.953125,
+        "lo": 0.875,
+        "hi": 1.0,
+        "n": 8
+      },
+      "und_per_concept": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gen_per_concept": [
+        1.0,
+        0.6875,
+        1.0,
+        1.0,
+        1.0,
+        0.9375,
+        1.0,
+        1.0
+      ],
+      "direct_task": "understanding",
+      "train_seconds": 2253.584935903549,
+      "cost_parts": [
+        {
+          "dir": "r_g0_ours_u1600_p320",
+          "seconds": 363.63737440109253,
+          "sec_per_step": 1.1363667950034142,
+          "peak_mem_gb": 60.997217792,
+          "steps": 320
+        },
+        {
+          "dir": "r_g0_u_ffn_s1600",
+          "seconds": 1889.9475615024567,
+          "sec_per_step": 1.1812172259390354,
+          "peak_mem_gb": 61.852969984,
+          "steps": 1600
+        }
+      ],
+      "trainable_params": 60555264,
+      "res_dir": "results/recipe"
+    },
+    "ours_u480_p160": {
+      "tag": "ours_u480_p160",
+      "label": "ours: und -> shared MLP, then renderer polish",
+      "direction": "und",
+      "und_naming": {
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.921875,
+        "lo": 0.84375,
+        "hi": 0.9765625,
+        "n": 8
+      },
+      "und_per_concept": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gen_per_concept": [
+        1.0,
+        0.75,
+        1.0,
+        1.0,
+        0.8125,
+        1.0,
+        0.8125,
+        1.0
+      ],
+      "direct_task": "understanding",
+      "train_seconds": 843.0068509578705,
+      "cost_parts": [
+        {
+          "dir": "r_g0_ours_u480_p160",
+          "seconds": 195.47163724899292,
+          "sec_per_step": 1.2216977328062057,
+          "peak_mem_gb": 60.982285312,
+          "steps": 160
+        },
+        {
+          "dir": "r_g0_u_ffn_s480",
+          "seconds": 647.5352137088776,
+          "sec_per_step": 1.3490316952268282,
+          "peak_mem_gb": 61.845412864,
+          "steps": 480
+        }
+      ],
+      "trainable_params": 60555264,
+      "res_dir": "results/recipe"
+    },
+    "u_all_s1600": {
+      "tag": "u_all_s1600",
+      "label": "U-side, all linear",
+      "direction": "und",
+      "und_naming": {
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.765625,
+        "lo": 0.5703125,
+        "hi": 0.9296875,
+        "n": 8
+      },
+      "und_per_concept": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gen_per_concept": [
+        0.9375,
+        0.5,
+        0.9375,
+        1.0,
+        0.9375,
+        0.5625,
+        0.25,
+        1.0
+      ],
+      "direct_task": "understanding",
+      "train_seconds": 1814.7914371490479,
+      "cost_parts": [
+        {
+          "dir": "r_g0_u_all_s1600",
+          "seconds": 1814.7914371490479,
+          "sec_per_step": 1.134244648218155,
+          "peak_mem_gb": 68.065481728,
+          "steps": 1600
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/recipe"
+    },
+    "u_all_s480": {
+      "tag": "u_all_s480",
+      "label": "U-side, all linear",
+      "direction": "und",
+      "und_naming": {
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.5234375,
+        "lo": 0.2421875,
+        "hi": 0.796875,
+        "n": 8
+      },
+      "und_per_concept": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gen_per_concept": [
+        0.3125,
+        0.625,
+        1.0,
+        0.0625,
+        1.0,
+        0.1875,
+        0.0,
+        1.0
+      ],
+      "direct_task": "understanding",
+      "train_seconds": 659.4454822540283,
+      "cost_parts": [
+        {
+          "dir": "r_g0_u_all_s480",
+          "seconds": 659.4454822540283,
+          "sec_per_step": 1.3738447546958923,
+          "peak_mem_gb": 68.056661504,
+          "steps": 480
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/recipe"
+    },
+    "u_ffn_s1600": {
+      "tag": "u_ffn_s1600",
+      "label": "U-side, shared MLP",
+      "direction": "und",
+      "und_naming": {
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.4453125,
+        "lo": 0.171875,
+        "hi": 0.734375,
+        "n": 8
+      },
+      "und_per_concept": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gen_per_concept": [
+        1.0,
+        0.3125,
+        0.875,
+        0.0,
+        0.0,
+        0.375,
+        0.0625,
+        0.9375
+      ],
+      "direct_task": "understanding",
+      "train_seconds": 1889.9475615024567,
+      "cost_parts": [
+        {
+          "dir": "r_g0_u_ffn_s1600",
+          "seconds": 1889.9475615024567,
+          "sec_per_step": 1.1812172259390354,
+          "peak_mem_gb": 61.852969984,
+          "steps": 1600
+        }
+      ],
+      "trainable_params": 60555264,
+      "res_dir": "results/recipe"
+    },
+    "u_ffn_s3200": {
+      "tag": "u_ffn_s3200",
+      "label": "U-side, shared MLP",
+      "direction": "und",
+      "und_naming": {
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.2890625,
+        "lo": 0.109375,
+        "hi": 0.4765625,
+        "n": 8
+      },
+      "und_per_concept": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gen_per_concept": [
+        0.75,
+        0.4375,
+        0.25,
+        0.0,
+        0.0,
+        0.375,
+        0.0,
+        0.5
+      ],
+      "direct_task": "understanding",
+      "train_seconds": 3566.934466600418,
+      "cost_parts": [
+        {
+          "dir": "r_g0_u_ffn_s3200",
+          "seconds": 3566.934466600418,
+          "sec_per_step": 1.1146670208126306,
+          "peak_mem_gb": 61.852969984,
+          "steps": 3200
+        }
+      ],
+      "trainable_params": 60555264,
+      "res_dir": "results/recipe"
+    },
+    "u_ffn_s480": {
+      "tag": "u_ffn_s480",
+      "label": "U-side, shared MLP",
+      "direction": "und",
+      "und_naming": {
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.625,
+        "lo": 0.34375,
+        "hi": 0.890625,
+        "n": 8
+      },
+      "und_per_concept": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gen_per_concept": [
+        0.9375,
+        0.5625,
+        1.0,
+        0.0,
+        1.0,
+        0.25,
+        0.25,
+        1.0
+      ],
+      "direct_task": "understanding",
+      "train_seconds": 647.5352137088776,
+      "cost_parts": [
+        {
+          "dir": "r_g0_u_ffn_s480",
+          "seconds": 647.5352137088776,
+          "sec_per_step": 1.3490316952268282,
+          "peak_mem_gb": 61.845412864,
+          "steps": 480
+        }
+      ],
+      "trainable_params": 60555264,
+      "res_dir": "results/recipe"
+    },
+    "u_r12_s1600": {
+      "tag": "u_r12_s1600",
+      "label": "U-side, all linear, rank 12 (param-matched)",
+      "direction": "und",
+      "und_naming": {
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.4375,
+        "lo": 0.1875,
+        "hi": 0.703125,
+        "n": 8
+      },
+      "und_per_concept": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gen_per_concept": [
+        1.0,
+        0.625,
+        0.375,
+        0.0,
+        1.0,
+        0.1875,
+        0.0,
+        0.3125
+      ],
+      "direct_task": "understanding",
+      "train_seconds": 1815.5879685878754,
+      "cost_parts": [
+        {
+          "dir": "r_g0_u_r12_s1600",
+          "seconds": 1815.5879685878754,
+          "sec_per_step": 1.1347424803674222,
+          "peak_mem_gb": 67.224761344,
+          "steps": 1600
+        }
+      ],
+      "trainable_params": 60555264,
+      "res_dir": "results/recipe"
+    },
+    "gen_anc_L14_s480": {
+      "tag": "gen_anc_L14_s480",
+      "label": "G-side + semantic anchor",
+      "direction": "gen",
+      "und_naming": {
+        "mean": 0.85,
+        "lo": 0.625,
+        "hi": 0.9875,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 8
+      },
+      "und_per_concept": [
+        1.0,
+        0.9,
+        1.0,
+        0.1,
+        1.0,
+        1.0,
+        0.9,
+        0.9
+      ],
+      "gen_per_concept": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "direct_task": "generation",
+      "train_seconds": 676.8915140628815,
+      "cost_parts": [
+        {
+          "dir": "a_gen_anc_L14_s480",
+          "seconds": 676.8915140628815,
+          "sec_per_step": 1.4101906542976697,
+          "peak_mem_gb": 67.78739456,
+          "steps": 480
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/anchor"
+    },
+    "gen_anc_L14_seed42": {
+      "tag": "gen_anc_L14_seed42",
+      "label": "G-side + semantic anchor",
+      "direction": "gen",
+      "und_naming": {
+        "mean": 0.925,
+        "lo": 0.85,
+        "hi": 0.9875,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.953125,
+        "lo": 0.859375,
+        "hi": 1.0,
+        "n": 8
+      },
+      "und_per_concept": [
+        0.9,
+        0.9,
+        1.0,
+        0.7,
+        1.0,
+        1.0,
+        1.0,
+        0.9
+      ],
+      "gen_per_concept": [
+        1.0,
+        0.625,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "direct_task": "generation",
+      "train_seconds": 688.4793720245361,
+      "cost_parts": [
+        {
+          "dir": "a_gen_anc_L14_seed42",
+          "seconds": 688.4793720245361,
+          "sec_per_step": 1.434332025051117,
+          "peak_mem_gb": 67.778679808,
+          "steps": 480
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/anchor"
+    },
+    "gen_anc_L14_seed43": {
+      "tag": "gen_anc_L14_seed43",
+      "label": "G-side + semantic anchor",
+      "direction": "gen",
+      "und_naming": {
+        "mean": 0.9624999999999999,
+        "lo": 0.9125,
+        "hi": 1.0,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 8
+      },
+      "und_per_concept": [
+        1.0,
+        0.9,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.8
+      ],
+      "gen_per_concept": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "direct_task": "generation",
+      "train_seconds": 666.6728384494781,
+      "cost_parts": [
+        {
+          "dir": "a_gen_anc_L14_seed43",
+          "seconds": 666.6728384494781,
+          "sec_per_step": 1.3889017467697462,
+          "peak_mem_gb": 67.769980416,
+          "steps": 480
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/anchor"
+    },
+    "gen_anc_L14_seed44": {
+      "tag": "gen_anc_L14_seed44",
+      "label": "G-side + semantic anchor",
+      "direction": "gen",
+      "und_naming": {
+        "mean": 0.875,
+        "lo": 0.7749999999999999,
+        "hi": 0.9624999999999999,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 8
+      },
+      "und_per_concept": [
+        1.0,
+        0.9,
+        0.9,
+        0.7,
+        1.0,
+        0.9,
+        1.0,
+        0.6
+      ],
+      "gen_per_concept": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "direct_task": "generation",
+      "train_seconds": 682.0834202766418,
+      "cost_parts": [
+        {
+          "dir": "a_gen_anc_L14_seed44",
+          "seconds": 682.0834202766418,
+          "sec_per_step": 1.4210071255763372,
+          "peak_mem_gb": 67.769980416,
+          "steps": 480
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/anchor"
+    },
+    "gen_anc_L21_seed42": {
+      "tag": "gen_anc_L21_seed42",
+      "label": "G-side + semantic anchor",
+      "direction": "gen",
+      "und_naming": {
+        "mean": 0.85,
+        "lo": 0.6499999999999999,
+        "hi": 0.9875,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.9921875,
+        "lo": 0.9765625,
+        "hi": 1.0,
+        "n": 8
+      },
+      "und_per_concept": [
+        0.7,
+        0.2,
+        1.0,
+        1.0,
+        1.0,
+        0.9,
+        1.0,
+        1.0
+      ],
+      "gen_per_concept": [
+        1.0,
+        0.9375,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "direct_task": "generation",
+      "train_seconds": 693.3893687725067,
+      "cost_parts": [
+        {
+          "dir": "a_gen_anc_L21_seed42",
+          "seconds": 693.3893687725067,
+          "sec_per_step": 1.4445611849427222,
+          "peak_mem_gb": 67.778679808,
+          "steps": 480
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/anchor"
+    },
+    "gen_anc_L24_seed42": {
+      "tag": "gen_anc_L24_seed42",
+      "label": "G-side + semantic anchor",
+      "direction": "gen",
+      "und_naming": {
+        "mean": 0.875,
+        "lo": 0.7749999999999999,
+        "hi": 0.9624999999999999,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.953125,
+        "lo": 0.890625,
+        "hi": 1.0,
+        "n": 8
+      },
+      "und_per_concept": [
+        0.7,
+        0.9,
+        0.9,
+        1.0,
+        1.0,
+        0.9,
+        1.0,
+        0.6
+      ],
+      "gen_per_concept": [
+        1.0,
+        0.9375,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.9375,
+        0.75
+      ],
+      "direct_task": "generation",
+      "train_seconds": 734.4653944969177,
+      "cost_parts": [
+        {
+          "dir": "a_gen_anc_L24_seed42",
+          "seconds": 734.4653944969177,
+          "sec_per_step": 1.5301362385352453,
+          "peak_mem_gb": 67.778679808,
+          "steps": 480
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/anchor"
+    },
+    "gen_anc_L3_seed42": {
+      "tag": "gen_anc_L3_seed42",
+      "label": "G-side + semantic anchor",
+      "direction": "gen",
+      "und_naming": {
+        "mean": 0.8624999999999999,
+        "lo": 0.6875,
+        "hi": 0.975,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.921875,
+        "lo": 0.8125,
+        "hi": 1.0,
+        "n": 8
+      },
+      "und_per_concept": [
+        0.9,
+        0.3,
+        1.0,
+        0.9,
+        1.0,
+        1.0,
+        1.0,
+        0.8
+      ],
+      "gen_per_concept": [
+        1.0,
+        0.8125,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.5625
+      ],
+      "direct_task": "generation",
+      "train_seconds": 665.6899960041046,
+      "cost_parts": [
+        {
+          "dir": "a_gen_anc_L3_seed42",
+          "seconds": 665.6899960041046,
+          "sec_per_step": 1.3868541583418845,
+          "peak_mem_gb": 67.778679808,
+          "steps": 480
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/anchor"
+    },
+    "gen_anc_L7_seed42": {
+      "tag": "gen_anc_L7_seed42",
+      "label": "G-side + semantic anchor",
+      "direction": "gen",
+      "und_naming": {
+        "mean": 0.9624999999999999,
+        "lo": 0.9125,
+        "hi": 1.0,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.9921875,
+        "lo": 0.9765625,
+        "hi": 1.0,
+        "n": 8
+      },
+      "und_per_concept": [
+        1.0,
+        0.8,
+        1.0,
+        1.0,
+        1.0,
+        0.9,
+        1.0,
+        1.0
+      ],
+      "gen_per_concept": [
+        1.0,
+        0.9375,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "direct_task": "generation",
+      "train_seconds": 662.0022194385529,
+      "cost_parts": [
+        {
+          "dir": "a_gen_anc_L7_seed42",
+          "seconds": 662.0022194385529,
+          "sec_per_step": 1.379171290496985,
+          "peak_mem_gb": 67.778679808,
+          "steps": 480
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/anchor"
+    },
+    "gen_anc_Lfinal_seed42": {
+      "tag": "gen_anc_Lfinal_seed42",
+      "label": "G-side + semantic anchor",
+      "direction": "gen",
+      "und_naming": {
+        "mean": 0.625,
+        "lo": 0.4375,
+        "hi": 0.8,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.609375,
+        "lo": 0.359375,
+        "hi": 0.84375,
+        "n": 8
+      },
+      "und_per_concept": [
+        0.5,
+        0.1,
+        0.7,
+        1.0,
+        0.8,
+        0.8,
+        0.5,
+        0.6
+      ],
+      "gen_per_concept": [
+        0.9375,
+        0.1875,
+        0.6875,
+        1.0,
+        0.875,
+        0.875,
+        0.1875,
+        0.125
+      ],
+      "direct_task": "generation",
+      "train_seconds": 702.4408416748047,
+      "cost_parts": [
+        {
+          "dir": "a_gen_anc_Lfinal_seed42",
+          "seconds": 702.4408416748047,
+          "sec_per_step": 1.4634184201558431,
+          "peak_mem_gb": 67.778070528,
+          "steps": 480
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/anchor"
+    },
+    "gen_anc_Lfinal_seed43": {
+      "tag": "gen_anc_Lfinal_seed43",
+      "label": "G-side + semantic anchor",
+      "direction": "gen",
+      "und_naming": {
+        "mean": 0.575,
+        "lo": 0.475,
+        "hi": 0.675,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.34375,
+        "lo": 0.1171875,
+        "hi": 0.5859375,
+        "n": 8
+      },
+      "und_per_concept": [
+        0.6,
+        0.7,
+        0.7,
+        0.4,
+        0.8,
+        0.6,
+        0.4,
+        0.4
+      ],
+      "gen_per_concept": [
+        0.9375,
+        0.5,
+        0.125,
+        0.5625,
+        0.0,
+        0.625,
+        0.0,
+        0.0
+      ],
+      "direct_task": "generation",
+      "train_seconds": 712.1416015625,
+      "cost_parts": [
+        {
+          "dir": "a_gen_anc_Lfinal_seed43",
+          "seconds": 712.1416015625,
+          "sec_per_step": 1.4836283365885417,
+          "peak_mem_gb": 67.769371136,
+          "steps": 480
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/anchor"
+    },
+    "gen_anc_Lfinal_seed44": {
+      "tag": "gen_anc_Lfinal_seed44",
+      "label": "G-side + semantic anchor",
+      "direction": "gen",
+      "und_naming": {
+        "mean": 0.4625,
+        "lo": 0.325,
+        "hi": 0.575,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.3984375,
+        "lo": 0.1328125,
+        "hi": 0.6953125,
+        "n": 8
+      },
+      "und_per_concept": [
+        0.3,
+        0.5,
+        0.4,
+        0.1,
+        0.7,
+        0.5,
+        0.6,
+        0.6
+      ],
+      "gen_per_concept": [
+        0.5625,
+        1.0,
+        1.0,
+        0.0625,
+        0.0,
+        0.5625,
+        0.0,
+        0.0
+      ],
+      "direct_task": "generation",
+      "train_seconds": 707.3724226951599,
+      "cost_parts": [
+        {
+          "dir": "a_gen_anc_Lfinal_seed44",
+          "seconds": 707.3724226951599,
+          "sec_per_step": 1.4736925472815832,
+          "peak_mem_gb": 67.769371136,
+          "steps": 480
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/anchor"
+    },
+    "gen_anc_s480": {
+      "tag": "gen_anc_s480",
+      "label": "G-side + semantic anchor",
+      "direction": "gen",
+      "und_naming": {
+        "mean": 0.5999999999999999,
+        "lo": 0.46249999999999997,
+        "hi": 0.7250000000000001,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.484375,
+        "lo": 0.21875,
+        "hi": 0.75,
+        "n": 8
+      },
+      "und_per_concept": [
+        0.5,
+        0.2,
+        0.9,
+        0.5,
+        0.6,
+        0.7,
+        0.6,
+        0.8
+      ],
+      "gen_per_concept": [
+        0.875,
+        0.875,
+        1.0,
+        0.0625,
+        0.0,
+        0.3125,
+        0.125,
+        0.625
+      ],
+      "direct_task": "generation",
+      "train_seconds": 808.1346867084503,
+      "cost_parts": [
+        {
+          "dir": "a_gen_anc_s480",
+          "seconds": 808.1346867084503,
+          "sec_per_step": 1.6836139306426048,
+          "peak_mem_gb": 68.09416192,
+          "steps": 480
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/anchor"
+    },
+    "gen_anc_w30_s480": {
+      "tag": "gen_anc_w30_s480",
+      "label": "G-side + semantic anchor",
+      "direction": "gen",
+      "und_naming": {
+        "mean": 0.575,
+        "lo": 0.38749999999999996,
+        "hi": 0.7875,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.46875,
+        "lo": 0.2578125,
+        "hi": 0.6875,
+        "n": 8
+      },
+      "und_per_concept": [
+        0.9,
+        0.3,
+        0.9,
+        1.0,
+        0.4,
+        0.2,
+        0.4,
+        0.5
+      ],
+      "gen_per_concept": [
+        0.9375,
+        0.3125,
+        0.875,
+        0.125,
+        0.0,
+        0.5,
+        0.5625,
+        0.4375
+      ],
+      "direct_task": "generation",
+      "train_seconds": 711.8305685520172,
+      "cost_parts": [
+        {
+          "dir": "a_gen_anc_w30_s480",
+          "seconds": 711.8305685520172,
+          "sec_per_step": 1.482980351150036,
+          "peak_mem_gb": 67.769371136,
+          "steps": 480
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/anchor"
+    },
+    "gen_anconly_L14": {
+      "tag": "gen_anconly_L14",
+      "label": "G-side + semantic anchor",
+      "direction": "gen",
+      "und_naming": {
+        "mean": 0.8875,
+        "lo": 0.7375,
+        "hi": 0.9875,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.9296875,
+        "lo": 0.8671875,
+        "hi": 0.984375,
+        "n": 8
+      },
+      "und_per_concept": [
+        1.0,
+        0.9,
+        1.0,
+        0.4,
+        1.0,
+        0.9,
+        1.0,
+        0.9
+      ],
+      "gen_per_concept": [
+        1.0,
+        0.875,
+        1.0,
+        0.75,
+        1.0,
+        1.0,
+        0.9375,
+        0.875
+      ],
+      "direct_task": "generation",
+      "train_seconds": 701.9718415737152,
+      "cost_parts": [
+        {
+          "dir": "a_gen_anconly_L14",
+          "seconds": 701.9718415737152,
+          "sec_per_step": 1.4624413366119067,
+          "peak_mem_gb": 67.778679808,
+          "steps": 480
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/anchor"
+    },
+    "gen_anconly_L14b": {
+      "tag": "gen_anconly_L14b",
+      "label": "G-side + semantic anchor",
+      "direction": "gen",
+      "und_naming": {
+        "mean": 0.9249999999999999,
+        "lo": 0.85,
+        "hi": 0.9875,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.9609375,
+        "lo": 0.9140625,
+        "hi": 0.9921875,
+        "n": 8
+      },
+      "und_per_concept": [
+        1.0,
+        0.9,
+        1.0,
+        0.7,
+        1.0,
+        1.0,
+        1.0,
+        0.8
+      ],
+      "gen_per_concept": [
+        1.0,
+        1.0,
+        1.0,
+        0.9375,
+        0.9375,
+        1.0,
+        1.0,
+        0.8125
+      ],
+      "direct_task": "generation",
+      "train_seconds": 706.0278160572052,
+      "cost_parts": [
+        {
+          "dir": "a_gen_anconly_L14b",
+          "seconds": 706.0278160572052,
+          "sec_per_step": 1.4708912834525107,
+          "peak_mem_gb": 67.769980416,
+          "steps": 480
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/anchor"
+    },
+    "gen_anconly_s480": {
+      "tag": "gen_anconly_s480",
+      "label": "G-side + semantic anchor",
+      "direction": "gen",
+      "und_naming": {
+        "mean": 0.2125,
+        "lo": 0.1,
+        "hi": 0.32500000000000007,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.0234375,
+        "lo": 0.0,
+        "hi": 0.0703125,
+        "n": 8
+      },
+      "und_per_concept": [
+        0.0,
+        0.0,
+        0.2,
+        0.3,
+        0.4,
+        0.1,
+        0.5,
+        0.2
+      ],
+      "gen_per_concept": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.1875,
+        0.0,
+        0.0
+      ],
+      "direct_task": "generation",
+      "train_seconds": 722.1840734481812,
+      "cost_parts": [
+        {
+          "dir": "a_gen_anconly_s480",
+          "seconds": 722.1840734481812,
+          "sec_per_step": 1.504550153017044,
+          "peak_mem_gb": 67.769371136,
+          "steps": 480
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/anchor"
+    },
+    "und_anc_L14": {
+      "tag": "und_anc_L14",
+      "label": "U-side + semantic anchor",
+      "direction": "und",
+      "und_naming": {
+        "mean": 0.975,
+        "lo": 0.925,
+        "hi": 1.0,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.9765625,
+        "lo": 0.9296875,
+        "hi": 1.0,
+        "n": 8
+      },
+      "und_per_concept": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.8
+      ],
+      "gen_per_concept": [
+        1.0,
+        0.8125,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "direct_task": "understanding",
+      "train_seconds": 643.5181744098663,
+      "cost_parts": [
+        {
+          "dir": "a_und_anc_L14",
+          "seconds": 643.5181744098663,
+          "sec_per_step": 1.3406628633538882,
+          "peak_mem_gb": 68.262181888,
+          "steps": 480
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/anchor"
+    },
+    "und_anc_L14b": {
+      "tag": "und_anc_L14b",
+      "label": "U-side + semantic anchor",
+      "direction": "und",
+      "und_naming": {
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.984375,
+        "lo": 0.9609375,
+        "hi": 1.0,
+        "n": 8
+      },
+      "und_per_concept": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gen_per_concept": [
+        1.0,
+        1.0,
+        1.0,
+        0.9375,
+        1.0,
+        1.0,
+        1.0,
+        0.9375
+      ],
+      "direct_task": "understanding",
+      "train_seconds": 649.0363113880157,
+      "cost_parts": [
+        {
+          "dir": "a_und_anc_L14b",
+          "seconds": 649.0363113880157,
+          "sec_per_step": 1.3521589820583662,
+          "peak_mem_gb": 68.393267712,
+          "steps": 480
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/anchor"
+    },
+    "und_anc_s480": {
+      "tag": "und_anc_s480",
+      "label": "U-side + semantic anchor",
+      "direction": "und",
+      "und_naming": {
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.4921875,
+        "lo": 0.2265625,
+        "hi": 0.7578125,
+        "n": 8
+      },
+      "und_per_concept": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gen_per_concept": [
+        1.0,
+        0.3125,
+        1.0,
+        0.0,
+        0.3125,
+        0.5,
+        0.0,
+        0.8125
+      ],
+      "direct_task": "understanding",
+      "train_seconds": 750.6221601963043,
+      "cost_parts": [
+        {
+          "dir": "a_und_anc_s480",
+          "seconds": 750.6221601963043,
+          "sec_per_step": 1.563796167075634,
+          "peak_mem_gb": 68.735117312,
+          "steps": 480
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/anchor"
+    },
+    "und_anconly_s480": {
+      "tag": "und_anconly_s480",
+      "label": "U-side + semantic anchor",
+      "direction": "und",
+      "und_naming": {
+        "mean": 0.25,
+        "lo": 0.125,
+        "hi": 0.375,
+        "n": 8
+      },
+      "gen_identity": {
+        "mean": 0.03125,
+        "lo": 0.0,
+        "hi": 0.078125,
+        "n": 8
+      },
+      "und_per_concept": [
+        0.0,
+        0.0,
+        0.3,
+        0.3,
+        0.5,
+        0.1,
+        0.4,
+        0.4
+      ],
+      "gen_per_concept": [
+        0.0,
+        0.0,
+        0.0625,
+        0.0,
+        0.0,
+        0.1875,
+        0.0,
+        0.0
+      ],
+      "direct_task": "understanding",
+      "train_seconds": 669.8757133483887,
+      "cost_parts": [
+        {
+          "dir": "a_und_anconly_s480",
+          "seconds": 669.8757133483887,
+          "sec_per_step": 1.395574402809143,
+          "peak_mem_gb": 68.261687296,
+          "steps": 480
+        }
+      ],
+      "trainable_params": 161480704,
+      "res_dir": "results/anchor"
+    }
+  },
+  "contrasts": {
+    "u_ffn_s480 - u_all_s480  (export)": {
+      "side": "gen",
+      "a": "u_ffn_s480",
+      "b": "u_all_s480",
+      "mean_diff": 0.1015625,
+      "lo": -0.0234375,
+      "hi": 0.265625,
+      "excludes_zero": false,
+      "n": 8
+    },
+    "u_ffn_s480 - u_all_s480  (direct)": {
+      "side": "und",
+      "a": "u_ffn_s480",
+      "b": "u_all_s480",
+      "mean_diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "excludes_zero": false,
+      "n": 8
+    },
+    "u_ffn_s1600 - u_r12_s1600  (export, param-matched)": {
+      "side": "gen",
+      "a": "u_ffn_s1600",
+      "b": "u_r12_s1600",
+      "mean_diff": 0.0078125,
+      "lo": -0.34375,
+      "hi": 0.3125,
+      "excludes_zero": false,
+      "n": 8
+    },
+    "g_ffn_s480 - g_all_s480  (export)": {
+      "side": "und",
+      "a": "g_ffn_s480",
+      "b": "g_all_s480",
+      "mean_diff": 0.1,
+      "lo": -0.19999999999999998,
+      "hi": 0.3875,
+      "excludes_zero": false,
+      "n": 8
+    },
+    "gen_anc_s480 - g_all_s480  (export: und naming)": {
+      "side": "und",
+      "a": "gen_anc_s480",
+      "b": "g_all_s480",
+      "mean_diff": 0.11249999999999999,
+      "lo": -0.05000000000000003,
+      "hi": 0.2625,
+      "excludes_zero": false,
+      "n": 8
+    },
+    "gen_anc_s480 - g_all_s480  (direct: gen identity)": {
+      "side": "gen",
+      "a": "gen_anc_s480",
+      "b": "g_all_s480",
+      "mean_diff": 0.015625,
+      "lo": -0.390625,
+      "hi": 0.39863281249999716,
+      "excludes_zero": false,
+      "n": 8
+    },
+    "und_anc_s480 - u_all_s480  (export: gen identity)": {
+      "side": "gen",
+      "a": "und_anc_s480",
+      "b": "u_all_s480",
+      "mean_diff": -0.03125,
+      "lo": -0.296875,
+      "hi": 0.234375,
+      "excludes_zero": false,
+      "n": 8
+    },
+    "und_anc_s480 - u_all_s480  (direct: und naming)": {
+      "side": "und",
+      "a": "und_anc_s480",
+      "b": "u_all_s480",
+      "mean_diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "excludes_zero": false,
+      "n": 8
+    },
+    "ours_u480_p160 - j_all_s640  (generation)": {
+      "side": "gen",
+      "a": "ours_u480_p160",
+      "b": "j_all_s640",
+      "mean_diff": 0.1015625,
+      "lo": -0.046875,
+      "hi": 0.3203125,
+      "excludes_zero": false,
+      "n": 8
+    },
+    "ours_u480_p160 - j_all_s640  (understanding)": {
+      "side": "und",
+      "a": "ours_u480_p160",
+      "b": "j_all_s640",
+      "mean_diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "excludes_zero": false,
+      "n": 8
+    },
+    "ours_u480_p160 - g_all_s960  (generation)": {
+      "side": "gen",
+      "a": "ours_u480_p160",
+      "b": "g_all_s960",
+      "mean_diff": 0.0,
+      "lo": -0.09375,
+      "hi": 0.1171875,
+      "excludes_zero": false,
+      "n": 8
+    },
+    "ours_u480_p160 - g_all_s960  (understanding)": {
+      "side": "und",
+      "a": "ours_u480_p160",
+      "b": "g_all_s960",
+      "mean_diff": 0.275,
+      "lo": 0.11249999999999999,
+      "hi": 0.5,
+      "excludes_zero": true,
+      "n": 8
+    },
+    "ours_u1600_p320 - j_all_s1280  (generation)": {
+      "side": "gen",
+      "a": "ours_u1600_p320",
+      "b": "j_all_s1280",
+      "mean_diff": -0.03125,
+      "lo": -0.078125,
+      "hi": 0.0,
+      "excludes_zero": false,
+      "n": 8
+    },
+    "ours_u1600_p320 - j_all_s1280  (understanding)": {
+      "side": "und",
+      "a": "ours_u1600_p320",
+      "b": "j_all_s1280",
+      "mean_diff": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "excludes_zero": false,
+      "n": 8
+    },
+    "g_ffn_s960 - g_all_s960  (generation)": {
+      "side": "gen",
+      "a": "g_ffn_s960",
+      "b": "g_all_s960",
+      "mean_diff": -0.0859375,
+      "lo": -0.2421875,
+      "hi": 0.0,
+      "excludes_zero": false,
+      "n": 8
+    },
+    "g_ffn_s960 - g_all_s960  (understanding)": {
+      "side": "und",
+      "a": "g_ffn_s960",
+      "b": "g_all_s960",
+      "mean_diff": 0.1,
+      "lo": -0.08749999999999998,
+      "hi": 0.28750000000000003,
+      "excludes_zero": false,
+      "n": 8
+    },
+    "gen_anc_L14_s480 - g_all_s960  (generation)": {
+      "side": "gen",
+      "a": "gen_anc_L14_s480",
+      "b": "g_all_s960",
+      "mean_diff": 0.078125,
+      "lo": 0.0,
+      "hi": 0.234375,
+      "excludes_zero": false,
+      "n": 8
+    },
+    "gen_anc_L14_s480 - g_all_s960  (understanding)": {
+      "side": "und",
+      "a": "gen_anc_L14_s480",
+      "b": "g_all_s960",
+      "mean_diff": 0.125,
+      "lo": -0.2375,
+      "hi": 0.42500000000000004,
+      "excludes_zero": false,
+      "n": 8
+    },
+    "gen_anc_L14_s480 - j_all_s640  (generation)": {
+      "side": "gen",
+      "a": "gen_anc_L14_s480",
+      "b": "j_all_s640",
+      "mean_diff": 0.1796875,
+      "lo": 0.0,
+      "hi": 0.4296875,
+      "excludes_zero": false,
+      "n": 8
+    },
+    "gen_anc_L14_s480 - j_all_s640  (understanding)": {
+      "side": "und",
+      "a": "gen_anc_L14_s480",
+      "b": "j_all_s640",
+      "mean_diff": -0.15,
+      "lo": -0.375,
+      "hi": -0.012499999999999997,
+      "excludes_zero": true,
+      "n": 8
+    }
+  },
+  "preservation": {
+    "base": {
+      "prompt_fidelity_clip_t": 0.27609134279191494,
+      "drift_dino_sim": null,
+      "drift_clip_i": null,
+      "geneval_overall": 0.6808318264014467,
+      "geneval_by_category": {
+        "color_attr": 0.325,
+        "colors": 0.8351063829787234,
+        "counting": 0.65,
+        "position": 0.48,
+        "single_object": 0.99375,
+        "two_object": 0.8686868686868687
+      }
+    },
+    "g_all_s960": {
+      "prompt_fidelity_clip_t": 0.26724367402493954,
+      "drift_dino_sim": 0.5890486836433411,
+      "drift_clip_i": 0.7690991163253784,
+      "geneval_overall": 0.4014466546112116,
+      "geneval_by_category": {
+        "color_attr": 0.15,
+        "colors": 0.5638297872340425,
+        "counting": 0.46875,
+        "position": 0.11,
+        "single_object": 0.84375,
+        "two_object": 0.3838383838383838
+      }
+    },
+    "j_all_s640": {
+      "prompt_fidelity_clip_t": 0.27494367863982916,
+      "drift_dino_sim": 0.8663280010223389,
+      "drift_clip_i": 0.9291846752166748,
+      "geneval_overall": 0.6916817359855335,
+      "geneval_by_category": {
+        "color_attr": 0.355,
+        "colors": 0.8404255319148937,
+        "counting": 0.68125,
+        "position": 0.52,
+        "single_object": 0.975,
+        "two_object": 0.8434343434343434
+      }
+    },
+    "ours_u1600_p160": {
+      "prompt_fidelity_clip_t": 0.27718374878168106,
+      "drift_dino_sim": 0.828574538230896,
+      "drift_clip_i": 0.9054054021835327,
+      "geneval_overall": 0.6799276672694394,
+      "geneval_by_category": {
+        "color_attr": 0.385,
+        "colors": 0.8085106382978723,
+        "counting": 0.65,
+        "position": 0.49,
+        "single_object": 0.9625,
+        "two_object": 0.8434343434343434
+      }
+    },
+    "u_ffn_s1600": {
+      "prompt_fidelity_clip_t": 0.27439218293875456,
+      "drift_dino_sim": 0.9779630899429321,
+      "drift_clip_i": 0.9903690814971924,
+      "geneval_overall": 0.6799276672694394,
+      "geneval_by_category": {
+        "color_attr": 0.35,
+        "colors": 0.7978723404255319,
+        "counting": 0.63125,
+        "position": 0.48,
+        "single_object": 0.9875,
+        "two_object": 0.8939393939393939
+      }
+    }
+  }
+}

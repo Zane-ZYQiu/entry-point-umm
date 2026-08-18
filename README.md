@@ -31,13 +31,15 @@ src/train/        LoRA injection, the alignment (anchor) objective, the closed-f
 src/eval/         probes, metrics, and one aggregation script per paper table
 src/experiments/  the experiment matrix that generates and schedules every run
 src/analysis/     parameter-sharing traces across host architectures
-hosts/            the same activation edit ported to four non-BAGEL unified models
+hosts/            the same activation edit ported to other unified models
+results/          every per-condition evaluation and every summary the paper's tables read
 ```
 
 `src/` targets BAGEL-7B-MoT, the model all the controlled experiments run on. `hosts/` holds the
 per-architecture ports of the entry-point sweep; each directory is meant to be dropped into that
 model's own upstream checkout as `inject/`, because the patch has to import the host's loader and
-generator.
+generator. The paper's four-architecture study is BAGEL, Janus-Pro-1B, Lumina-DiMOO-8B and
+Omni-Diffusion-7B; `hosts/show-o2/` is a fifth host swept during development and not reported.
 
 ## Setup
 
@@ -74,18 +76,29 @@ stages concurrently on overlapping GPUs. The entry-point sweeps have their own d
 (`src/experiments/run_entry_*.sh`), and none of them train: each reads two states off the frozen
 model, rotates one onto the other in closed form, and hooks the result onto the residual stream.
 
-The aggregation scripts turn the raw per-condition JSON into the paper's tables; see
-[`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) for the table-by-table map.
+## Checking the numbers without a GPU
+
+`results/` ships the full evaluation tree, so every table can be recomputed from the released data:
+
+```bash
+python -m src.eval.aggregate_scale          # the 56-concept conditions and contrasts
+python -m src.eval.aggregate_entry7g        # the activation arm of the depth sweep
+python -m src.eval.aggregate_anchor_only_7g # the weight arm
+python -m src.eval.aggregate_entry_arch     # the depth sweep on the other hosts
+python -m src.eval.discovery_confirmation   # g0 versus the six confirmation groups
+```
+
+[`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) maps each paper table to the script that
+writes it, and [`results/README.md`](results/README.md) describes the file layout.
 
 ## What is not here
 
 - **Rendered concept images and the Objaverse GLBs.** 1.6 GB of renders and 354 MB of assets.
   `src/render/` regenerates them deterministically from the asset list and seed.
-- **Result JSONs and checkpoints.** The aggregation scripts read a `results/` tree that the
-  experiment scripts write.
-- **`hosts/harmon/`.** The Harmon-1.5B port was lost when the host checkouts were cleaned up. Its
-  numbers are in the paper; the code is not recoverable here. Harmon shares Show-o2's
-  Qwen2.5-1.5B stack, so `hosts/show-o2/entry_patch.py` is the closest starting point for a redo.
+- **LoRA checkpoints.** Each per-condition result records which adapter produced it; the adapters
+  themselves are not released.
+- **Figure images.** `src/eval/paper_figures.py` and `fig_qualitative.py` regenerate them from
+  `results/`.
 
 ## Citation
 

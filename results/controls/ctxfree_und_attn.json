@@ -1,0 +1,38 @@
+{
+  "lora_dir": "data/exp/ckpt/g0_und_attn",
+  "names": [
+    "snorfin",
+    "vekkle",
+    "grommil",
+    "zabbin",
+    "plindor",
+    "traffle",
+    "wuzzle",
+    "brindolt"
+  ],
+  "split": "held",
+  "chance": 0.125,
+  "prompt": "This is a",
+  "ctxfree_naming": {
+    "snorfin": 0.0,
+    "vekkle": 0.375,
+    "grommil": 1.0,
+    "zabbin": 0.0,
+    "plindor": 0.0,
+    "traffle": 0.0,
+    "wuzzle": 0.0,
+    "brindolt": 1.0
+  },
+  "ctxfree_naming_first_token": {
+    "snorfin": 1.0,
+    "vekkle": 0.125,
+    "grommil": 0.125,
+    "zabbin": 1.0,
+    "plindor": 1.0,
+    "traffle": 1.0,
+    "wuzzle": 0.25,
+    "brindolt": 1.0
+  },
+  "mean": 0.296875,
+  "mean_first_token": 0.6875
+}

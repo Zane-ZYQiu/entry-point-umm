@@ -1,0 +1,40 @@
+{
+  "lora_dir": "checkpoints/sanity/und_direct2",
+  "names": [
+    "snorfin",
+    "vekkle",
+    "grommil",
+    "zabbin"
+  ],
+  "split": "held",
+  "sides": [
+    "und"
+  ],
+  "understanding": {
+    "snorfin": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0,
+      "reverse_4way": 1.0
+    },
+    "vekkle": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0,
+      "reverse_4way": 1.0
+    },
+    "grommil": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0,
+      "reverse_4way": 1.0
+    },
+    "zabbin": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0,
+      "reverse_4way": 1.0
+    }
+  },
+  "generation": {}
+}

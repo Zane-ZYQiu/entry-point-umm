@@ -1,0 +1,311 @@
+{
+  "g0": {
+    "gen_s160": {
+      "side": "G-side (standard)",
+      "identity_top1": 0.3515625,
+      "identity_lo": 0.1171875,
+      "identity_hi": 0.625,
+      "train_seconds": 194.93767762184143,
+      "cost_parts": [
+        [
+          "m_g0_gen_s160",
+          194.93767762184143,
+          1.2183604851365089,
+          66.572532736
+        ]
+      ],
+      "prompt_fidelity_clip_t": null,
+      "generator_drift_dino": null,
+      "generator_drift_clip_i": null,
+      "recontext_identity_sim": null,
+      "recontext_identity_top1": null,
+      "recontext_context_clip_t": null
+    },
+    "gen_s480": {
+      "side": "G-side (standard)",
+      "identity_top1": 0.7734375,
+      "identity_lo": 0.625,
+      "identity_hi": 0.9140625,
+      "train_seconds": 574.7164130210876,
+      "cost_parts": [
+        [
+          "m_g0_gen_s480",
+          574.7164130210876,
+          1.1973258604605992,
+          66.581253632
+        ]
+      ],
+      "prompt_fidelity_clip_t": 0.26742006465792656,
+      "generator_drift_dino": 0.6565414071083069,
+      "generator_drift_clip_i": 0.8039671182632446,
+      "recontext_identity_sim": 0.5106902629137039,
+      "recontext_identity_top1": 0.8,
+      "recontext_context_clip_t": 0.2077937599271536
+    },
+    "gen_s960": {
+      "side": "G-side (standard)",
+      "identity_top1": 0.9453125,
+      "identity_lo": 0.8984375,
+      "identity_hi": 0.984375,
+      "train_seconds": 1164.1983675956726,
+      "cost_parts": [
+        [
+          "m_g0_gen_s960",
+          1164.1983675956726,
+          1.212706632912159,
+          66.581253632
+        ]
+      ],
+      "prompt_fidelity_clip_t": 0.259473605081439,
+      "generator_drift_dino": 0.6197746992111206,
+      "generator_drift_clip_i": 0.7907907962799072,
+      "recontext_identity_sim": 0.5960472948849201,
+      "recontext_identity_top1": 0.925,
+      "recontext_context_clip_t": 0.19398720674216746
+    },
+    "hyb_u480_g160": {
+      "side": "U-side + G polish (ours)",
+      "identity_top1": 0.9375,
+      "identity_lo": 0.875,
+      "identity_hi": 0.984375,
+      "train_seconds": 716.6325330734253,
+      "cost_parts": [
+        [
+          "m_g0_und_s480",
+          526.453855752945,
+          1.0967788661519686,
+          68.056661504
+        ],
+        [
+          "m_g0_hyb_u480_g160",
+          190.17867732048035,
+          1.1886167332530022,
+          66.581253632
+        ]
+      ],
+      "prompt_fidelity_clip_t": 0.27406427823007107,
+      "generator_drift_dino": 0.703995943069458,
+      "generator_drift_clip_i": 0.8443672060966492,
+      "recontext_identity_sim": 0.47619595676660537,
+      "recontext_identity_top1": 0.9125,
+      "recontext_context_clip_t": 0.22626677937805653
+    },
+    "hyb_u480_g60": {
+      "side": "U-side + G polish (ours)",
+      "identity_top1": 0.734375,
+      "identity_lo": 0.484375,
+      "identity_hi": 0.921875,
+      "train_seconds": 606.271680355072,
+      "cost_parts": [
+        [
+          "m_g0_und_s480",
+          526.453855752945,
+          1.0967788661519686,
+          68.056661504
+        ],
+        [
+          "m_g0_hyb_u480_g60",
+          79.81782460212708,
+          1.3302970767021178,
+          66.572532736
+        ]
+      ],
+      "prompt_fidelity_clip_t": null,
+      "generator_drift_dino": null,
+      "generator_drift_clip_i": null,
+      "recontext_identity_sim": null,
+      "recontext_identity_top1": null,
+      "recontext_context_clip_t": null
+    },
+    "und_s1600": {
+      "side": "U-side (ours)",
+      "identity_top1": 0.765625,
+      "identity_lo": 0.5703125,
+      "identity_hi": 0.9296875,
+      "train_seconds": 1752.3167116641998,
+      "cost_parts": [
+        [
+          "m_g0_und_s1600",
+          1752.3167116641998,
+          1.095197944790125,
+          68.065481728
+        ]
+      ],
+      "prompt_fidelity_clip_t": null,
+      "generator_drift_dino": null,
+      "generator_drift_clip_i": null,
+      "recontext_identity_sim": null,
+      "recontext_identity_top1": null,
+      "recontext_context_clip_t": null
+    },
+    "und_s160": {
+      "side": "U-side (ours)",
+      "identity_top1": 0.5390625,
+      "identity_lo": 0.21875,
+      "identity_hi": 0.8671875,
+      "train_seconds": 178.3768298625946,
+      "cost_parts": [
+        [
+          "m_g0_und_s160",
+          178.3768298625946,
+          1.1148551866412162,
+          67.833358848
+        ]
+      ],
+      "prompt_fidelity_clip_t": null,
+      "generator_drift_dino": null,
+      "generator_drift_clip_i": null,
+      "recontext_identity_sim": null,
+      "recontext_identity_top1": null,
+      "recontext_context_clip_t": null
+    },
+    "und_s3200": {
+      "side": "U-side (ours)",
+      "identity_top1": 0.5625,
+      "identity_lo": 0.3046875,
+      "identity_hi": 0.8125,
+      "train_seconds": 3517.1925983428955,
+      "cost_parts": [
+        [
+          "m_g0_und_s3200",
+          3517.1925983428955,
+          1.0991226869821549,
+          68.065481728
+        ]
+      ],
+      "prompt_fidelity_clip_t": 0.2739237528294325,
+      "generator_drift_dino": 0.9499316811561584,
+      "generator_drift_clip_i": 0.9764217138290405,
+      "recontext_identity_sim": 0.22729826807044445,
+      "recontext_identity_top1": 0.5625,
+      "recontext_context_clip_t": 0.2282306969165802
+    },
+    "und_s480": {
+      "side": "U-side (ours)",
+      "identity_top1": 0.5234375,
+      "identity_lo": 0.2421875,
+      "identity_hi": 0.8125,
+      "train_seconds": 526.453855752945,
+      "cost_parts": [
+        [
+          "m_g0_und_s480",
+          526.453855752945,
+          1.0967788661519686,
+          68.056661504
+        ]
+      ],
+      "prompt_fidelity_clip_t": 0.2745469696819782,
+      "generator_drift_dino": 0.9766589403152466,
+      "generator_drift_clip_i": 0.9916514754295349,
+      "recontext_identity_sim": 0.21789781460538507,
+      "recontext_identity_top1": 0.60625,
+      "recontext_context_clip_t": 0.22649286016821862
+    },
+    "base (no injection)": {
+      "side": "base",
+      "identity_top1": null,
+      "identity_lo": null,
+      "identity_hi": null,
+      "train_seconds": 0.0,
+      "cost_parts": [],
+      "prompt_fidelity_clip_t": 0.27609134279191494,
+      "generator_drift_dino": 1.0,
+      "generator_drift_clip_i": 1.0,
+      "recontext_identity_sim": 0.026341490566846915,
+      "recontext_identity_top1": 0.0125,
+      "recontext_context_clip_t": 0.22163061164319514
+    }
+  },
+  "g1": {
+    "gen_s480": {
+      "side": "G-side (standard)",
+      "identity_top1": 0.5546875,
+      "identity_lo": 0.3125,
+      "identity_hi": 0.7890625,
+      "train_seconds": 569.682535648346,
+      "cost_parts": [
+        [
+          "m_g1_gen_s480",
+          569.682535648346,
+          1.186838615934054,
+          66.581253632
+        ]
+      ],
+      "prompt_fidelity_clip_t": null,
+      "generator_drift_dino": null,
+      "generator_drift_clip_i": null,
+      "recontext_identity_sim": null,
+      "recontext_identity_top1": null,
+      "recontext_context_clip_t": null
+    },
+    "gen_s960": {
+      "side": "G-side (standard)",
+      "identity_top1": 0.8359375,
+      "identity_lo": 0.6171875,
+      "identity_hi": 0.9921875,
+      "train_seconds": 1132.2982411384583,
+      "cost_parts": [
+        [
+          "m_g1_gen_s960",
+          1132.2982411384583,
+          1.1794773345192273,
+          66.589989888
+        ]
+      ],
+      "prompt_fidelity_clip_t": null,
+      "generator_drift_dino": null,
+      "generator_drift_clip_i": null,
+      "recontext_identity_sim": null,
+      "recontext_identity_top1": null,
+      "recontext_context_clip_t": null
+    },
+    "hyb_u480_g160": {
+      "side": "U-side + G polish (ours)",
+      "identity_top1": 0.984375,
+      "identity_lo": 0.9609375,
+      "identity_hi": 1.0,
+      "train_seconds": 724.8953130245209,
+      "cost_parts": [
+        [
+          "m_g1_und_s480",
+          532.8089573383331,
+          1.1100186611215273,
+          68.065481728
+        ],
+        [
+          "m_g1_hyb_u480_g160",
+          192.08635568618774,
+          1.2005397230386734,
+          66.581253632
+        ]
+      ],
+      "prompt_fidelity_clip_t": null,
+      "generator_drift_dino": null,
+      "generator_drift_clip_i": null,
+      "recontext_identity_sim": null,
+      "recontext_identity_top1": null,
+      "recontext_context_clip_t": null
+    },
+    "und_s480": {
+      "side": "U-side (ours)",
+      "identity_top1": 0.4296875,
+      "identity_lo": 0.171875,
+      "identity_hi": 0.703125,
+      "train_seconds": 532.8089573383331,
+      "cost_parts": [
+        [
+          "m_g1_und_s480",
+          532.8089573383331,
+          1.1100186611215273,
+          68.065481728
+        ]
+      ],
+      "prompt_fidelity_clip_t": null,
+      "generator_drift_dino": null,
+      "generator_drift_clip_i": null,
+      "recontext_identity_sim": null,
+      "recontext_identity_top1": null,
+      "recontext_context_clip_t": null
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "lora_dir": "data/exp/ckpt/fg_fg2_anc_L14",
+  "names": [
+    "crendal",
+    "yolquin",
+    "narvle",
+    "yendral",
+    "lumbrix",
+    "plindor",
+    "lorvish",
+    "wexanth"
+  ],
+  "split": "held",
+  "sides": [
+    "und"
+  ],
+  "understanding": {
+    "crendal": {
+      "existence_bacc": 0.85,
+      "naming_4way": 0.9,
+      "open_naming": 0.0,
+      "reverse_4way": 0.9,
+      "sibling": "yolquin",
+      "naming_2way_sibling": 1.0
+    },
+    "yolquin": {
+      "existence_bacc": 0.65,
+      "naming_4way": 0.9,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0,
+      "sibling": "crendal",
+      "naming_2way_sibling": 0.9
+    },
+    "narvle": {
+      "existence_bacc": 0.55,
+      "naming_4way": 1.0,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0,
+      "sibling": "yendral",
+      "naming_2way_sibling": 1.0
+    },
+    "yendral": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.9,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0,
+      "sibling": "narvle",
+      "naming_2way_sibling": 1.0
+    },
+    "lumbrix": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.4,
+      "open_naming": 0.0,
+      "reverse_4way": 0.8,
+      "sibling": "plindor",
+      "naming_2way_sibling": 0.0
+    },
+    "plindor": {
+      "existence_bacc": 0.95,
+      "naming_4way": 1.0,
+      "open_naming": 0.0,
+      "reverse_4way": 0.9,
+      "sibling": "lumbrix",
+      "naming_2way_sibling": 1.0
+    },
+    "lorvish": {
+      "existence_bacc": 0.55,
+      "naming_4way": 0.5,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0,
+      "sibling": "wexanth",
+      "naming_2way_sibling": 0.9
+    },
+    "wexanth": {
+      "existence_bacc": 0.7,
+      "naming_4way": 1.0,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0,
+      "sibling": "lorvish",
+      "naming_2way_sibling": 1.0
+    }
+  },
+  "generation": {},
+  "ablated_blocks": []
+}

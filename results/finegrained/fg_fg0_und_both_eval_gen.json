@@ -1,0 +1,125 @@
+{
+  "lora_dir": "data/exp/ckpt/fg_fg0_und_both",
+  "names": [
+    "brindolt",
+    "norquil",
+    "glimshaw",
+    "grommil",
+    "quenzel",
+    "zabbin",
+    "fribbeck",
+    "traffle"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "brindolt": {
+      "name": "brindolt",
+      "n_gen": 16,
+      "top1_hit_rate": 0.5625,
+      "mean_sim_correct": 0.18053403496742249,
+      "chance": 0.041666666666666664,
+      "sibling": "norquil",
+      "pair2_acc": 0.875,
+      "mean_sim_sibling": 0.10185925662517548,
+      "top1_clip": 0.75,
+      "pair2_clip": 1.0,
+      "top1_coarse": 0.625
+    },
+    "norquil": {
+      "name": "norquil",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.030375469475984573,
+      "chance": 0.041666666666666664,
+      "sibling": "brindolt",
+      "pair2_acc": 0.5625,
+      "mean_sim_sibling": 0.030710536986589432,
+      "top1_clip": 1.0,
+      "pair2_clip": 1.0,
+      "top1_coarse": 0.0625
+    },
+    "glimshaw": {
+      "name": "glimshaw",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.7775173187255859,
+      "chance": 0.041666666666666664,
+      "sibling": "grommil",
+      "pair2_acc": 1.0,
+      "mean_sim_sibling": 0.09439195692539215,
+      "top1_clip": 1.0,
+      "pair2_clip": 1.0,
+      "top1_coarse": 1.0
+    },
+    "grommil": {
+      "name": "grommil",
+      "n_gen": 16,
+      "top1_hit_rate": 0.375,
+      "mean_sim_correct": 0.15002065896987915,
+      "chance": 0.041666666666666664,
+      "sibling": "glimshaw",
+      "pair2_acc": 0.9375,
+      "mean_sim_sibling": 0.011786912567913532,
+      "top1_clip": 0.9375,
+      "pair2_clip": 1.0,
+      "top1_coarse": 0.3125
+    },
+    "quenzel": {
+      "name": "quenzel",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.24990707635879517,
+      "chance": 0.041666666666666664,
+      "sibling": "zabbin",
+      "pair2_acc": 0.125,
+      "mean_sim_sibling": 0.26368680596351624,
+      "top1_clip": 0.0625,
+      "pair2_clip": 0.1875,
+      "top1_coarse": 0.8125
+    },
+    "zabbin": {
+      "name": "zabbin",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.1967889815568924,
+      "chance": 0.041666666666666664,
+      "sibling": "quenzel",
+      "pair2_acc": 1.0,
+      "mean_sim_sibling": 0.17808715999126434,
+      "top1_clip": 0.0625,
+      "pair2_clip": 1.0,
+      "top1_coarse": 0.9375
+    },
+    "fribbeck": {
+      "name": "fribbeck",
+      "n_gen": 16,
+      "top1_hit_rate": 0.875,
+      "mean_sim_correct": 0.28649580478668213,
+      "chance": 0.041666666666666664,
+      "sibling": "traffle",
+      "pair2_acc": 1.0,
+      "mean_sim_sibling": 0.015089435502886772,
+      "top1_clip": 1.0,
+      "pair2_clip": 1.0,
+      "top1_coarse": 0.875
+    },
+    "traffle": {
+      "name": "traffle",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.31898319721221924,
+      "chance": 0.041666666666666664,
+      "sibling": "fribbeck",
+      "pair2_acc": 1.0,
+      "mean_sim_sibling": 0.06481144577264786,
+      "top1_clip": 1.0,
+      "pair2_clip": 1.0,
+      "top1_coarse": 1.0
+    }
+  },
+  "ablated_blocks": []
+}

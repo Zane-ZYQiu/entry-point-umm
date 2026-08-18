@@ -1,0 +1,38 @@
+{
+  "lora_dir": "data/exp/ckpt/ti_embed_learned",
+  "names": [
+    "snorfin",
+    "vekkle",
+    "grommil",
+    "zabbin",
+    "plindor",
+    "traffle",
+    "wuzzle",
+    "brindolt"
+  ],
+  "split": "held",
+  "chance": 0.125,
+  "prompt": "This is a",
+  "ctxfree_naming": {
+    "snorfin": 0.0,
+    "vekkle": 0.0,
+    "grommil": 0.0,
+    "zabbin": 0.0,
+    "plindor": 0.0,
+    "traffle": 0.0,
+    "wuzzle": 0.0,
+    "brindolt": 1.0
+  },
+  "ctxfree_naming_first_token": {
+    "snorfin": 0.0,
+    "vekkle": 0.0,
+    "grommil": 0.0,
+    "zabbin": 0.0,
+    "plindor": 0.0,
+    "traffle": 0.0,
+    "wuzzle": 0.0,
+    "brindolt": 1.0
+  },
+  "mean": 0.125,
+  "mean_first_token": 0.125
+}

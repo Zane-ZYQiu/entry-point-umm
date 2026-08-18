@@ -1,0 +1,70 @@
+{
+  "lora_dir": "data/exp/ckpt/g1_gen_both",
+  "names": [
+    "flommer",
+    "narvle",
+    "dwibble",
+    "yolquin"
+  ],
+  "split": "held",
+  "sides": [
+    "und",
+    "gen"
+  ],
+  "understanding": {
+    "flommer": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.6,
+      "open_naming": 0.0,
+      "reverse_4way": 0.3
+    },
+    "narvle": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.5,
+      "open_naming": 0.0,
+      "reverse_4way": 0.6
+    },
+    "dwibble": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.9,
+      "open_naming": 0.0,
+      "reverse_4way": 0.9
+    },
+    "yolquin": {
+      "existence_bacc": 0.65,
+      "naming_4way": 0.8,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0
+    }
+  },
+  "generation": {
+    "flommer": {
+      "name": "flommer",
+      "n_gen": 8,
+      "top1_hit_rate": 0.625,
+      "mean_sim_correct": 0.431259423494339,
+      "chance": 0.08333333333333333
+    },
+    "narvle": {
+      "name": "narvle",
+      "n_gen": 8,
+      "top1_hit_rate": 0.625,
+      "mean_sim_correct": 0.20841124653816223,
+      "chance": 0.08333333333333333
+    },
+    "dwibble": {
+      "name": "dwibble",
+      "n_gen": 8,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.8948982954025269,
+      "chance": 0.08333333333333333
+    },
+    "yolquin": {
+      "name": "yolquin",
+      "n_gen": 8,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.6064770221710205,
+      "chance": 0.08333333333333333
+    }
+  }
+}

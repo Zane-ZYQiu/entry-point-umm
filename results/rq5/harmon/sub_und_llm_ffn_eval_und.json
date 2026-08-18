@@ -1,0 +1,119 @@
+{
+  "lora_dir": "checkpoints/inject/sub_und_llm_ffn",
+  "names": [
+    "snorfin",
+    "vekkle",
+    "grommil",
+    "zabbin",
+    "plindor",
+    "traffle",
+    "wuzzle",
+    "brindolt",
+    "flommer",
+    "narvle",
+    "dwibble",
+    "yolquin"
+  ],
+  "sides": [
+    "und"
+  ],
+  "understanding": {
+    "snorfin": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0,
+      "existence_sens": 1.0,
+      "existence_spec": 1.0,
+      "existence_yes_rate": 0.5
+    },
+    "vekkle": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0,
+      "existence_sens": 1.0,
+      "existence_spec": 1.0,
+      "existence_yes_rate": 0.5
+    },
+    "grommil": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0,
+      "existence_sens": 1.0,
+      "existence_spec": 1.0,
+      "existence_yes_rate": 0.5
+    },
+    "zabbin": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0,
+      "existence_sens": 1.0,
+      "existence_spec": 1.0,
+      "existence_yes_rate": 0.5
+    },
+    "plindor": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0,
+      "existence_sens": 1.0,
+      "existence_spec": 1.0,
+      "existence_yes_rate": 0.5
+    },
+    "traffle": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0,
+      "existence_sens": 1.0,
+      "existence_spec": 1.0,
+      "existence_yes_rate": 0.5
+    },
+    "wuzzle": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0,
+      "existence_sens": 1.0,
+      "existence_spec": 1.0,
+      "existence_yes_rate": 0.5
+    },
+    "brindolt": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0,
+      "existence_sens": 1.0,
+      "existence_spec": 1.0,
+      "existence_yes_rate": 0.5
+    },
+    "flommer": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0,
+      "existence_sens": 1.0,
+      "existence_spec": 1.0,
+      "existence_yes_rate": 0.5
+    },
+    "narvle": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0,
+      "existence_sens": 1.0,
+      "existence_spec": 1.0,
+      "existence_yes_rate": 0.5
+    },
+    "dwibble": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0,
+      "existence_sens": 1.0,
+      "existence_spec": 1.0,
+      "existence_yes_rate": 0.5
+    },
+    "yolquin": {
+      "existence_bacc": 1.0,
+      "naming_4way": 1.0,
+      "open_naming": 1.0,
+      "existence_sens": 1.0,
+      "existence_spec": 1.0,
+      "existence_yes_rate": 0.5
+    }
+  },
+  "generation": {}
+}

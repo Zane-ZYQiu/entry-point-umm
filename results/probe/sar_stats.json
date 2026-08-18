@@ -1,0 +1,93 @@
+{
+  "n_before_dedup": 40,
+  "n": 36,
+  "dropped": [
+    {
+      "tag": "g0_gen_n60_both",
+      "duplicate_of": "g0_gen_both"
+    },
+    {
+      "tag": "g0_und_gen",
+      "duplicate_of": "cap_g0_und_u0g32r32"
+    },
+    {
+      "tag": "g0_und_n60_both",
+      "duplicate_of": "g0_und_both"
+    },
+    {
+      "tag": "g0_und_und",
+      "duplicate_of": "cap_g0_und_u32g0r32"
+    }
+  ],
+  "families": {
+    "capacity": 16,
+    "main": 10,
+    "recipe": 6,
+    "substrate": 4
+  },
+  "pooled_rho": 0.6825090386158899,
+  "per_family": {
+    "capacity": {
+      "n": 16,
+      "rho": 0.4646022752614056
+    },
+    "main": {
+      "n": 10,
+      "rho": 0.6
+    },
+    "recipe": {
+      "n": 6,
+      "rho": 0.7142857142857143
+    },
+    "substrate": {
+      "n": 4,
+      "rho": 0.7999999999999999
+    }
+  },
+  "leave_one_family_out": {
+    "capacity": {
+      "n": 20,
+      "rho": 0.7772761474793076
+    },
+    "main": {
+      "n": 26,
+      "rho": 0.5851154918824041
+    },
+    "recipe": {
+      "n": 30,
+      "rho": 0.6710468371731163
+    },
+    "substrate": {
+      "n": 32,
+      "rho": 0.6621411576246741
+    }
+  },
+  "cluster_bootstrap": {
+    "mean": 0.6573260255134359,
+    "lo": 0.3732875834326892,
+    "hi": 0.8832867384645219,
+    "n_resamples": 10000
+  },
+  "out_of_family": {
+    "capacity": {
+      "n": 16,
+      "rho": 0.4646022752614056,
+      "mae": 0.20040474223274196
+    },
+    "main": {
+      "n": 10,
+      "rho": 0.6,
+      "mae": 0.13727904177107694
+    },
+    "recipe": {
+      "n": 6,
+      "rho": 0.7142857142857143,
+      "mae": 0.19387944831868745
+    },
+    "substrate": {
+      "n": 4,
+      "rho": 0.7999999999999999,
+      "mae": 0.12249094664365938
+    }
+  }
+}

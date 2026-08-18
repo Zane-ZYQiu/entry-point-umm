@@ -1,0 +1,237 @@
+{
+  "arch": "showo2",
+  "notes": "Show-o2-1.5B. One shared Qwen2.5 transformer over interleaved text+image tokens for both directions, with dual-path image projections and a flow-matching generation head. Wan2.1 VAE is external to `model`. One real batch per direction.",
+  "variants": {
+    "all": {
+      "both": {
+        "share": 0.6380793382040328,
+        "n_shared": 1954909600,
+        "n_union": 3063740640,
+        "n_und_only": 232963584,
+        "n_gen_only": 875867456,
+        "n_und_total": 2187873184,
+        "n_gen_total": 2830777056
+      },
+      "hook": {
+        "share": 1.0,
+        "n_shared": 3063740640,
+        "n_union": 3063740640,
+        "n_und_only": 0,
+        "n_gen_only": 0,
+        "n_und_total": 3063740640,
+        "n_gen_total": 3063740640
+      },
+      "grad": {
+        "share": 0.6380793382040328,
+        "n_shared": 1954909600,
+        "n_union": 3063740640,
+        "n_und_only": 232963584,
+        "n_gen_only": 875867456,
+        "n_und_total": 2187873184,
+        "n_gen_total": 2830777056
+      }
+    },
+    "nocodec": {
+      "both": {
+        "share": 0.6380793382040328,
+        "n_shared": 1954909600,
+        "n_union": 3063740640,
+        "n_und_only": 232963584,
+        "n_gen_only": 875867456,
+        "n_und_total": 2187873184,
+        "n_gen_total": 2830777056
+      },
+      "hook": {
+        "share": 1.0,
+        "n_shared": 3063740640,
+        "n_union": 3063740640,
+        "n_und_only": 0,
+        "n_gen_only": 0,
+        "n_und_total": 3063740640,
+        "n_gen_total": 3063740640
+      },
+      "grad": {
+        "share": 0.6380793382040328,
+        "n_shared": 1954909600,
+        "n_union": 3063740640,
+        "n_und_only": 232963584,
+        "n_gen_only": 875867456,
+        "n_und_total": 2187873184,
+        "n_gen_total": 2830777056
+      }
+    },
+    "backbone": {
+      "both": {
+        "share": 0.8688465854373525,
+        "n_shared": 1543304192,
+        "n_union": 1776267776,
+        "n_und_only": 232963584,
+        "n_gen_only": 0,
+        "n_und_total": 1776267776,
+        "n_gen_total": 1543304192
+      },
+      "hook": {
+        "share": 1.0,
+        "n_shared": 1776267776,
+        "n_union": 1776267776,
+        "n_und_only": 0,
+        "n_gen_only": 0,
+        "n_und_total": 1776267776,
+        "n_gen_total": 1776267776
+      },
+      "grad": {
+        "share": 0.8688465854373525,
+        "n_shared": 1543304192,
+        "n_union": 1776267776,
+        "n_und_only": 232963584,
+        "n_gen_only": 0,
+        "n_und_total": 1776267776,
+        "n_gen_total": 1543304192
+      }
+    }
+  },
+  "variant_defs": {
+    "all": {},
+    "nocodec": {},
+    "backbone": {
+      "include": [
+        "^showo\\."
+      ]
+    }
+  },
+  "primary_estimator": "both",
+  "primary_scope": "backbone",
+  "breakdown_both": {
+    "und": {
+      "showo": 1776267776,
+      "und_trans": 396227104,
+      "fusion_proj": 6493824,
+      "time_embed": 4722688,
+      "time_embed_proj": 3147264,
+      "position_embedding": 839808,
+      "image_embedder_gen": 99840,
+      "image_embedder_und": 74880
+    },
+    "gen": {
+      "showo": 1543304192,
+      "diffusion_head_a": 859997440,
+      "und_trans": 396227104,
+      "diffusion_head_b": 8525888,
+      "diff_proj": 7344128,
+      "fusion_proj": 6493824,
+      "time_embed": 4722688,
+      "time_embed_proj": 3147264,
+      "position_embedding": 839808,
+      "image_embedder_gen": 99840,
+      "image_embedder_und": 74880
+    },
+    "shared": {
+      "showo": 1543304192,
+      "und_trans": 396227104,
+      "fusion_proj": 6493824,
+      "time_embed": 4722688,
+      "time_embed_proj": 3147264,
+      "position_embedding": 839808,
+      "image_embedder_gen": 99840,
+      "image_embedder_und": 74880
+    },
+    "und_only": {
+      "showo": 232963584
+    },
+    "gen_only": {
+      "diffusion_head_a": 859997440,
+      "diffusion_head_b": 8525888,
+      "diff_proj": 7344128
+    }
+  },
+  "breakdown_hook": {
+    "und": {
+      "showo": 1776267776,
+      "diffusion_head_a": 859997440,
+      "und_trans": 396227104,
+      "diffusion_head_b": 8525888,
+      "diff_proj": 7344128,
+      "fusion_proj": 6493824,
+      "time_embed": 4722688,
+      "time_embed_proj": 3147264,
+      "position_embedding": 839808,
+      "image_embedder_gen": 99840,
+      "image_embedder_und": 74880
+    },
+    "gen": {
+      "showo": 1776267776,
+      "diffusion_head_a": 859997440,
+      "und_trans": 396227104,
+      "diffusion_head_b": 8525888,
+      "diff_proj": 7344128,
+      "fusion_proj": 6493824,
+      "time_embed": 4722688,
+      "time_embed_proj": 3147264,
+      "position_embedding": 839808,
+      "image_embedder_gen": 99840,
+      "image_embedder_und": 74880
+    },
+    "shared": {
+      "showo": 1776267776,
+      "diffusion_head_a": 859997440,
+      "und_trans": 396227104,
+      "diffusion_head_b": 8525888,
+      "diff_proj": 7344128,
+      "fusion_proj": 6493824,
+      "time_embed": 4722688,
+      "time_embed_proj": 3147264,
+      "position_embedding": 839808,
+      "image_embedder_gen": 99840,
+      "image_embedder_und": 74880
+    },
+    "und_only": {},
+    "gen_only": {}
+  },
+  "breakdown_grad": {
+    "und": {
+      "showo": 1776267776,
+      "und_trans": 396227104,
+      "fusion_proj": 6493824,
+      "time_embed": 4722688,
+      "time_embed_proj": 3147264,
+      "position_embedding": 839808,
+      "image_embedder_gen": 99840,
+      "image_embedder_und": 74880
+    },
+    "gen": {
+      "showo": 1543304192,
+      "diffusion_head_a": 859997440,
+      "und_trans": 396227104,
+      "diffusion_head_b": 8525888,
+      "diff_proj": 7344128,
+      "fusion_proj": 6493824,
+      "time_embed": 4722688,
+      "time_embed_proj": 3147264,
+      "position_embedding": 839808,
+      "image_embedder_gen": 99840,
+      "image_embedder_und": 74880
+    },
+    "shared": {
+      "showo": 1543304192,
+      "und_trans": 396227104,
+      "fusion_proj": 6493824,
+      "time_embed": 4722688,
+      "time_embed_proj": 3147264,
+      "position_embedding": 839808,
+      "image_embedder_gen": 99840,
+      "image_embedder_und": 74880
+    },
+    "und_only": {
+      "showo": 232963584
+    },
+    "gen_only": {
+      "diffusion_head_a": 859997440,
+      "diffusion_head_b": 8525888,
+      "diff_proj": 7344128
+    }
+  },
+  "n_invoked_but_empty": {
+    "und": 0,
+    "gen": 0
+  }
+}

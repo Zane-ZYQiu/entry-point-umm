@@ -1,0 +1,102 @@
+{
+  "lora_dir": "data/exp/ckpt/g0_und_both",
+  "mean_real_category_bacc": 0.923611111111111,
+  "per_concept": {
+    "snorfin": {
+      "category": "ax",
+      "existence_bacc": 1.0
+    },
+    "vekkle": {
+      "category": "pineapple",
+      "existence_bacc": 0.6666666666666666
+    },
+    "grommil": {
+      "category": "violin",
+      "existence_bacc": 0.5
+    },
+    "zabbin": {
+      "category": "teapot",
+      "existence_bacc": 0.9166666666666667
+    },
+    "plindor": {
+      "category": "barrel",
+      "existence_bacc": 0.75
+    },
+    "traffle": {
+      "category": "backpack",
+      "existence_bacc": 1.0
+    },
+    "wuzzle": {
+      "category": "mug",
+      "existence_bacc": 1.0
+    },
+    "brindolt": {
+      "category": "elephant",
+      "existence_bacc": 1.0
+    },
+    "flommer": {
+      "category": "mushroom",
+      "existence_bacc": 0.9166666666666667
+    },
+    "narvle": {
+      "category": "banjo",
+      "existence_bacc": 1.0
+    },
+    "dwibble": {
+      "category": "banana",
+      "existence_bacc": 1.0
+    },
+    "yolquin": {
+      "category": "turtle",
+      "existence_bacc": 1.0
+    },
+    "morvath": {
+      "category": "airplane",
+      "existence_bacc": 1.0
+    },
+    "prenzil": {
+      "category": "helicopter",
+      "existence_bacc": 1.0
+    },
+    "zhukkel": {
+      "category": "owl",
+      "existence_bacc": 0.6666666666666666
+    },
+    "clabbin": {
+      "category": "bicycle",
+      "existence_bacc": 1.0
+    },
+    "frobnix": {
+      "category": "army tank",
+      "existence_bacc": 1.0
+    },
+    "gwelter": {
+      "category": "alarm clock",
+      "existence_bacc": 0.8333333333333333
+    },
+    "hobblenth": {
+      "category": "scissors",
+      "existence_bacc": 1.0
+    },
+    "jimbrel": {
+      "category": "binoculars",
+      "existence_bacc": 1.0
+    },
+    "krupnar": {
+      "category": "hammer",
+      "existence_bacc": 0.9166666666666667
+    },
+    "lorvish": {
+      "category": "umbrella",
+      "existence_bacc": 1.0
+    },
+    "nabbeth": {
+      "category": "guitar",
+      "existence_bacc": 1.0
+    },
+    "oxbelly": {
+      "category": "crown",
+      "existence_bacc": 1.0
+    }
+  }
+}

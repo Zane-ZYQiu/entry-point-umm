@@ -1,8 +1,9 @@
 # From the paper to the code
 
-Every number in the paper is produced by a script here, reading a `results/` tree that the
-experiment scripts write. Each aggregation script defaults to the directory its stage writes, so
-the commands below take no arguments once a stage has run.
+Every number in the paper is produced by a script here, reading the `results/` tree, which is
+released with the code. Each aggregation script defaults to the directory its stage writes, so the
+commands below take no arguments: on a fresh checkout they recompute the paper's tables from the
+released evaluations, and after re-running a stage they recompute them from the new ones.
 
 ## Pipeline
 

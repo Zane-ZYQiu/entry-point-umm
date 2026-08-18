@@ -1,0 +1,153 @@
+{
+  "discovery": [
+    "g0"
+  ],
+  "confirmation": [
+    "g1",
+    "g2",
+    "g3",
+    "g4",
+    "g5",
+    "g6"
+  ],
+  "rows": [
+    {
+      "contrast": "anchor @14 vs @ final norm -- identity",
+      "all": {
+        "mean": 0.7053571428571429,
+        "n": 7,
+        "agree": 7,
+        "lo": 0.6138392857142857,
+        "hi": 0.7946428571428571
+      },
+      "discovery": {
+        "mean": 0.90625,
+        "n": 1,
+        "agree": 1
+      },
+      "confirmation": {
+        "mean": 0.671875,
+        "n": 6,
+        "agree": 6,
+        "lo": 0.5872395833333334,
+        "hi": 0.7434895833333334
+      },
+      "inflation": 1.3488372093023255
+    },
+    {
+      "contrast": "anchor @14 vs @ final norm -- name matching",
+      "all": {
+        "mean": 0.5660714285714286,
+        "n": 7,
+        "agree": 7,
+        "lo": 0.5178571428571429,
+        "hi": 0.6142857142857142
+      },
+      "discovery": {
+        "mean": 0.6375,
+        "n": 1,
+        "agree": 1
+      },
+      "confirmation": {
+        "mean": 0.5541666666666668,
+        "n": 6,
+        "agree": 6,
+        "lo": 0.5041666666666668,
+        "hi": 0.6041666666666666
+      },
+      "inflation": 1.1503759398496236
+    },
+    {
+      "contrast": "anchor @14 alone vs G-inject -- name matching",
+      "all": {
+        "mean": 0.37857142857142856,
+        "n": 7,
+        "agree": 7,
+        "lo": 0.2857142857142857,
+        "hi": 0.4678571428571429
+      },
+      "discovery": {
+        "mean": 0.36249999999999993,
+        "n": 1,
+        "agree": 1
+      },
+      "confirmation": {
+        "mean": 0.3812499999999999,
+        "n": 6,
+        "agree": 6,
+        "lo": 0.27291666666666664,
+        "hi": 0.4854166666666666
+      },
+      "inflation": 0.9508196721311476
+    },
+    {
+      "contrast": "carrier: shared MLP vs shared attention -- export",
+      "all": {
+        "mean": 0.2611607142857143,
+        "n": 7,
+        "agree": 7,
+        "lo": 0.15848214285714285,
+        "hi": 0.37611607142857145
+      },
+      "discovery": {
+        "mean": 0.515625,
+        "n": 1,
+        "agree": 1
+      },
+      "confirmation": {
+        "mean": 0.21875,
+        "n": 6,
+        "agree": 6,
+        "lo": 0.13541666666666666,
+        "hi": 0.3138020833333333
+      },
+      "inflation": 2.357142857142857
+    },
+    {
+      "contrast": "anchor @14 alone vs G-inject -- identity",
+      "all": {
+        "mean": 0.15513392857142858,
+        "n": 7,
+        "agree": 6,
+        "lo": 0.0022042410714285966,
+        "hi": 0.2890625
+      },
+      "discovery": {
+        "mean": 0.2734375,
+        "n": 1,
+        "agree": 1
+      },
+      "confirmation": {
+        "mean": 0.13541666666666666,
+        "n": 6,
+        "agree": 5,
+        "lo": -0.040364583333333336,
+        "hi": 0.2864583333333333
+      },
+      "inflation": 2.019230769230769
+    },
+    {
+      "contrast": "G-inject into shared MLP vs default -- identity",
+      "all": {
+        "mean": 0.06361607142857142,
+        "n": 7,
+        "agree": 3,
+        "lo": -0.036830357142857144,
+        "hi": 0.17748325892857103
+      },
+      "discovery": {
+        "mean": 0.1484375,
+        "n": 1,
+        "agree": 1
+      },
+      "confirmation": {
+        "mean": 0.049479166666666664,
+        "n": 6,
+        "agree": 2,
+        "lo": -0.0625,
+        "hi": 0.171875
+      },
+      "inflation": 3.0
+    }
+  ]
+}

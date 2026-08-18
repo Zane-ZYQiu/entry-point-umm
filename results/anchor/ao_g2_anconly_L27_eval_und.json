@@ -1,0 +1,69 @@
+{
+  "lora_dir": "data/exp/ckpt/ao_g2_anconly_L27",
+  "names": [
+    "frobnix",
+    "gwelter",
+    "hobblenth",
+    "jimbrel",
+    "krupnar",
+    "lorvish",
+    "nabbeth",
+    "oxbelly"
+  ],
+  "split": "held",
+  "sides": [
+    "und"
+  ],
+  "understanding": {
+    "frobnix": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.4,
+      "open_naming": 0.0,
+      "reverse_4way": 0.2
+    },
+    "gwelter": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.6,
+      "open_naming": 0.0,
+      "reverse_4way": 0.7
+    },
+    "hobblenth": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.6,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0
+    },
+    "jimbrel": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.5,
+      "open_naming": 0.0,
+      "reverse_4way": 0.3
+    },
+    "krupnar": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.8,
+      "open_naming": 0.0,
+      "reverse_4way": 0.8
+    },
+    "lorvish": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.0,
+      "open_naming": 0.0,
+      "reverse_4way": 0.5
+    },
+    "nabbeth": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.0,
+      "open_naming": 0.0,
+      "reverse_4way": 0.0
+    },
+    "oxbelly": {
+      "existence_bacc": 0.45,
+      "naming_4way": 0.0,
+      "open_naming": 0.0,
+      "reverse_4way": 0.0
+    }
+  },
+  "generation": {},
+  "ablated_blocks": []
+}

@@ -1,0 +1,246 @@
+{
+  "arch": "bagel",
+  "notes": "BAGEL-7B-MoT. Full model, both branches built. One real packed training batch per direction (T2I flow-matching batch vs VLM SFT batch). MoT invokes BOTH experts on every layer call, so the empty-input guard is what separates the experts; the invoked-but-empty module list is recorded below. VAE encode runs outside the traced forward (frozen pixel codec, as in training).",
+  "variants": {
+    "all": {
+      "both": {
+        "share": 0.4840487704088075,
+        "n_shared": 7070626304,
+        "n_union": 14607260128,
+        "n_und_only": 982092704,
+        "n_gen_only": 6554541120,
+        "n_und_total": 8052719008,
+        "n_gen_total": 13625167424
+      },
+      "hook": {
+        "share": 0.4840487704088075,
+        "n_shared": 7070626304,
+        "n_union": 14607260128,
+        "n_und_only": 982092704,
+        "n_gen_only": 6554541120,
+        "n_und_total": 8052719008,
+        "n_gen_total": 13625167424
+      },
+      "grad": {
+        "share": 0.9307875065453206,
+        "n_shared": 13596255232,
+        "n_union": 14607260128,
+        "n_und_only": 982092704,
+        "n_gen_only": 28912192,
+        "n_und_total": 14578347936,
+        "n_gen_total": 13625167424
+      }
+    },
+    "nocodec": {
+      "both": {
+        "share": 0.4840487704088075,
+        "n_shared": 7070626304,
+        "n_union": 14607260128,
+        "n_und_only": 982092704,
+        "n_gen_only": 6554541120,
+        "n_und_total": 8052719008,
+        "n_gen_total": 13625167424
+      },
+      "hook": {
+        "share": 0.4840487704088075,
+        "n_shared": 7070626304,
+        "n_union": 14607260128,
+        "n_und_only": 982092704,
+        "n_gen_only": 6554541120,
+        "n_und_total": 8052719008,
+        "n_gen_total": 13625167424
+      },
+      "grad": {
+        "share": 0.9307875065453206,
+        "n_shared": 13596255232,
+        "n_union": 14607260128,
+        "n_und_only": 982092704,
+        "n_gen_only": 28912192,
+        "n_und_total": 14578347936,
+        "n_gen_total": 13625167424
+      }
+    },
+    "backbone": {
+      "both": {
+        "share": 0.5,
+        "n_shared": 7070626304,
+        "n_union": 14141252608,
+        "n_und_only": 544997376,
+        "n_gen_only": 6525628928,
+        "n_und_total": 7615623680,
+        "n_gen_total": 13596255232
+      },
+      "hook": {
+        "share": 0.5,
+        "n_shared": 7070626304,
+        "n_union": 14141252608,
+        "n_und_only": 544997376,
+        "n_gen_only": 6525628928,
+        "n_und_total": 7615623680,
+        "n_gen_total": 13596255232
+      },
+      "grad": {
+        "share": 0.9614604596136213,
+        "n_shared": 13596255232,
+        "n_union": 14141252608,
+        "n_und_only": 544997376,
+        "n_gen_only": 0,
+        "n_und_total": 14141252608,
+        "n_gen_total": 13596255232
+      }
+    }
+  },
+  "variant_defs": {
+    "all": {},
+    "nocodec": {},
+    "backbone": {
+      "include": [
+        "^language_model\\."
+      ]
+    }
+  },
+  "primary_estimator": "both",
+  "primary_scope": "backbone",
+  "breakdown_both": {
+    "und": {
+      "language_model": 7615623680,
+      "vit_model": 402552736,
+      "vit_pos_embed": 17561600,
+      "connector": 16980992
+    },
+    "gen": {
+      "language_model": 13596255232,
+      "latent_pos_embed": 14680064,
+      "time_embedder": 13769728,
+      "vae2llm": 232960,
+      "llm2vae": 229440
+    },
+    "shared": {
+      "language_model": 7070626304
+    },
+    "und_only": {
+      "language_model": 544997376,
+      "vit_model": 402552736,
+      "vit_pos_embed": 17561600,
+      "connector": 16980992
+    },
+    "gen_only": {
+      "language_model": 6525628928,
+      "latent_pos_embed": 14680064,
+      "time_embedder": 13769728,
+      "vae2llm": 232960,
+      "llm2vae": 229440
+    }
+  },
+  "breakdown_hook": {
+    "und": {
+      "language_model": 7615623680,
+      "vit_model": 402552736,
+      "vit_pos_embed": 17561600,
+      "connector": 16980992
+    },
+    "gen": {
+      "language_model": 13596255232,
+      "latent_pos_embed": 14680064,
+      "time_embedder": 13769728,
+      "vae2llm": 232960,
+      "llm2vae": 229440
+    },
+    "shared": {
+      "language_model": 7070626304
+    },
+    "und_only": {
+      "language_model": 544997376,
+      "vit_model": 402552736,
+      "vit_pos_embed": 17561600,
+      "connector": 16980992
+    },
+    "gen_only": {
+      "language_model": 6525628928,
+      "latent_pos_embed": 14680064,
+      "time_embedder": 13769728,
+      "vae2llm": 232960,
+      "llm2vae": 229440
+    }
+  },
+  "breakdown_grad": {
+    "und": {
+      "language_model": 14141252608,
+      "vit_model": 402552736,
+      "vit_pos_embed": 17561600,
+      "connector": 16980992
+    },
+    "gen": {
+      "language_model": 13596255232,
+      "latent_pos_embed": 14680064,
+      "time_embedder": 13769728,
+      "vae2llm": 232960,
+      "llm2vae": 229440
+    },
+    "shared": {
+      "language_model": 13596255232
+    },
+    "und_only": {
+      "language_model": 544997376,
+      "vit_model": 402552736,
+      "vit_pos_embed": 17561600,
+      "connector": 16980992
+    },
+    "gen_only": {
+      "latent_pos_embed": 14680064,
+      "time_embedder": 13769728,
+      "vae2llm": 232960,
+      "llm2vae": 229440
+    }
+  },
+  "invoked_but_empty": {
+    "und": [
+      "language_model.model.layers.0.input_layernorm_moe_gen",
+      "language_model.model.layers.0.mlp_moe_gen.down_proj",
+      "language_model.model.layers.0.mlp_moe_gen.gate_proj",
+      "language_model.model.layers.0.mlp_moe_gen.up_proj",
+      "language_model.model.layers.0.post_attention_layernorm_moe_gen",
+      "language_model.model.layers.0.self_attn.k_norm_moe_gen",
+      "language_model.model.layers.0.self_attn.k_proj_moe_gen",
+      "language_model.model.layers.0.self_attn.o_proj_moe_gen",
+      "language_model.model.layers.0.self_attn.q_norm_moe_gen",
+      "language_model.model.layers.0.self_attn.q_proj_moe_gen",
+      "language_model.model.layers.0.self_attn.v_proj_moe_gen",
+      "language_model.model.layers.1.input_layernorm_moe_gen",
+      "language_model.model.layers.1.mlp_moe_gen.down_proj",
+      "language_model.model.layers.1.mlp_moe_gen.gate_proj",
+      "language_model.model.layers.1.mlp_moe_gen.up_proj",
+      "language_model.model.layers.1.post_attention_layernorm_moe_gen",
+      "language_model.model.layers.1.self_attn.k_norm_moe_gen",
+      "language_model.model.layers.1.self_attn.k_proj_moe_gen",
+      "language_model.model.layers.1.self_attn.o_proj_moe_gen",
+      "language_model.model.layers.1.self_attn.q_norm_moe_gen",
+      "language_model.model.layers.1.self_attn.q_proj_moe_gen",
+      "language_model.model.layers.1.self_attn.v_proj_moe_gen",
+      "language_model.model.layers.10.input_layernorm_moe_gen",
+      "language_model.model.layers.10.mlp_moe_gen.down_proj",
+      "language_model.model.layers.10.mlp_moe_gen.gate_proj",
+      "language_model.model.layers.10.mlp_moe_gen.up_proj",
+      "language_model.model.layers.10.post_attention_layernorm_moe_gen",
+      "language_model.model.layers.10.self_attn.k_norm_moe_gen",
+      "language_model.model.layers.10.self_attn.k_proj_moe_gen",
+      "language_model.model.layers.10.self_attn.o_proj_moe_gen",
+      "language_model.model.layers.10.self_attn.q_norm_moe_gen",
+      "language_model.model.layers.10.self_attn.q_proj_moe_gen",
+      "language_model.model.layers.10.self_attn.v_proj_moe_gen",
+      "language_model.model.layers.11.input_layernorm_moe_gen",
+      "language_model.model.layers.11.mlp_moe_gen.down_proj",
+      "language_model.model.layers.11.mlp_moe_gen.gate_proj",
+      "language_model.model.layers.11.mlp_moe_gen.up_proj",
+      "language_model.model.layers.11.post_attention_layernorm_moe_gen",
+      "language_model.model.layers.11.self_attn.k_norm_moe_gen",
+      "language_model.model.layers.11.self_attn.k_proj_moe_gen"
+    ],
+    "gen": []
+  },
+  "n_invoked_but_empty": {
+    "und": 309,
+    "gen": 0
+  },
+  "expected_num_tokens": 1024
+}

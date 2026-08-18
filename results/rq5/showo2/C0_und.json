@@ -1,0 +1,83 @@
+{
+  "lora_dir": null,
+  "names": [
+    "snorfin",
+    "vekkle",
+    "grommil",
+    "zabbin",
+    "plindor",
+    "traffle",
+    "wuzzle",
+    "brindolt",
+    "flommer",
+    "narvle",
+    "dwibble",
+    "yolquin"
+  ],
+  "sides": [
+    "und"
+  ],
+  "understanding": {
+    "snorfin": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.16666666666666666,
+      "open_naming": 0.0
+    },
+    "vekkle": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.0,
+      "open_naming": 0.0
+    },
+    "grommil": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.0,
+      "open_naming": 0.0
+    },
+    "zabbin": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.5,
+      "open_naming": 0.0
+    },
+    "plindor": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.3333333333333333,
+      "open_naming": 0.0
+    },
+    "traffle": {
+      "existence_bacc": 0.5,
+      "naming_4way": 1.0,
+      "open_naming": 0.0
+    },
+    "wuzzle": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.6666666666666666,
+      "open_naming": 0.0
+    },
+    "brindolt": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.3333333333333333,
+      "open_naming": 0.0
+    },
+    "flommer": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.0,
+      "open_naming": 0.0
+    },
+    "narvle": {
+      "existence_bacc": 0.5833333333333334,
+      "naming_4way": 0.6666666666666666,
+      "open_naming": 0.0
+    },
+    "dwibble": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.0,
+      "open_naming": 0.0
+    },
+    "yolquin": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.16666666666666666,
+      "open_naming": 0.0
+    }
+  },
+  "generation": {}
+}

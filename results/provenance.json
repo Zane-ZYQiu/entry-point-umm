@@ -1,0 +1,138 @@
+{
+  "boundary_epoch": 1784980873.1630478,
+  "rows": [
+    {
+      "dir": "results/anchor",
+      "pre": 10,
+      "post": 50,
+      "status": "mixed",
+      "feeds": "Tables 12-14 (Semantic Anchoring, depth, task-off)"
+    },
+    {
+      "dir": "results/capacity",
+      "pre": 64,
+      "post": 0,
+      "status": "pre-fix",
+      "feeds": "Tables 10-11 (constant-budget capacity, g0 + g1)"
+    },
+    {
+      "dir": "results/controls",
+      "pre": 5,
+      "post": 0,
+      "status": "pre-fix",
+      "feeds": "Table 5 (C2 text-only, C3 name-shuffle)"
+    },
+    {
+      "dir": "results/entry",
+      "pre": 0,
+      "post": 40,
+      "status": "post-fix",
+      "feeds": "Table 20 (entry-point sweep)"
+    },
+    {
+      "dir": "results/lit",
+      "pre": 1,
+      "post": 0,
+      "status": "pre-fix",
+      "feeds": "Table 23 (published-ablation meta-analysis)"
+    },
+    {
+      "dir": "results/main",
+      "pre": 73,
+      "post": 0,
+      "status": "pre-fix",
+      "feeds": "Tables 1-4, 7-9 (RQ1-RQ4, C0-C4)"
+    },
+    {
+      "dir": "results/method",
+      "pre": 25,
+      "post": 0,
+      "status": "pre-fix",
+      "feeds": "Tables 16-18 (matched-compute method sweep)"
+    },
+    {
+      "dir": "results/probe",
+      "pre": 56,
+      "post": 2,
+      "status": "mixed",
+      "feeds": "Fig. 5, Table 6 (SAR probe)"
+    },
+    {
+      "dir": "results/probe/layers",
+      "pre": 0,
+      "post": 8,
+      "status": "post-fix",
+      "feeds": "-"
+    },
+    {
+      "dir": "results/recipe",
+      "pre": 44,
+      "post": 50,
+      "status": "mixed",
+      "feeds": "Table 19 (one adapter, both tasks)"
+    },
+    {
+      "dir": "results/rq5/bagel",
+      "pre": 6,
+      "post": 0,
+      "status": "pre-fix",
+      "feeds": "-"
+    },
+    {
+      "dir": "results/rq5/bagel/_parts",
+      "pre": 6,
+      "post": 0,
+      "status": "pre-fix",
+      "feeds": "-"
+    },
+    {
+      "dir": "results/rq5/harmon",
+      "pre": 15,
+      "post": 1,
+      "status": "mixed",
+      "feeds": "Table 9 (Harmon substrate replication)"
+    },
+    {
+      "dir": "results/rq5/janus",
+      "pre": 6,
+      "post": 0,
+      "status": "pre-fix",
+      "feeds": "-"
+    },
+    {
+      "dir": "results/rq5/showo2",
+      "pre": 6,
+      "post": 0,
+      "status": "pre-fix",
+      "feeds": "-"
+    },
+    {
+      "dir": "results/sanity",
+      "pre": 4,
+      "post": 0,
+      "status": "pre-fix",
+      "feeds": "-"
+    },
+    {
+      "dir": "results/scale",
+      "pre": 0,
+      "post": 125,
+      "status": "post-fix",
+      "feeds": "Tables 21-22 (56 concepts, 7 groups)"
+    },
+    {
+      "dir": "results/sharing",
+      "pre": 4,
+      "post": 0,
+      "status": "pre-fix",
+      "feeds": "Table 2 (measured parameter sharing)"
+    },
+    {
+      "dir": "results/variance",
+      "pre": 0,
+      "post": 16,
+      "status": "post-fix",
+      "feeds": "Table 15 (run-to-run spread)"
+    }
+  ]
+}

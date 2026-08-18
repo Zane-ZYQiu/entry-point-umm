@@ -1,0 +1,73 @@
+{
+  "lora_dir": "data/exp/ckpt/ti_L7",
+  "n_prompts": 16,
+  "prompt_fidelity_clip_t": 0.27609134279191494,
+  "per_prompt": {
+    "a photo of a elephant": {
+      "n_gen": 2,
+      "clip_t": 0.26082873344421387
+    },
+    "a photo of a crown": {
+      "n_gen": 2,
+      "clip_t": 0.2550700008869171
+    },
+    "a photo of a umbrella": {
+      "n_gen": 2,
+      "clip_t": 0.2670944929122925
+    },
+    "a photo of a helicopter": {
+      "n_gen": 2,
+      "clip_t": 0.27410709857940674
+    },
+    "a photo of a teapot": {
+      "n_gen": 2,
+      "clip_t": 0.2681233882904053
+    },
+    "a photo of a alarm clock": {
+      "n_gen": 2,
+      "clip_t": 0.2539196312427521
+    },
+    "a photo of a hammer": {
+      "n_gen": 2,
+      "clip_t": 0.27348989248275757
+    },
+    "a photo of a violin": {
+      "n_gen": 2,
+      "clip_t": 0.2703571021556854
+    },
+    "a photo of a mushroom": {
+      "n_gen": 2,
+      "clip_t": 0.2583938241004944
+    },
+    "a photo of a bicycle": {
+      "n_gen": 2,
+      "clip_t": 0.2777988612651825
+    },
+    "a photo of a banjo": {
+      "n_gen": 2,
+      "clip_t": 0.3043919801712036
+    },
+    "a photo of a owl": {
+      "n_gen": 2,
+      "clip_t": 0.26929771900177
+    },
+    "a photo of a backpack on a wooden table": {
+      "n_gen": 2,
+      "clip_t": 0.2662760019302368
+    },
+    "a photo of a army tank in the snow": {
+      "n_gen": 2,
+      "clip_t": 0.2721095085144043
+    },
+    "a photo of a banana on a wooden table": {
+      "n_gen": 2,
+      "clip_t": 0.28476837277412415
+    },
+    "a photo of a pineapple in the snow": {
+      "n_gen": 2,
+      "clip_t": 0.3614348769187927
+    }
+  },
+  "drift_dino_sim": 1.0,
+  "drift_clip_i": 1.0
+}

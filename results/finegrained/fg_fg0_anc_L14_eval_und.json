@@ -1,0 +1,85 @@
+{
+  "lora_dir": "data/exp/ckpt/fg_fg0_anc_L14",
+  "names": [
+    "brindolt",
+    "norquil",
+    "glimshaw",
+    "grommil",
+    "quenzel",
+    "zabbin",
+    "fribbeck",
+    "traffle"
+  ],
+  "split": "held",
+  "sides": [
+    "und"
+  ],
+  "understanding": {
+    "brindolt": {
+      "existence_bacc": 0.8,
+      "naming_4way": 1.0,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0,
+      "sibling": "norquil",
+      "naming_2way_sibling": 1.0
+    },
+    "norquil": {
+      "existence_bacc": 0.7,
+      "naming_4way": 0.9,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0,
+      "sibling": "brindolt",
+      "naming_2way_sibling": 0.9
+    },
+    "glimshaw": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.9,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0,
+      "sibling": "grommil",
+      "naming_2way_sibling": 1.0
+    },
+    "grommil": {
+      "existence_bacc": 0.65,
+      "naming_4way": 1.0,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0,
+      "sibling": "glimshaw",
+      "naming_2way_sibling": 1.0
+    },
+    "quenzel": {
+      "existence_bacc": 0.75,
+      "naming_4way": 0.9,
+      "open_naming": 0.0,
+      "reverse_4way": 0.9,
+      "sibling": "zabbin",
+      "naming_2way_sibling": 1.0
+    },
+    "zabbin": {
+      "existence_bacc": 0.8,
+      "naming_4way": 0.3,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0,
+      "sibling": "quenzel",
+      "naming_2way_sibling": 0.1
+    },
+    "fribbeck": {
+      "existence_bacc": 0.95,
+      "naming_4way": 1.0,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0,
+      "sibling": "traffle",
+      "naming_2way_sibling": 1.0
+    },
+    "traffle": {
+      "existence_bacc": 0.8500000000000001,
+      "naming_4way": 1.0,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0,
+      "sibling": "fribbeck",
+      "naming_2way_sibling": 1.0
+    }
+  },
+  "generation": {},
+  "ablated_blocks": []
+}

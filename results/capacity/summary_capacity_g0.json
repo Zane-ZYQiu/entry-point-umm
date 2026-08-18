@@ -1,0 +1,492 @@
+{
+  "names": [
+    "snorfin",
+    "vekkle",
+    "grommil",
+    "zabbin",
+    "plindor",
+    "traffle",
+    "wuzzle",
+    "brindolt"
+  ],
+  "alloc": [
+    [
+      32,
+      0
+    ],
+    [
+      24,
+      8
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      8,
+      24
+    ],
+    [
+      0,
+      32
+    ]
+  ],
+  "zero": {
+    "und": {
+      "mean": 0.1375,
+      "lo": 0.0625,
+      "hi": 0.22500000000000003,
+      "n": 8
+    },
+    "gen": {
+      "mean": 0.015625,
+      "lo": 0.0,
+      "hi": 0.0390625,
+      "n": 8
+    }
+  },
+  "budget_note": "r_und + r_gen = 32 at every sweep point; trainable LoRA params = 2,523,136 x 32 = 80.74M, identical across allocations",
+  "sweep": {
+    "gen": {
+      "u32g0": {
+        "r_und": 32,
+        "r_gen": 0,
+        "gen_share": 0.0,
+        "cross": {
+          "mean": 0.575,
+          "lo": 0.3,
+          "hi": 0.85,
+          "n": 8
+        },
+        "direct": {
+          "mean": 0.7734375,
+          "lo": 0.5234375,
+          "hi": 0.953125,
+          "n": 8
+        },
+        "cross_metric": "naming_4way",
+        "direct_metric": "top1_hit_rate",
+        "export_efficiency": 0.577,
+        "direct_above_floor": 0.758
+      },
+      "u24g8": {
+        "r_und": 24,
+        "r_gen": 8,
+        "gen_share": 0.25,
+        "cross": {
+          "mean": 0.7,
+          "lo": 0.475,
+          "hi": 0.875,
+          "n": 8
+        },
+        "direct": {
+          "mean": 0.8828125,
+          "lo": 0.7421875,
+          "hi": 0.9765625,
+          "n": 8
+        },
+        "cross_metric": "naming_4way",
+        "direct_metric": "top1_hit_rate",
+        "export_efficiency": 0.649,
+        "direct_above_floor": 0.867
+      },
+      "u16g16": {
+        "r_und": 16,
+        "r_gen": 16,
+        "gen_share": 0.5,
+        "cross": {
+          "mean": 0.525,
+          "lo": 0.2875,
+          "hi": 0.7375,
+          "n": 8
+        },
+        "direct": {
+          "mean": 0.78125,
+          "lo": 0.53125,
+          "hi": 0.9453125,
+          "n": 8
+        },
+        "cross_metric": "naming_4way",
+        "direct_metric": "top1_hit_rate",
+        "export_efficiency": 0.506,
+        "direct_above_floor": 0.766
+      },
+      "u8g24": {
+        "r_und": 8,
+        "r_gen": 24,
+        "gen_share": 0.75,
+        "cross": {
+          "mean": 0.4125,
+          "lo": 0.2125,
+          "hi": 0.6125,
+          "n": 8
+        },
+        "direct": {
+          "mean": 0.53125,
+          "lo": 0.3046875,
+          "hi": 0.7501953124999972,
+          "n": 8
+        },
+        "cross_metric": "naming_4way",
+        "direct_metric": "top1_hit_rate",
+        "export_efficiency": 0.533,
+        "direct_above_floor": 0.516
+      },
+      "u0g32": {
+        "r_und": 0,
+        "r_gen": 32,
+        "gen_share": 1.0,
+        "cross": {
+          "mean": 0.1375,
+          "lo": 0.0625,
+          "hi": 0.22500000000000003,
+          "n": 8
+        },
+        "direct": {
+          "mean": 0.1015625,
+          "lo": 0.0,
+          "hi": 0.2890625,
+          "n": 8
+        },
+        "cross_metric": "naming_4way",
+        "direct_metric": "top1_hit_rate",
+        "export_efficiency": null,
+        "direct_above_floor": 0.086
+      }
+    },
+    "und": {
+      "u32g0": {
+        "r_und": 32,
+        "r_gen": 0,
+        "gen_share": 0.0,
+        "cross": {
+          "mean": 0.53125,
+          "lo": 0.3046875,
+          "hi": 0.765625,
+          "n": 8
+        },
+        "direct": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0,
+          "n": 8
+        },
+        "cross_metric": "top1_hit_rate",
+        "direct_metric": "naming_4way",
+        "export_efficiency": 0.598,
+        "direct_above_floor": 0.863
+      },
+      "u24g8": {
+        "r_und": 24,
+        "r_gen": 8,
+        "gen_share": 0.25,
+        "cross": {
+          "mean": 0.4453125,
+          "lo": 0.21875,
+          "hi": 0.6640625,
+          "n": 8
+        },
+        "direct": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0,
+          "n": 8
+        },
+        "cross_metric": "top1_hit_rate",
+        "direct_metric": "naming_4way",
+        "export_efficiency": 0.498,
+        "direct_above_floor": 0.863
+      },
+      "u16g16": {
+        "r_und": 16,
+        "r_gen": 16,
+        "gen_share": 0.5,
+        "cross": {
+          "mean": 0.3984375,
+          "lo": 0.1640625,
+          "hi": 0.65625,
+          "n": 8
+        },
+        "direct": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0,
+          "n": 8
+        },
+        "cross_metric": "top1_hit_rate",
+        "direct_metric": "naming_4way",
+        "export_efficiency": 0.444,
+        "direct_above_floor": 0.863
+      },
+      "u8g24": {
+        "r_und": 8,
+        "r_gen": 24,
+        "gen_share": 0.75,
+        "cross": {
+          "mean": 0.2421875,
+          "lo": 0.09375,
+          "hi": 0.40625,
+          "n": 8
+        },
+        "direct": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0,
+          "n": 8
+        },
+        "cross_metric": "top1_hit_rate",
+        "direct_metric": "naming_4way",
+        "export_efficiency": 0.263,
+        "direct_above_floor": 0.863
+      },
+      "u0g32": {
+        "r_und": 0,
+        "r_gen": 32,
+        "gen_share": 1.0,
+        "cross": {
+          "mean": 0.015625,
+          "lo": 0.0,
+          "hi": 0.0390625,
+          "n": 8
+        },
+        "direct": {
+          "mean": 0.1375,
+          "lo": 0.0625,
+          "hi": 0.22500000000000003,
+          "n": 8
+        },
+        "cross_metric": "top1_hit_rate",
+        "direct_metric": "naming_4way",
+        "export_efficiency": null,
+        "direct_above_floor": 0.0
+      }
+    }
+  },
+  "und_only_control": {
+    "r_und=4": {
+      "r_und": 4,
+      "total_budget": 4,
+      "cross": {
+        "mean": 0.275,
+        "lo": 0.1375,
+        "hi": 0.45,
+        "n": 8
+      },
+      "direct": {
+        "mean": 0.15625,
+        "lo": 0.0,
+        "hi": 0.359375,
+        "n": 8
+      },
+      "export_efficiency": null
+    },
+    "r_und=8": {
+      "r_und": 8,
+      "total_budget": 8,
+      "cross": {
+        "mean": 0.3125,
+        "lo": 0.125,
+        "hi": 0.5125,
+        "n": 8
+      },
+      "direct": {
+        "mean": 0.5,
+        "lo": 0.234375,
+        "hi": 0.7734375,
+        "n": 8
+      },
+      "export_efficiency": 0.361
+    },
+    "r_und=16": {
+      "r_und": 16,
+      "total_budget": 16,
+      "cross": {
+        "mean": 0.65,
+        "lo": 0.4125,
+        "hi": 0.8625,
+        "n": 8
+      },
+      "direct": {
+        "mean": 0.78125,
+        "lo": 0.5462890625000005,
+        "hi": 0.9765625,
+        "n": 8
+      },
+      "export_efficiency": 0.669
+    },
+    "r_und=24": {
+      "r_und": 24,
+      "total_budget": 24,
+      "cross": {
+        "mean": 0.5375,
+        "lo": 0.30000000000000004,
+        "hi": 0.7375,
+        "n": 8
+      },
+      "direct": {
+        "mean": 0.8515625,
+        "lo": 0.6015625,
+        "hi": 1.0,
+        "n": 8
+      },
+      "export_efficiency": 0.479
+    },
+    "r_und=32": {
+      "r_und": 32,
+      "total_budget": 32,
+      "cross": {
+        "mean": 0.575,
+        "lo": 0.3,
+        "hi": 0.85,
+        "n": 8
+      },
+      "direct": {
+        "mean": 0.7734375,
+        "lo": 0.5234375,
+        "hi": 0.953125,
+        "n": 8
+      },
+      "export_efficiency": 0.577
+    }
+  },
+  "trend": {
+    "gen_cross": {
+      "spearman": -0.8999999999999998,
+      "lo": -0.9999999999999999,
+      "hi": -0.3,
+      "frac_negative": 0.9995
+    },
+    "gen_direct": {
+      "spearman": -0.7,
+      "lo": -0.8999999999999998,
+      "hi": -0.6,
+      "frac_negative": 1.0
+    },
+    "und_cross": {
+      "spearman": -0.9999999999999999,
+      "lo": -0.9999999999999999,
+      "hi": -0.6,
+      "frac_negative": 1.0
+    },
+    "und_direct": {
+      "spearman": -0.7071067811865475,
+      "lo": -0.7071067811865475,
+      "hi": -0.7071067811865475,
+      "frac_negative": 1.0
+    }
+  },
+  "gen_excess": {
+    "u32g64": {
+      "r_und": 32,
+      "r_gen": 64,
+      "cross": {
+        "mean": 0.7,
+        "lo": 0.48750000000000004,
+        "hi": 0.8875,
+        "n": 8
+      },
+      "direct": {
+        "mean": 0.9609375,
+        "lo": 0.9296875,
+        "hi": 0.984375,
+        "n": 8
+      },
+      "export_efficiency": 0.595,
+      "cross_vs_base": {
+        "mean_diff": 0.125,
+        "lo": -0.21250000000000002,
+        "hi": 0.4375,
+        "excludes_zero": false,
+        "n": 8
+      },
+      "direct_vs_base": {
+        "mean_diff": 0.1875,
+        "lo": 0.0078125,
+        "hi": 0.4453125,
+        "excludes_zero": true,
+        "n": 8
+      }
+    },
+    "u32g128": {
+      "r_und": 32,
+      "r_gen": 128,
+      "cross": {
+        "mean": 0.2625,
+        "lo": 0.125,
+        "hi": 0.4125,
+        "n": 8
+      },
+      "direct": {
+        "mean": 0.3984375,
+        "lo": 0.1875,
+        "hi": 0.640625,
+        "n": 8
+      },
+      "export_efficiency": 0.327,
+      "cross_vs_base": {
+        "mean_diff": -0.3125,
+        "lo": -0.525,
+        "hi": -0.1,
+        "excludes_zero": true,
+        "n": 8
+      },
+      "direct_vs_base": {
+        "mean_diff": -0.375,
+        "lo": -0.640625,
+        "hi": -0.1171875,
+        "excludes_zero": true,
+        "n": 8
+      }
+    }
+  },
+  "matched_rank": {
+    "r_und=24": {
+      "cross": {
+        "mean_diff": 0.16250000000000003,
+        "lo": 0.02500000000000001,
+        "hi": 0.36250000000000004,
+        "excludes_zero": true,
+        "n": 8
+      },
+      "direct": {
+        "mean_diff": 0.03125,
+        "lo": -0.0703125,
+        "hi": 0.1640625,
+        "excludes_zero": false,
+        "n": 8
+      }
+    },
+    "r_und=16": {
+      "cross": {
+        "mean_diff": -0.125,
+        "lo": -0.41250000000000003,
+        "hi": 0.09999999999999999,
+        "excludes_zero": false,
+        "n": 8
+      },
+      "direct": {
+        "mean_diff": 0.0,
+        "lo": -0.3205078124999998,
+        "hi": 0.2734375,
+        "excludes_zero": false,
+        "n": 8
+      }
+    },
+    "r_und=8": {
+      "cross": {
+        "mean_diff": 0.10000000000000005,
+        "lo": -0.062499999999999986,
+        "hi": 0.30000000000000004,
+        "excludes_zero": false,
+        "n": 8
+      },
+      "direct": {
+        "mean_diff": 0.03125,
+        "lo": -0.1796875,
+        "hi": 0.2421875,
+        "excludes_zero": false,
+        "n": 8
+      }
+    }
+  }
+}

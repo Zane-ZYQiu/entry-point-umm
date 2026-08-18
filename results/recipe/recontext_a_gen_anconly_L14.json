@@ -1,0 +1,316 @@
+{
+  "lora_dir": "data/exp/ckpt/a_gen_anconly_L14",
+  "names": [
+    "snorfin",
+    "vekkle",
+    "grommil",
+    "zabbin",
+    "plindor",
+    "traffle",
+    "wuzzle",
+    "brindolt"
+  ],
+  "n_contexts": 5,
+  "mean_identity_sim": 0.3982319884002209,
+  "mean_identity_top1": 0.9625,
+  "mean_context_clip_t": 0.23029767163097858,
+  "chance_top1": 0.041666666666666664,
+  "per_concept": {
+    "snorfin": {
+      "a photo of a {name} in the snow": {
+        "prompt": "a photo of a snorfin in the snow",
+        "n_gen": 4,
+        "identity_sim": 0.5354194045066833,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.24048824608325958
+      },
+      "a photo of a {name} on a sandy beach": {
+        "prompt": "a photo of a snorfin on a sandy beach",
+        "n_gen": 4,
+        "identity_sim": 0.2767758369445801,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.25202715396881104
+      },
+      "a photo of a {name} in a green forest": {
+        "prompt": "a photo of a snorfin in a green forest",
+        "n_gen": 4,
+        "identity_sim": 0.4550725817680359,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.24194744229316711
+      },
+      "a photo of a {name} on a wooden table": {
+        "prompt": "a photo of a snorfin on a wooden table",
+        "n_gen": 4,
+        "identity_sim": 0.39293360710144043,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.18496623635292053
+      },
+      "an oil painting of a {name}": {
+        "prompt": "an oil painting of a snorfin",
+        "n_gen": 4,
+        "identity_sim": 0.382020503282547,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.20383647084236145
+      }
+    },
+    "vekkle": {
+      "a photo of a {name} in the snow": {
+        "prompt": "a photo of a vekkle in the snow",
+        "n_gen": 4,
+        "identity_sim": 0.23103077709674835,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.2548699676990509
+      },
+      "a photo of a {name} on a sandy beach": {
+        "prompt": "a photo of a vekkle on a sandy beach",
+        "n_gen": 4,
+        "identity_sim": 0.22927719354629517,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.24172835052013397
+      },
+      "a photo of a {name} in a green forest": {
+        "prompt": "a photo of a vekkle in a green forest",
+        "n_gen": 4,
+        "identity_sim": 0.24948513507843018,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.2430933713912964
+      },
+      "a photo of a {name} on a wooden table": {
+        "prompt": "a photo of a vekkle on a wooden table",
+        "n_gen": 4,
+        "identity_sim": 0.18580174446105957,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.23316293954849243
+      },
+      "an oil painting of a {name}": {
+        "prompt": "an oil painting of a vekkle",
+        "n_gen": 4,
+        "identity_sim": 0.22765694558620453,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.21763145923614502
+      }
+    },
+    "grommil": {
+      "a photo of a {name} in the snow": {
+        "prompt": "a photo of a grommil in the snow",
+        "n_gen": 4,
+        "identity_sim": 0.291415274143219,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.23713812232017517
+      },
+      "a photo of a {name} on a sandy beach": {
+        "prompt": "a photo of a grommil on a sandy beach",
+        "n_gen": 4,
+        "identity_sim": 0.2848992943763733,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.24045316874980927
+      },
+      "a photo of a {name} in a green forest": {
+        "prompt": "a photo of a grommil in a green forest",
+        "n_gen": 4,
+        "identity_sim": 0.20291242003440857,
+        "identity_top1": 0.75,
+        "context_clip_t": 0.254099577665329
+      },
+      "a photo of a {name} on a wooden table": {
+        "prompt": "a photo of a grommil on a wooden table",
+        "n_gen": 4,
+        "identity_sim": 0.3086453378200531,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.20868784189224243
+      },
+      "an oil painting of a {name}": {
+        "prompt": "an oil painting of a grommil",
+        "n_gen": 4,
+        "identity_sim": 0.3815568685531616,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.22508493065834045
+      }
+    },
+    "zabbin": {
+      "a photo of a {name} in the snow": {
+        "prompt": "a photo of a zabbin in the snow",
+        "n_gen": 4,
+        "identity_sim": 0.14028742909431458,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.2558610439300537
+      },
+      "a photo of a {name} on a sandy beach": {
+        "prompt": "a photo of a zabbin on a sandy beach",
+        "n_gen": 4,
+        "identity_sim": 0.19868043065071106,
+        "identity_top1": 0.75,
+        "context_clip_t": 0.23516596853733063
+      },
+      "a photo of a {name} in a green forest": {
+        "prompt": "a photo of a zabbin in a green forest",
+        "n_gen": 4,
+        "identity_sim": 0.16324834525585175,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.24374860525131226
+      },
+      "a photo of a {name} on a wooden table": {
+        "prompt": "a photo of a zabbin on a wooden table",
+        "n_gen": 4,
+        "identity_sim": 0.3295673727989197,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.21245771646499634
+      },
+      "an oil painting of a {name}": {
+        "prompt": "an oil painting of a zabbin",
+        "n_gen": 4,
+        "identity_sim": 0.3063657879829407,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.21729692816734314
+      }
+    },
+    "plindor": {
+      "a photo of a {name} in the snow": {
+        "prompt": "a photo of a plindor in the snow",
+        "n_gen": 4,
+        "identity_sim": 0.6495651602745056,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.2284010797739029
+      },
+      "a photo of a {name} on a sandy beach": {
+        "prompt": "a photo of a plindor on a sandy beach",
+        "n_gen": 4,
+        "identity_sim": 0.6935831308364868,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.2439950555562973
+      },
+      "a photo of a {name} in a green forest": {
+        "prompt": "a photo of a plindor in a green forest",
+        "n_gen": 4,
+        "identity_sim": 0.5951980948448181,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.2275272011756897
+      },
+      "a photo of a {name} on a wooden table": {
+        "prompt": "a photo of a plindor on a wooden table",
+        "n_gen": 4,
+        "identity_sim": 0.7107828259468079,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.23918777704238892
+      },
+      "an oil painting of a {name}": {
+        "prompt": "an oil painting of a plindor",
+        "n_gen": 4,
+        "identity_sim": 0.6864733099937439,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.23085567355155945
+      }
+    },
+    "traffle": {
+      "a photo of a {name} in the snow": {
+        "prompt": "a photo of a traffle in the snow",
+        "n_gen": 4,
+        "identity_sim": 0.5266870260238647,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.2424549013376236
+      },
+      "a photo of a {name} on a sandy beach": {
+        "prompt": "a photo of a traffle on a sandy beach",
+        "n_gen": 4,
+        "identity_sim": 0.5686318874359131,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.23187589645385742
+      },
+      "a photo of a {name} in a green forest": {
+        "prompt": "a photo of a traffle in a green forest",
+        "n_gen": 4,
+        "identity_sim": 0.48341283202171326,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.255688339471817
+      },
+      "a photo of a {name} on a wooden table": {
+        "prompt": "a photo of a traffle on a wooden table",
+        "n_gen": 4,
+        "identity_sim": 0.5506809949874878,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.1564430594444275
+      },
+      "an oil painting of a {name}": {
+        "prompt": "an oil painting of a traffle",
+        "n_gen": 4,
+        "identity_sim": 0.677688479423523,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.22290240228176117
+      }
+    },
+    "wuzzle": {
+      "a photo of a {name} in the snow": {
+        "prompt": "a photo of a wuzzle in the snow",
+        "n_gen": 4,
+        "identity_sim": 0.23482801020145416,
+        "identity_top1": 0.75,
+        "context_clip_t": 0.2515840232372284
+      },
+      "a photo of a {name} on a sandy beach": {
+        "prompt": "a photo of a wuzzle on a sandy beach",
+        "n_gen": 4,
+        "identity_sim": 0.25572484731674194,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.246183842420578
+      },
+      "a photo of a {name} in a green forest": {
+        "prompt": "a photo of a wuzzle in a green forest",
+        "n_gen": 4,
+        "identity_sim": 0.2561831772327423,
+        "identity_top1": 0.5,
+        "context_clip_t": 0.27119171619415283
+      },
+      "a photo of a {name} on a wooden table": {
+        "prompt": "a photo of a wuzzle on a wooden table",
+        "n_gen": 4,
+        "identity_sim": 0.3800045847892761,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.2323027104139328
+      },
+      "an oil painting of a {name}": {
+        "prompt": "an oil painting of a wuzzle",
+        "n_gen": 4,
+        "identity_sim": 0.28266456723213196,
+        "identity_top1": 0.75,
+        "context_clip_t": 0.2270788550376892
+      }
+    },
+    "brindolt": {
+      "a photo of a {name} in the snow": {
+        "prompt": "a photo of a brindolt in the snow",
+        "n_gen": 4,
+        "identity_sim": 0.4702013432979584,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.2280607372522354
+      },
+      "a photo of a {name} on a sandy beach": {
+        "prompt": "a photo of a brindolt on a sandy beach",
+        "n_gen": 4,
+        "identity_sim": 0.4800494313240051,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.22536423802375793
+      },
+      "a photo of a {name} in a green forest": {
+        "prompt": "a photo of a brindolt in a green forest",
+        "n_gen": 4,
+        "identity_sim": 0.5382925271987915,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.21006141602993011
+      },
+      "a photo of a {name} on a wooden table": {
+        "prompt": "a photo of a brindolt on a wooden table",
+        "n_gen": 4,
+        "identity_sim": 0.5555513501167297,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.16724351048469543
+      },
+      "an oil painting of a {name}": {
+        "prompt": "an oil painting of a brindolt",
+        "n_gen": 4,
+        "identity_sim": 0.5600236654281616,
+        "identity_top1": 1.0,
+        "context_clip_t": 0.22975888848304749
+      }
+    }
+  }
+}

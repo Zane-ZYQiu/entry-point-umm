@@ -1,0 +1,108 @@
+{
+  "lora_dir": null,
+  "names": [
+    "snorfin",
+    "vekkle",
+    "grommil",
+    "zabbin",
+    "plindor",
+    "traffle",
+    "wuzzle",
+    "brindolt",
+    "flommer",
+    "narvle",
+    "dwibble",
+    "yolquin"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "snorfin": {
+      "name": "snorfin",
+      "n_gen": 8,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.032060518860816956,
+      "chance": 0.08333333333333333
+    },
+    "vekkle": {
+      "name": "vekkle",
+      "n_gen": 8,
+      "top1_hit_rate": 0.125,
+      "mean_sim_correct": 0.06549380719661713,
+      "chance": 0.08333333333333333
+    },
+    "grommil": {
+      "name": "grommil",
+      "n_gen": 8,
+      "top1_hit_rate": 0.125,
+      "mean_sim_correct": 0.02836153469979763,
+      "chance": 0.08333333333333333
+    },
+    "zabbin": {
+      "name": "zabbin",
+      "n_gen": 8,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.06791409105062485,
+      "chance": 0.08333333333333333
+    },
+    "plindor": {
+      "name": "plindor",
+      "n_gen": 8,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.010922230780124664,
+      "chance": 0.08333333333333333
+    },
+    "traffle": {
+      "name": "traffle",
+      "n_gen": 8,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.0019005350768566132,
+      "chance": 0.08333333333333333
+    },
+    "wuzzle": {
+      "name": "wuzzle",
+      "n_gen": 8,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.04292617365717888,
+      "chance": 0.08333333333333333
+    },
+    "brindolt": {
+      "name": "brindolt",
+      "n_gen": 8,
+      "top1_hit_rate": 0.125,
+      "mean_sim_correct": 0.01771039143204689,
+      "chance": 0.08333333333333333
+    },
+    "flommer": {
+      "name": "flommer",
+      "n_gen": 8,
+      "top1_hit_rate": 0.375,
+      "mean_sim_correct": 0.05221479758620262,
+      "chance": 0.08333333333333333
+    },
+    "narvle": {
+      "name": "narvle",
+      "n_gen": 8,
+      "top1_hit_rate": 0.125,
+      "mean_sim_correct": 0.03238879144191742,
+      "chance": 0.08333333333333333
+    },
+    "dwibble": {
+      "name": "dwibble",
+      "n_gen": 8,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.027867913246154785,
+      "chance": 0.08333333333333333
+    },
+    "yolquin": {
+      "name": "yolquin",
+      "n_gen": 8,
+      "top1_hit_rate": 0.25,
+      "mean_sim_correct": 0.06584318727254868,
+      "chance": 0.08333333333333333
+    }
+  }
+}

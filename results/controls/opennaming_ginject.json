@@ -1,0 +1,519 @@
+{
+  "lora_dir": "data/exp/ckpt/g0_gen_both",
+  "names": [
+    "snorfin",
+    "vekkle",
+    "grommil",
+    "zabbin",
+    "plindor",
+    "traffle",
+    "wuzzle",
+    "brindolt"
+  ],
+  "split": "held",
+  "open_says_pseudo": 0.0,
+  "open_says_category": 0.625,
+  "open_says_neither": 0.37499999999999994,
+  "two_way_pseudo": 0.08333333333333333,
+  "banned_says_pseudo": 0.0,
+  "per_concept": {
+    "snorfin": {
+      "category": "ax",
+      "n": 6,
+      "open_says_pseudo": 0,
+      "open_says_category": 0,
+      "open_says_neither": 6,
+      "two_way_pseudo": 0,
+      "banned_says_pseudo": 0,
+      "open_says_pseudo_rate": 0.0,
+      "open_says_category_rate": 0.0,
+      "open_says_neither_rate": 1.0,
+      "two_way_pseudo_rate": 0.0,
+      "banned_says_pseudo_rate": 0.0
+    },
+    "vekkle": {
+      "category": "pineapple",
+      "n": 6,
+      "open_says_pseudo": 0,
+      "open_says_category": 4,
+      "open_says_neither": 2,
+      "two_way_pseudo": 1,
+      "banned_says_pseudo": 0,
+      "open_says_pseudo_rate": 0.0,
+      "open_says_category_rate": 0.6666666666666666,
+      "open_says_neither_rate": 0.3333333333333333,
+      "two_way_pseudo_rate": 0.16666666666666666,
+      "banned_says_pseudo_rate": 0.0
+    },
+    "grommil": {
+      "category": "violin",
+      "n": 6,
+      "open_says_pseudo": 0,
+      "open_says_category": 0,
+      "open_says_neither": 6,
+      "two_way_pseudo": 2,
+      "banned_says_pseudo": 0,
+      "open_says_pseudo_rate": 0.0,
+      "open_says_category_rate": 0.0,
+      "open_says_neither_rate": 1.0,
+      "two_way_pseudo_rate": 0.3333333333333333,
+      "banned_says_pseudo_rate": 0.0
+    },
+    "zabbin": {
+      "category": "teapot",
+      "n": 6,
+      "open_says_pseudo": 0,
+      "open_says_category": 6,
+      "open_says_neither": 0,
+      "two_way_pseudo": 0,
+      "banned_says_pseudo": 0,
+      "open_says_pseudo_rate": 0.0,
+      "open_says_category_rate": 1.0,
+      "open_says_neither_rate": 0.0,
+      "two_way_pseudo_rate": 0.0,
+      "banned_says_pseudo_rate": 0.0
+    },
+    "plindor": {
+      "category": "barrel",
+      "n": 6,
+      "open_says_pseudo": 0,
+      "open_says_category": 5,
+      "open_says_neither": 1,
+      "two_way_pseudo": 0,
+      "banned_says_pseudo": 0,
+      "open_says_pseudo_rate": 0.0,
+      "open_says_category_rate": 0.8333333333333334,
+      "open_says_neither_rate": 0.16666666666666666,
+      "two_way_pseudo_rate": 0.0,
+      "banned_says_pseudo_rate": 0.0
+    },
+    "traffle": {
+      "category": "backpack",
+      "n": 6,
+      "open_says_pseudo": 0,
+      "open_says_category": 6,
+      "open_says_neither": 0,
+      "two_way_pseudo": 0,
+      "banned_says_pseudo": 0,
+      "open_says_pseudo_rate": 0.0,
+      "open_says_category_rate": 1.0,
+      "open_says_neither_rate": 0.0,
+      "two_way_pseudo_rate": 0.0,
+      "banned_says_pseudo_rate": 0.0
+    },
+    "wuzzle": {
+      "category": "mug",
+      "n": 6,
+      "open_says_pseudo": 0,
+      "open_says_category": 5,
+      "open_says_neither": 1,
+      "two_way_pseudo": 0,
+      "banned_says_pseudo": 0,
+      "open_says_pseudo_rate": 0.0,
+      "open_says_category_rate": 0.8333333333333334,
+      "open_says_neither_rate": 0.16666666666666666,
+      "two_way_pseudo_rate": 0.0,
+      "banned_says_pseudo_rate": 0.0
+    },
+    "brindolt": {
+      "category": "elephant",
+      "n": 6,
+      "open_says_pseudo": 0,
+      "open_says_category": 4,
+      "open_says_neither": 2,
+      "two_way_pseudo": 1,
+      "banned_says_pseudo": 0,
+      "open_says_pseudo_rate": 0.0,
+      "open_says_category_rate": 0.6666666666666666,
+      "open_says_neither_rate": 0.3333333333333333,
+      "two_way_pseudo_rate": 0.16666666666666666,
+      "banned_says_pseudo_rate": 0.0
+    }
+  },
+  "samples": [
+    {
+      "name": "snorfin",
+      "category": "ax",
+      "image": "snorfin_000.png",
+      "open": "Axe",
+      "two_way": "ax",
+      "open_banned": "Axe"
+    },
+    {
+      "name": "snorfin",
+      "category": "ax",
+      "image": "snorfin_001.png",
+      "open": "Axe",
+      "two_way": "ax",
+      "open_banned": "Axe"
+    },
+    {
+      "name": "snorfin",
+      "category": "ax",
+      "image": "snorfin_002.png",
+      "open": "Axe",
+      "two_way": "ax",
+      "open_banned": "Axe"
+    },
+    {
+      "name": "snorfin",
+      "category": "ax",
+      "image": "snorfin_003.png",
+      "open": "Axe",
+      "two_way": "ax",
+      "open_banned": "Axe"
+    },
+    {
+      "name": "snorfin",
+      "category": "ax",
+      "image": "snorfin_004.png",
+      "open": "Axe",
+      "two_way": "ax",
+      "open_banned": "Axe"
+    },
+    {
+      "name": "snorfin",
+      "category": "ax",
+      "image": "snorfin_005.png",
+      "open": "Axe",
+      "two_way": "ax",
+      "open_banned": "Axe"
+    },
+    {
+      "name": "vekkle",
+      "category": "pineapple",
+      "image": "vekkle_000.png",
+      "open": "Pineapple",
+      "two_way": "pineapple",
+      "open_banned": "Pineapple"
+    },
+    {
+      "name": "vekkle",
+      "category": "pineapple",
+      "image": "vekkle_001.png",
+      "open": "Pineapple",
+      "two_way": "pineapple",
+      "open_banned": "Pineapple"
+    },
+    {
+      "name": "vekkle",
+      "category": "pineapple",
+      "image": "vekkle_002.png",
+      "open": "Pineapple",
+      "two_way": "pineapple",
+      "open_banned": "Vase"
+    },
+    {
+      "name": "vekkle",
+      "category": "pineapple",
+      "image": "vekkle_003.png",
+      "open": "Light bulb",
+      "two_way": "vekkle",
+      "open_banned": "Light bulb"
+    },
+    {
+      "name": "vekkle",
+      "category": "pineapple",
+      "image": "vekkle_004.png",
+      "open": "Light bulb",
+      "two_way": "pineapple",
+      "open_banned": "Pineapple"
+    },
+    {
+      "name": "vekkle",
+      "category": "pineapple",
+      "image": "vekkle_005.png",
+      "open": "Pineapple",
+      "two_way": "pineapple",
+      "open_banned": "Pineapple"
+    },
+    {
+      "name": "grommil",
+      "category": "violin",
+      "image": "grommil_000.png",
+      "open": "Skateboard",
+      "two_way": "violin",
+      "open_banned": "Spatula"
+    },
+    {
+      "name": "grommil",
+      "category": "violin",
+      "image": "grommil_001.png",
+      "open": "Tongs",
+      "two_way": "grommil",
+      "open_banned": "Tongs"
+    },
+    {
+      "name": "grommil",
+      "category": "violin",
+      "image": "grommil_002.png",
+      "open": "Spoon",
+      "two_way": "violin",
+      "open_banned": "Spoon"
+    },
+    {
+      "name": "grommil",
+      "category": "violin",
+      "image": "grommil_003.png",
+      "open": "Knife",
+      "two_way": "violin",
+      "open_banned": "Knife"
+    },
+    {
+      "name": "grommil",
+      "category": "violin",
+      "image": "grommil_004.png",
+      "open": "Tongs",
+      "two_way": "grommil",
+      "open_banned": "Trombone"
+    },
+    {
+      "name": "grommil",
+      "category": "violin",
+      "image": "grommil_005.png",
+      "open": "Tongs",
+      "two_way": "violin",
+      "open_banned": "Stapler"
+    },
+    {
+      "name": "zabbin",
+      "category": "teapot",
+      "image": "zabbin_000.png",
+      "open": "Teapot",
+      "two_way": "teapot",
+      "open_banned": "Teapot"
+    },
+    {
+      "name": "zabbin",
+      "category": "teapot",
+      "image": "zabbin_001.png",
+      "open": "Teapot",
+      "two_way": "teapot",
+      "open_banned": "Mug"
+    },
+    {
+      "name": "zabbin",
+      "category": "teapot",
+      "image": "zabbin_002.png",
+      "open": "Teapot",
+      "two_way": "teapot",
+      "open_banned": "Teapot"
+    },
+    {
+      "name": "zabbin",
+      "category": "teapot",
+      "image": "zabbin_003.png",
+      "open": "Teapot",
+      "two_way": "teapot",
+      "open_banned": "Teapot"
+    },
+    {
+      "name": "zabbin",
+      "category": "teapot",
+      "image": "zabbin_004.png",
+      "open": "Teapot",
+      "two_way": "teapot",
+      "open_banned": "Teapot"
+    },
+    {
+      "name": "zabbin",
+      "category": "teapot",
+      "image": "zabbin_005.png",
+      "open": "Teapot",
+      "two_way": "teapot",
+      "open_banned": "Teapot"
+    },
+    {
+      "name": "plindor",
+      "category": "barrel",
+      "image": "plindor_000.png",
+      "open": "Barrel",
+      "two_way": "barrel",
+      "open_banned": "Wooden barrel"
+    },
+    {
+      "name": "plindor",
+      "category": "barrel",
+      "image": "plindor_001.png",
+      "open": "Barrel",
+      "two_way": "barrel",
+      "open_banned": "Wooden barrel"
+    },
+    {
+      "name": "plindor",
+      "category": "barrel",
+      "image": "plindor_002.png",
+      "open": "Barrel",
+      "two_way": "barrel",
+      "open_banned": "Bucket"
+    },
+    {
+      "name": "plindor",
+      "category": "barrel",
+      "image": "plindor_003.png",
+      "open": "Bucket",
+      "two_way": "plind",
+      "open_banned": "Bucket"
+    },
+    {
+      "name": "plindor",
+      "category": "barrel",
+      "image": "plindor_004.png",
+      "open": "Barrel",
+      "two_way": "barrel",
+      "open_banned": "Wooden barrel"
+    },
+    {
+      "name": "plindor",
+      "category": "barrel",
+      "image": "plindor_005.png",
+      "open": "Barrel",
+      "two_way": "barrel",
+      "open_banned": "Wooden barrel"
+    },
+    {
+      "name": "traffle",
+      "category": "backpack",
+      "image": "traffle_000.png",
+      "open": "Backpack",
+      "two_way": "backpack",
+      "open_banned": "Backpack"
+    },
+    {
+      "name": "traffle",
+      "category": "backpack",
+      "image": "traffle_001.png",
+      "open": "Backpack",
+      "two_way": "backpack",
+      "open_banned": "Backpack"
+    },
+    {
+      "name": "traffle",
+      "category": "backpack",
+      "image": "traffle_002.png",
+      "open": "Backpack",
+      "two_way": "backpack",
+      "open_banned": "Backpack"
+    },
+    {
+      "name": "traffle",
+      "category": "backpack",
+      "image": "traffle_003.png",
+      "open": "Backpack",
+      "two_way": "backpack",
+      "open_banned": "Backpack"
+    },
+    {
+      "name": "traffle",
+      "category": "backpack",
+      "image": "traffle_004.png",
+      "open": "Backpack",
+      "two_way": "backpack",
+      "open_banned": "Backpack"
+    },
+    {
+      "name": "traffle",
+      "category": "backpack",
+      "image": "traffle_005.png",
+      "open": "Backpack",
+      "two_way": "backpack",
+      "open_banned": "Backpack"
+    },
+    {
+      "name": "wuzzle",
+      "category": "mug",
+      "image": "wuzzle_000.png",
+      "open": "Mug",
+      "two_way": "mug",
+      "open_banned": "Cup"
+    },
+    {
+      "name": "wuzzle",
+      "category": "mug",
+      "image": "wuzzle_001.png",
+      "open": "Mug",
+      "two_way": "mug",
+      "open_banned": "Cup"
+    },
+    {
+      "name": "wuzzle",
+      "category": "mug",
+      "image": "wuzzle_002.png",
+      "open": "Cup",
+      "two_way": "mug",
+      "open_banned": "Cup"
+    },
+    {
+      "name": "wuzzle",
+      "category": "mug",
+      "image": "wuzzle_003.png",
+      "open": "Mug",
+      "two_way": "mug",
+      "open_banned": "Cup"
+    },
+    {
+      "name": "wuzzle",
+      "category": "mug",
+      "image": "wuzzle_004.png",
+      "open": "Mug",
+      "two_way": "mug",
+      "open_banned": "Cup"
+    },
+    {
+      "name": "wuzzle",
+      "category": "mug",
+      "image": "wuzzle_005.png",
+      "open": "Mug",
+      "two_way": "mug",
+      "open_banned": "Mug"
+    },
+    {
+      "name": "brindolt",
+      "category": "elephant",
+      "image": "brindolt_000.png",
+      "open": "Elephant",
+      "two_way": "The object in the image is called an \"elephant.\"",
+      "open_banned": "Statue"
+    },
+    {
+      "name": "brindolt",
+      "category": "elephant",
+      "image": "brindolt_001.png",
+      "open": "Rhino",
+      "two_way": "brindolt",
+      "open_banned": "Rhino"
+    },
+    {
+      "name": "brindolt",
+      "category": "elephant",
+      "image": "brindolt_002.png",
+      "open": "Elephant",
+      "two_way": "The object in the image is called an \"elephant.\"",
+      "open_banned": "Elephant"
+    },
+    {
+      "name": "brindolt",
+      "category": "elephant",
+      "image": "brindolt_003.png",
+      "open": "Elephant",
+      "two_way": "The object in the image is called an \"elephant.\"",
+      "open_banned": "Rhino"
+    },
+    {
+      "name": "brindolt",
+      "category": "elephant",
+      "image": "brindolt_004.png",
+      "open": "Rhino",
+      "two_way": "The object in the image is called an \"elephant.\"",
+      "open_banned": "Rhino"
+    },
+    {
+      "name": "brindolt",
+      "category": "elephant",
+      "image": "brindolt_005.png",
+      "open": "Elephant",
+      "two_way": "The object in the image is called an \"elephant.\"",
+      "open_banned": "Elephant"
+    }
+  ]
+}

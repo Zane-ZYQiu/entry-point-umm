@@ -1,0 +1,110 @@
+{
+  "lora_dir": "data/exp/ckpt/g0_und_both",
+  "names": [
+    "snorfin",
+    "vekkle",
+    "grommil",
+    "zabbin",
+    "plindor",
+    "traffle",
+    "wuzzle",
+    "brindolt"
+  ],
+  "n_bank": 24,
+  "mean_diag_rate": 0.5625,
+  "mean_ingroup_off": 0.203125,
+  "mean_outgroup": 0.234375,
+  "drift_null_diag": 0.125,
+  "drift_null_ingroup_off": 0.875,
+  "per_concept": {
+    "snorfin": {
+      "n_gen": 16,
+      "diag_rate": 0.9375,
+      "ingroup_off": 0.0,
+      "outgroup": 0.0625
+    },
+    "vekkle": {
+      "n_gen": 16,
+      "diag_rate": 0.4375,
+      "ingroup_off": 0.0,
+      "outgroup": 0.5625
+    },
+    "grommil": {
+      "n_gen": 16,
+      "diag_rate": 0.625,
+      "ingroup_off": 0.0,
+      "outgroup": 0.375
+    },
+    "zabbin": {
+      "n_gen": 16,
+      "diag_rate": 1.0,
+      "ingroup_off": 0.0,
+      "outgroup": 0.0
+    },
+    "plindor": {
+      "n_gen": 16,
+      "diag_rate": 0.375,
+      "ingroup_off": 0.4375,
+      "outgroup": 0.1875
+    },
+    "traffle": {
+      "n_gen": 16,
+      "diag_rate": 0.0,
+      "ingroup_off": 1.0,
+      "outgroup": 0.0
+    },
+    "wuzzle": {
+      "n_gen": 16,
+      "diag_rate": 0.125,
+      "ingroup_off": 0.1875,
+      "outgroup": 0.6875
+    },
+    "brindolt": {
+      "n_gen": 16,
+      "diag_rate": 1.0,
+      "ingroup_off": 0.0,
+      "outgroup": 0.0
+    }
+  },
+  "confusion": {
+    "snorfin": {
+      "hobblenth": 1,
+      "snorfin": 15
+    },
+    "vekkle": {
+      "gwelter": 1,
+      "lorvish": 1,
+      "oxbelly": 3,
+      "vekkle": 7,
+      "yolquin": 4
+    },
+    "grommil": {
+      "grommil": 10,
+      "hobblenth": 6
+    },
+    "zabbin": {
+      "zabbin": 16
+    },
+    "plindor": {
+      "brindolt": 7,
+      "gwelter": 2,
+      "oxbelly": 1,
+      "plindor": 6
+    },
+    "traffle": {
+      "vekkle": 16
+    },
+    "wuzzle": {
+      "brindolt": 1,
+      "narvle": 8,
+      "oxbelly": 2,
+      "vekkle": 1,
+      "wuzzle": 2,
+      "zabbin": 1,
+      "zhukkel": 1
+    },
+    "brindolt": {
+      "brindolt": 16
+    }
+  }
+}
