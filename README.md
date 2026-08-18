@@ -12,6 +12,16 @@ through exactly one task direction, and the untrained direction is then measured
 the model connects the two, so whatever appears on the untrained side travelled through the model's
 own shared computation.
 
+![What the model draws for "a photo of a {name}"](figs/qualitative.png)
+
+*Figure 1 of the paper.* Rows are four novel concepts; the reference column is a held-out view of
+the asset each pseudo-word was bound to. On the left the base model has never seen the pseudo-word,
+a placebo supplying another concept's address at identical magnitude draws the wrong object, and the
+closed-form edit applied at layer 14 leaves the base model's output untouched. On the right the
+binding lands inside the window: the same edit at layer 7 with every weight frozen; training the
+understanding direction alone, though no image was ever a training target; the standard generative
+route; and the proposed objective, an alignment loss at layer 14 with no generative gradient at all.
+
 The paper's result is that *where* the binding enters the shared stack decides whether it is usable
 by the other task. The closed-form activation edit in `src/train/hidden_ti.py` makes a concept
 drawable when applied at layer 7 of 28 with every weight frozen, and is indistinguishable from the
@@ -75,6 +85,16 @@ Each BAGEL training run needs about 65 GB, so eight jobs saturate an 8x80 GB nod
 stages concurrently on overlapping GPUs. The entry-point sweeps have their own drivers
 (`src/experiments/run_entry_*.sh`), and none of them train: each reads two states off the frozen
 model, rotates one onto the other in closed form, and hooks the result onto the residual stream.
+
+## The method
+
+![Mid-stack Semantic Anchoring](figs/method.png)
+
+*Figure 6 of the paper.* Applying the alignment objective at the mid-stack peak and skipping the
+generative gradient entirely acquires 56 concepts at 0.898 name matching and 0.808 identity, for a
+0.1% relative loss of general text-to-image ability where the generative route costs 41%.
+`src/train/anchor.py` implements it; `src/eval/aggregate_method.py` and
+`src/eval/aggregate_recipe.py` produce the numbers.
 
 ## Checking the numbers without a GPU
 

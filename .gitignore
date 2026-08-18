@@ -7,6 +7,7 @@ data/
 logs/
 models/
 *.png
+!figs/*.png
 *.pdf
 !preprint.pdf
 *.safetensors
