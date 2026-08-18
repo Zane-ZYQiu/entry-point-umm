@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Where a New Concept Must Enter: Entry Point Gates Cross-Task Usability in Unified Multimodal Models"
+authors:
+  - family-names: Qiu
+    given-names: Zongyang
+    affiliation: "The Hong Kong University of Science and Technology (Guangzhou)"
+  - family-names: Wu
+    given-names: Yihan
+    affiliation: "Columbia University"
+  - family-names: Fan
+    given-names: Kaixuan
+    affiliation: "MMLab, CUHK"
+  - family-names: Li
+    given-names: Bo
+    affiliation: "University of Illinois Urbana-Champaign"
+  - family-names: Xiong
+    given-names: Hui
+    affiliation: "The Hong Kong University of Science and Technology (Guangzhou)"
+year: 2026
+license: Apache-2.0

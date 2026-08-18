@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+# experiment outputs and inputs, none of which belong in git
+checkpoints/
+data/
+logs/
+results/
+models/
+*.png
+*.pdf
+!preprint.pdf
+*.safetensors
+*.glb

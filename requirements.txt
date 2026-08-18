@@ -1,0 +1,13 @@
+# The versions every number in the paper was produced with. torch and flash-attn are installed
+# separately by setup_env.sh because they build against the local CUDA toolkit.
+transformers==4.49.0
+peft==0.14.0
+accelerate==1.10.1
+safetensors==0.6.2
+numpy==1.26.4
+scipy==1.16.1
+scikit-learn==1.7.1
+pillow==11.3.0
+pyarrow==11.0.0
+matplotlib==3.9.2
+tqdm==4.67.1
