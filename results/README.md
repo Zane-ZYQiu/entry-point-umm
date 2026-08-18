@@ -29,5 +29,6 @@ Some measurements here support no claim in the paper. `results/entry_arch/harmon
 swept during development and are not in the final four-architecture study; they are kept because
 deleting measured data to match a narrative is the wrong direction.
 
-Not included: the rendered concept images, the LoRA checkpoints, and the figure PNGs, all of which
-the scripts regenerate.
+Not included: the rendered concept images (1.6 GB), the Objaverse GLBs (354 MB) and the LoRA
+checkpoints. `src/render/` regenerates the renders deterministically from the asset list and
+seed; the adapters would have to be retrained.

@@ -93,15 +93,6 @@ python -m src.eval.discovery_confirmation   # g0 versus the six confirmation gro
 [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) maps each paper table to the script that
 writes it; [`results/README.md`](results/README.md) describes the file layout.
 
-## What is not here
-
-- **Rendered images and Objaverse GLBs**, 1.6 GB and 354 MB. `src/render/` regenerates them
-  deterministically from the asset list and seed.
-- **LoRA checkpoints.** Each result records which adapter produced it; the adapters are not
-  released.
-- **Figure images.** `src/eval/paper_figures.py` and `fig_qualitative.py` rebuild them from
-  `results/`.
-
 ## Citation
 
 ```bibtex
