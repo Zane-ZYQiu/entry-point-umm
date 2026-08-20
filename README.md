@@ -1,7 +1,9 @@
 # Where a New Concept Must Enter
 
+[![arXiv](https://img.shields.io/badge/arXiv-2608.17564-b31b1b.svg)](https://arxiv.org/abs/2608.17564)
+
 Code for *Where a New Concept Must Enter: Entry Point Gates Cross-Task Usability in Unified
-Multimodal Models*. Paper: `preprint.pdf` (arXiv link to follow).
+Multimodal Models* ([arXiv:2608.17564](https://arxiv.org/abs/2608.17564), also `preprint.pdf`).
 
 Joint-training ablations cannot say whether a unified model *can* move knowledge between
 understanding and generation. The two tasks see overlapping data, so a gain is never attributable
@@ -97,11 +99,14 @@ writes it; [`results/README.md`](results/README.md) describes the file layout.
 
 ```bibtex
 @article{qiu2026entrypoint,
-  title   = {Where a New Concept Must Enter: Entry Point Gates Cross-Task Usability
-             in Unified Multimodal Models},
-  author  = {Qiu, Zongyang and Wu, Yihan and Fan, Kaixuan and Li, Bo and Xiong, Hui},
-  journal = {arXiv preprint},
-  year    = {2026}
+  title         = {Where a New Concept Must Enter: Entry Point Gates Cross-Task Usability
+                   in Unified Multimodal Models},
+  author        = {Qiu, Zongyang and Wu, Yihan and Fan, Kaixuan and Li, Bo and Xiong, Hui},
+  journal       = {arXiv preprint arXiv:2608.17564},
+  year          = {2026},
+  eprint        = {2608.17564},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV}
 }
 ```
 
