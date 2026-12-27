@@ -137,6 +137,7 @@ const show=l=>{const s=l in P?l:l<5?3:l<=10?7:14;
  $('pc').textContent=(s===l?'':`Images were kept for layers 3, 7 and 14; showing layer ${s}. `)+`“a photo of a …”, concept added at layer ${s}. The inset is the object the name stands for.`};
 $('bars').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.l)});
 show(7);
+addEventListener('load',()=>W.forEach(w=>[P[3],P[14]].forEach(k=>{new Image().src=`assets/${w}_${k}.jpg`})));
 }
 </script>
 </body></html>
