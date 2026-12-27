@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper."
-title: "Where a New Concept Must Enter: Entry Point Gates Cross-Task Usability in Unified Multimodal Models"
+title: "Demystifying Concept Transfer Between Understanding and Generation in Unified Multimodal Models"
 authors:
   - family-names: Qiu
     given-names: Zongyang

@@ -1,8 +1,9 @@
-# Where a New Concept Must Enter
+# Demystifying Concept Transfer Between Understanding and Generation in Unified Multimodal Models
 
 [![arXiv](https://img.shields.io/badge/arXiv-2608.17564-b31b1b.svg)](https://arxiv.org/abs/2608.17564)
+[![Project page](https://img.shields.io/badge/project-page%20and%20video-0B69D4.svg)](https://zane-zyqiu.github.io/entry-point-umm/)
 
-Code for *Where a New Concept Must Enter: Entry Point Gates Cross-Task Usability in Unified
+Code for *Demystifying Concept Transfer Between Understanding and Generation in Unified
 Multimodal Models* ([arXiv:2608.17564](https://arxiv.org/abs/2608.17564), also `preprint.pdf`).
 
 Joint-training ablations cannot say whether a unified model *can* move knowledge between
@@ -76,9 +77,10 @@ rotates one onto the other in closed form, and hooks the result onto the residua
 ![](figs/method.png)
 
 The alignment objective applied at the mid-stack peak, with no generative gradient, acquires 56
-concepts at 0.898 name matching and 0.808 identity for a 0.1% relative loss of general
-text-to-image ability, against 41% for the generative route. It is implemented in
-`src/train/anchor.py` and scored by `src/eval/aggregate_method.py` and `aggregate_recipe.py`.
+concepts at 0.898 name matching and 0.808 identity. Over three groups it loses 2.4% of general
+text-to-image ability (GenEval, within noise), against 34% for the generative route. It is
+implemented in `src/train/anchor.py` and scored by `src/eval/aggregate_method.py`,
+`aggregate_recipe.py` and `aggregate_appendix_j.py`.
 
 ## Checking the numbers without a GPU
 
@@ -90,6 +92,7 @@ python -m src.eval.aggregate_entry7g        # the activation arm of the depth sw
 python -m src.eval.aggregate_anchor_only_7g # the weight arm
 python -m src.eval.aggregate_entry_arch     # the depth sweep on the other hosts
 python -m src.eval.discovery_confirmation   # g0 versus the six confirmation groups
+python -m src.eval.aggregate_appendix_j     # every table of Appendix J (additional controls)
 ```
 
 [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) maps each paper table to the script that
@@ -99,8 +102,8 @@ writes it; [`results/README.md`](results/README.md) describes the file layout.
 
 ```bibtex
 @article{qiu2026entrypoint,
-  title         = {Where a New Concept Must Enter: Entry Point Gates Cross-Task Usability
-                   in Unified Multimodal Models},
+  title         = {Demystifying Concept Transfer Between Understanding and Generation in
+                   Unified Multimodal Models},
   author        = {Qiu, Zongyang and Wu, Yihan and Fan, Kaixuan and Li, Bo and Xiong, Hui},
   journal       = {arXiv preprint arXiv:2608.17564},
   year          = {2026},
