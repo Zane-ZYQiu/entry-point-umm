@@ -1,0 +1,175 @@
+WEBVTT
+
+00:00:00.827 --> 00:00:03.297
+Let me teach you a new word.
+
+00:00:03.327 --> 00:00:04.237
+Traffle.
+
+00:00:04.267 --> 00:00:08.637
+Ask an image model for a photo of a traffle, and it confidently hands you...
+
+00:00:08.667 --> 00:00:10.977
+a pastry.
+
+00:00:11.007 --> 00:00:13.497
+Fair enough, it has never seen the word.
+
+00:00:13.527 --> 00:00:17.337
+In our little world, a traffle is this backpack.
+
+00:00:18.502 --> 00:00:20.332
+Now, here's the puzzle.
+
+00:00:20.362 --> 00:00:22.532
+Some AI models have two skills.
+
+00:00:22.562 --> 00:00:27.032
+They can look at a picture and understand it, and they can draw one from scratch.
+
+00:00:27.062 --> 00:00:30.812
+So if you teach the word using just one of those skills,
+
+00:00:30.842 --> 00:00:33.072
+does the other skill pick it up too?
+
+00:00:33.102 --> 00:00:37.572
+When both are trained together, you can't tell where a gain came from.
+
+00:00:38.745 --> 00:00:40.575
+So we set up a clean test.
+
+00:00:40.605 --> 00:00:44.835
+We took fifty-six 3D objects, gave each one a made-up name,
+
+00:00:44.865 --> 00:00:47.775
+and taught the model in one direction only.
+
+00:00:47.805 --> 00:00:52.215
+Either it learns to draw the object, or it learns to name it.
+
+00:00:52.245 --> 00:00:55.895
+Then we quiz it on the direction it was never taught.
+
+00:00:57.064 --> 00:01:00.254
+And yes, concepts do cross over.
+
+00:01:00.284 --> 00:01:04.514
+Teach it only to name things, and its drawings match the right object thirty-six
+
+00:01:04.544 --> 00:01:07.754
+percent of the time, up from about four.
+
+00:01:07.784 --> 00:01:12.374
+Teach it only to draw, and it picks the right name out of four fifty-two percent
+
+00:01:12.404 --> 00:01:15.374
+of the time, up from twenty-four.
+
+00:01:15.404 --> 00:01:19.654
+But take the four options away, and it can't say the name at all.
+
+00:01:20.828 --> 00:01:23.738
+So what decides whether a concept crosses over?
+
+00:01:23.768 --> 00:01:26.578
+Think of the model as a train line with twenty-eight stops,
+
+00:01:26.608 --> 00:01:28.798
+and both skills ride the same track.
+
+00:01:28.828 --> 00:01:32.758
+We froze every weight, and put the concept on board at a single stop.
+
+00:01:32.788 --> 00:01:34.078
+No training at all.
+
+00:01:34.108 --> 00:01:36.298
+Get on at layer seven, and it works.
+
+00:01:36.328 --> 00:01:38.998
+You ask for a traffle, you get a backpack.
+
+00:01:39.028 --> 00:01:43.598
+Across all the objects, the drawings match fifty-eight percent of the time.
+
+00:01:43.628 --> 00:01:45.318
+Get on at layer fourteen, and...
+
+00:01:45.348 --> 00:01:47.278
+we're back to pastry.
+
+00:01:47.308 --> 00:01:49.258
+Same concept, same method.
+
+00:01:49.288 --> 00:01:51.418
+It just got on too late.
+
+00:01:52.580 --> 00:01:54.310
+There's a second condition.
+
+00:01:54.340 --> 00:01:58.810
+We tried this on four different models, and it only worked in two of them:
+
+00:01:58.840 --> 00:02:02.610
+the two that read images with a semantic encoder,
+
+00:02:02.640 --> 00:02:05.490
+one that captures what a thing means.
+
+00:02:05.520 --> 00:02:09.830
+The other two read images as codes for rebuilding the pixels,
+
+00:02:09.860 --> 00:02:13.310
+and there, the concept never left the station.
+
+00:02:13.340 --> 00:02:17.570
+So our hypothesis is that sharing a track isn't enough.
+
+00:02:17.600 --> 00:02:21.730
+The two skills also have to speak the same language.
+
+00:02:22.893 --> 00:02:25.423
+And that gives us a simple recipe.
+
+00:02:25.453 --> 00:02:27.563
+This time, we do train.
+
+00:02:27.593 --> 00:02:30.843
+We line up the new name with the object at a middle layer,
+
+00:02:30.873 --> 00:02:34.423
+so every layer before it learns to carry the concept.
+
+00:02:34.453 --> 00:02:37.143
+And we skip the drawing loss completely.
+
+00:02:37.173 --> 00:02:40.343
+Now the drawings match eighty-one percent of the time,
+
+00:02:40.373 --> 00:02:42.483
+and name matching reaches ninety.
+
+00:02:42.513 --> 00:02:45.043
+And the model hardly forgets anything.
+
+00:02:45.073 --> 00:02:48.323
+Its general drawing score drops about two percent,
+
+00:02:48.353 --> 00:02:49.583
+which is within noise.
+
+00:02:49.613 --> 00:02:53.643
+Standard training on drawing loses thirty-four.
+
+00:02:54.816 --> 00:02:57.966
+So if you want a model to really learn a new word,
+
+00:02:57.996 --> 00:03:00.906
+pay attention to where that word gets on.
+
+00:03:00.936 --> 00:03:06.166
+The paper, the code, and all of our results are linked on this page.
+
+00:03:06.196 --> 00:03:09.086
+Thanks for watching, and enjoy your traffle.

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demystifying Concept Transfer in Unified Multimodal Models</title>
+<meta name="description" content="Teach a unified multimodal model a new word through understanding or generation alone, and see whether the other skill picks it up. Project page with a video, an interactive figure, paper and code.">
+<meta property="og:title" content="Demystifying Concept Transfer Between Understanding and Generation in Unified Multimodal Models">
+<meta property="og:description" content="What decides whether a new concept crosses from understanding to generation? The layer where it gets on.">
+<meta property="og:image" content="https://zane-zyqiu.github.io/entry-point-umm/assets/poster.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M0 13h32' stroke='%230B69D4' stroke-width='6'/><path d='M0 19h32' stroke='%23F0541E' stroke-width='6'/><circle cx='16' cy='16' r='8' fill='%23FFC42E' stroke='%2315202B' stroke-width='3'/></svg>">
+<style>
+@font-face{font-family:Overpass;src:url(assets/overpass-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--ink:#15202B;--mute:#56646F;--rule:#D5DBDE;--soft:#F1F3F4;--u:#0B69D4;--g:#D9430F;--gl:#F0541E;--tok:#FFC42E}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.6 Overpass,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.w{max-width:1120px;margin-inline:auto;padding-inline:max(20px,4vw)}
+h1{font-size:clamp(32px,4.6vw,54px);line-height:1.06;letter-spacing:-.03em;font-weight:800;margin:0;text-wrap:balance}
+h2{font-size:clamp(27px,3.3vw,38px);line-height:1.12;letter-spacing:-.025em;font-weight:800;margin:0 0 14px;text-wrap:balance}
+p{margin:0 0 14px;max-width:66ch}
+a{color:var(--u);text-underline-offset:3px}
+img,video{max-width:100%;display:block}
+header{padding-block:clamp(36px,6vw,72px) 0}
+.au{margin:22px 0 2px;font-weight:700;font-size:18px;max-width:none}
+.af{color:var(--mute);font-size:15px;max-width:none}
+.btn{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0}
+.btn a{display:inline-flex;align-items:center;min-height:46px;padding:4px 22px 0;border-radius:8px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none}
+.btn a:hover{background:#2B3B4B}
+a:focus-visible,button:focus-visible,video:focus-visible{outline:3px solid var(--tok);outline-offset:3px}
+.track{height:20px;background:linear-gradient(var(--u) 50%,var(--gl) 50%)}
+.film{position:relative;margin-top:clamp(30px,4vw,48px)}
+.film::before{content:"";position:absolute;left:0;right:0;top:50%;height:20px;margin-top:-10px;background:linear-gradient(var(--u) 50%,var(--gl) 50%)}
+.film video{position:relative;width:100%;aspect-ratio:16/9;background:#E9EDEE;border:6px solid var(--ink);border-radius:16px}
+section{padding-block:clamp(44px,6vw,80px)}
+.soft{background:var(--soft)}
+.stops{position:relative;margin-top:30px}
+.bars{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));align-items:end;height:250px}
+.bars button{all:unset;box-sizing:border-box;cursor:pointer;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;font-weight:700;font-size:17px;line-height:1.3}
+.bars button:focus-visible{outline:3px solid var(--tok);border-radius:8px}
+.bars i{display:block;width:min(56px,64%);background:#A9B4BB;border-radius:6px 6px 0 0;margin-bottom:10px}
+.bars .ok i{background:var(--gl)}
+.line{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));background:linear-gradient(var(--u) 50%,var(--gl) 50%) center/100% 16px no-repeat;height:34px;align-items:center;justify-items:center}
+.line b{width:28px;height:28px;border-radius:50%;background:#fff;border:6px solid var(--ink)}
+.line .on{background:var(--tok);width:34px;height:34px}
+.nums{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));text-align:center;font-weight:700;font-variant-numeric:tabular-nums;margin-top:6px}
+.cap{color:var(--mute);font-size:15px;margin-top:12px}
+.pics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:26px}
+.pics figure{margin:0;position:relative}
+.pics img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px}
+.pics .ref{position:absolute;left:8px;top:8px;width:34%;border:3px solid #fff;border-radius:6px}
+.pics figcaption{font-weight:700;padding-top:8px;line-height:1.3}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px)}
+.n{font-weight:800;font-size:clamp(52px,7.4vw,92px);line-height:1;letter-spacing:-.045em;margin:0 0 6px;font-variant-numeric:tabular-nums}
+.n small{font-size:.38em;letter-spacing:-.02em;color:var(--mute);font-weight:700}
+.cu{color:var(--u)}.cg{color:var(--g)}
+.loss{display:grid;gap:18px;margin-top:22px}
+.loss div{font-weight:700}
+.loss span{display:block;height:36px;border-radius:6px;margin-top:4px;min-width:6px}
+pre{background:var(--ink);color:#EAF0F3;padding:22px 24px;border-radius:10px;overflow-x:auto;font:14px/1.6 ui-monospace,Menlo,Consolas,monospace}
+footer{border-top:1px solid var(--rule);padding-block:28px 44px;font-size:14px;color:var(--mute)}
+footer p{max-width:none}details summary{cursor:pointer;min-height:32px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}.pics{grid-template-columns:repeat(2,minmax(0,1fr))}.pics figure:nth-child(5){display:none}.bars{height:200px}.bars button{font-size:14px}.line b{width:20px;height:20px;border-width:4px}.line .on{width:26px;height:26px}.film video{border-width:4px;border-radius:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <h1>Demystifying Concept Transfer Between Understanding and Generation in Unified Multimodal Models</h1>
+  <p class="au">Zongyang Qiu<sup>1</sup>, Yihan Wu<sup>2</sup>, Kaixuan Fan<sup>3</sup>, Bo Li<sup>4</sup>, Hui Xiong<sup>1</sup></p>
+  <p class="af"><sup>1</sup>HKUST (Guangzhou) &ensp; <sup>2</sup>Columbia University &ensp; <sup>3</sup>MMLab, CUHK &ensp; <sup>4</sup>UIUC<br>Accepted at Transactions on Machine Learning Research (TMLR)</p>
+  <div class="btn"><a href="https://arxiv.org/abs/2608.17564">Paper</a><a href="https://github.com/Zane-ZYQiu/entry-point-umm">Code and results</a><a href="#cite">Cite</a></div>
+</div>
+<div class="film"><div class="w">
+  <video controls playsinline preload="metadata" poster="assets/poster.jpg">
+    <source src="assets/video.mp4" type="video/mp4">
+    <track kind="captions" srclang="en" label="English" src="assets/en.vtt" default>
+    <track kind="subtitles" srclang="zh" label="中文" src="assets/zh.vtt">
+    <a href="assets/video.mp4">Download the video</a>
+  </video>
+</div></div>
+</header>
+
+<section><div class="w two">
+  <div><h2>Teach one skill, test the other</h2>
+  <p>A unified multimodal model can look at pictures and draw them. We take 56 rendered 3D objects, give each a made-up name the model has never seen, and train the pair through one direction only. Then we measure the direction that was never trained, so whatever shows up there crossed over inside the model.</p></div>
+  <div><h2>Concepts cross in both directions</h2>
+  <p class="n cg"><small>3.9% →</small> 36.0%</p><p>of generated images match the right object after training on understanding alone (24 objects to choose from).</p>
+  <p class="n cu"><small>24.3% →</small> 52.0%</p><p>of names are picked correctly out of four after training on generation alone. With no options given, the model still cannot say the name.</p></div>
+</div></section>
+
+<section class="soft"><div class="w">
+  <h2>It depends on the layer where the concept gets on</h2>
+  <p>With every weight frozen, we add one vector that ties the name to the model’s own representation of the object, at a single layer of BAGEL’s 28. Pick a layer to see what the model draws.</p>
+  <div class="stops"><div class="bars" id="bars"></div><div class="line" id="line"></div><div class="nums" id="nums"></div></div>
+  <p class="cap">Generated images that match the right object, by the layer where the vector is added. 56 concepts, 24-way retrieval. The untouched model scores 3.9%.</p>
+  <div class="pics" id="pics"></div>
+  <p class="cap" id="pc" aria-live="polite"></p>
+</div></section>
+
+<section><div class="w two">
+  <div><h2>The two skills also seem to need a shared format</h2>
+  <p>We ran the same edit on four models. It works in BAGEL and Janus-Pro, which read images with a semantic vision encoder. It does nothing in Omni-Diffusion and Lumina-DiMOO, which read images as reconstruction codes. Inside Janus-Pro alone, switching the image from the semantic path to the reconstruction path removes the effect.</p>
+  <p>This supports the hypothesis that sharing layers is not enough: both directions have to represent the concept in a common semantic format at that depth.</p></div>
+  <div><h2>A recipe that keeps the model intact</h2>
+  <p>Align the name with the object at a middle layer and drop the generation loss. Training reaches <b>80.8%</b> image retrieval and <b>89.8%</b> name matching. The loss of general text-to-image ability (GenEval, relative) stays within noise:</p>
+  <div class="loss"><div>Ours, 2.4%<span style="width:7%;background:var(--tok)"></span></div><div>Prior preservation, 7.3%<span style="width:21.4%;background:#8C99A2"></span></div><div>Standard generative training, 34.1%<span style="width:100%;background:var(--gl)"></span></div></div></div>
+</div></section>
+
+<section class="soft" id="cite"><div class="w"><h2>Cite</h2>
+<pre>@article{qiu2026entrypoint,
+  title         = {Demystifying Concept Transfer Between Understanding and Generation in
+                   Unified Multimodal Models},
+  author        = {Qiu, Zongyang and Wu, Yihan and Fan, Kaixuan and Li, Bo and Xiong, Hui},
+  journal       = {arXiv preprint arXiv:2608.17564},
+  year          = {2026},
+  eprint        = {2608.17564},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV}
+}</pre></div></section>
+
+<div class="track"></div>
+<footer><div class="w"><p>The video is narrated by a synthetic voice (Qwen3-TTS). Its images are unedited outputs from the paper’s runs, chosen as examples; the percentages cover all concepts.</p>
+<details><summary>3D model credits</summary><p id="cr">Objects from Objaverse (Sketchfab), rendered by us. <a href="https://sketchfab.com/3d-models/axe-lowpoly-8657793385c14feba16726c0313db4a8">Axe LowPoly</a> by solid3DDD, CC BY; <a href="https://sketchfab.com/3d-models/pineapple-from-poly-by-google-17f7e41a66af4603b47ec9f485e3bb8b">Pineapple from Poly by Google</a> by IronEqual, CC BY; <a href="https://sketchfab.com/3d-models/tue-23-jul-2019-174348-03c5cc9626e1456eb247ea7dcca8e133">Tue, 23 Jul 2019 17:43:48</a> by newfields-3dprinting, CC BY; <a href="https://sketchfab.com/3d-models/barrel-textured-eb700168ef994b96bc7865febae8c2ab">Barrel Textured</a> by fwjacob24, CC BY; <a href="https://sketchfab.com/3d-models/military-tactical-backpack-9fa2da2c42234b58896e8d23393cac24">Military Tactical Backpack</a> by Liam3D, CC BY; <a href="https://sketchfab.com/3d-models/personal-mug-with-logocrest-922cd7d18c6748d49fe651ded8a04cf4">Personal Mug With Logo/Crest</a> by spencertodd, CC BY; <a href="https://sketchfab.com/3d-models/brown-mushroom-357416df2f5740a183e26c8b4c74a55c">Brown Mushroom</a> by debbyuclan, CC BY; <a href="https://sketchfab.com/3d-models/geochelone-carbonaria-0bc47e68d77243efa50a22b881970626">Geochelone carbonaria</a> by The Smithsonian Institution, CC0; <a href="https://sketchfab.com/3d-models/b52-3ca2f507a0a749799e16a4eee12e456c">B52</a> by manilov.ap, CC BY; <a href="https://sketchfab.com/3d-models/h225-stormworks-creation-d20a3de366a444468ce0e7abd7117e3e">H225 Stormworks creation</a> by Wolvv, CC BY; <a href="https://sketchfab.com/3d-models/owl-f2dd0ea334df4eac831ca2c457853210">Owl</a> by FieryShade, CC BY; <a href="https://sketchfab.com/3d-models/fotogrametria-reloj-f4ff238459a34795a088e3cd4ceb762a">Fotogrametría Reloj</a> by laripreibisch, CC BY; <a href="https://sketchfab.com/3d-models/binoculara-8a3f1ff2c1c14f74915222454eba92b9">BinocularA</a> by BotondBencsik, CC BY; <a href="https://sketchfab.com/3d-models/war-hammer-texture-1b32c678cb9e4d14805e48e77891c459">War Hammer (Texture)</a> by Jen S Abbott, CC BY; <a href="https://sketchfab.com/3d-models/violao-ead85ab8ade140249ac6393267079596">Violão</a> by victorgabriel, CC BY; <a href="https://sketchfab.com/3d-models/crown-bdeedbaad80e41f19d6a50b17cbe7051">Crown</a> by Akshat, CC BY; <a href="https://sketchfab.com/3d-models/fockewulf-2ae974bf45a3436c9d2a6d5e4bdca385">Fockewulf</a> by AnirudhRao, CC BY; <a href="https://sketchfab.com/3d-models/ikea-516c67bde08140dd8f26404047fdc5cf">ドキドキしながら始めて行ったIKEAで買った目覚まし時計</a> by ShadowAssetsStore, CC BY; <a href="https://sketchfab.com/3d-models/mirage-tank-295d60432e3e4e269412002f4c316f9b">Mirage Tank</a> by 🅳🅴🆅🅷🆄🅱, CC BY; <a href="https://sketchfab.com/3d-models/banana-model-1787fb8e12f14318899702ae6c502de5">Banana model</a> by LukeDale65, CC BY; <a href="https://sketchfab.com/3d-models/jedi-lute-lowpoly-1ca95881f2d14421803246cd9b7c9a1d">Jedi Lute LowPoly</a> by Tatiana Sumarokova, CC BY; <a href="https://sketchfab.com/3d-models/barrel-341eecd25e7f4914a6d321e71e5629af">Barrel</a> by Maria Stashko, CC BY; <a href="https://sketchfab.com/3d-models/binoculars-final-885f1fe05f924bd995a89cfc3b6fe8a9">Binoculars Final</a> by lydiavonebers, CC BY; <a href="https://sketchfab.com/3d-models/birdcage-2241ea5594de44a5b4f97daf97f70b53">Birdcage</a> by emelyarules, CC BY; <a href="https://sketchfab.com/3d-models/cowboy-boots-0bf75a6aaa9c42b1bb565cb12679cc6d">Cowboy boots</a> by Joe Roechow, CC BY; <a href="https://sketchfab.com/3d-models/chandelier-kinklink-chaindelier-9c02ef66b6ad41889b324bba06805c93">Chandelier &amp; Kinklink / Chaindelier</a> by Peardian, CC BY; <a href="https://sketchfab.com/3d-models/ukulele-58874dc37c2e46088cfc1c0601c7e4a1">Ukulele</a> by haichau2412, CC BY; <a href="https://sketchfab.com/3d-models/rusty-sledgehammer-5bdc836016a3444ea140b34d47fee024">Rusty sledgehammer</a> by Rivaldragon, CC BY; <a href="https://sketchfab.com/3d-models/extra-credit-behnke-lauren-31242184-93ad19db34bc49a0b7acc24e7a5a22fd">Extra Credit Behnke Lauren 31242184</a> by laurenbehnke, CC BY; <a href="https://sketchfab.com/3d-models/pointyshroom-0bbf336a2cb2467bb34608e6b38ef3ff">PointyShroom</a> by IdinhaEVolta, CC BY; <a href="https://sketchfab.com/3d-models/pineapple-scan-1c77bd376c0940cab3ec72b037a6fc46">Pineapple Scan</a> by Franco Pizzani, CC BY; <a href="https://sketchfab.com/3d-models/scissors-by-evolvegames-001d8f96a18a49f2922d371afcca315e">Scissors by EvolveGames</a> by Evolve_Games, CC BY; <a href="https://sketchfab.com/3d-models/assessment-2-intro-organic-modelling-strawberry-36aca88f62ef4b60ade3ee360947fd53">Assessment 2-Intro Organic Modelling-Strawberry</a> by emmashanks, CC BY; <a href="https://sketchfab.com/3d-models/wed-30-oct-2019-164103-57766f8721f24d368e531768349a5487">Wed, 30 Oct 2019 16:41:03</a> by newfields-3dprinting, CC BY; <a href="https://sketchfab.com/3d-models/turtle-161e0529cd064993984fe5eee42105dc">Turtle</a> by 1674143, CC BY; <a href="https://sketchfab.com/3d-models/umbrella-40d7491a077a4b4caa91794844f8d0b5">Umbrella</a> by TahirNilin, CC BY.</p></details></div></footer>
+<script>
+{
+const D=[[0,32.3],[3,52.8],[7,58.4],[10,36.6],[14,4.0],[17,4.7],[21,3.3],[24,3.8],[27,3.9]],W=['traffle','plindor','snorfin','prenzil','flommer'],P={3:'patch_at_L3',7:'patch_at_L7',14:'patch_at_L14'};
+const $=i=>document.getElementById(i);
+$('bars').innerHTML=D.map(([l,v])=>`<button type="button" data-l="${l}" class="${l<=10?'ok':''}" aria-label="Layer ${l}: ${v.toFixed(1)}%">${Math.round(v)}%<i style="height:${Math.max(1.5,v/58.4*80)}%"></i></button>`).join('');
+$('nums').innerHTML=D.map(([l])=>`<span>${l}</span>`).join('');
+const show=l=>{const s=l in P?l:l<5?3:l<=10?7:14;
+ $('line').innerHTML=D.map(([k])=>`<b class="${k===l?'on':''}"></b>`).join('');
+ document.querySelectorAll('#bars button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.l===l));
+ $('pics').innerHTML=W.map(w=>`<figure><img src="assets/${w}_${P[s]}.jpg" alt="What the model draws for ${w} with the concept added at layer ${s}"><img class="ref" src="assets/${w}_ref.jpg" alt="The object ${w} refers to"><figcaption>${w}</figcaption></figure>`).join('');
+ $('pc').textContent=(s===l?'':`Images were kept for layers 3, 7 and 14; showing layer ${s}. `)+`“a photo of a …”, concept added at layer ${s}. The inset is the object the name stands for.`};
+$('bars').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.l)});
+show(7);
+}
+</script>
+</body></html>
