@@ -1,0 +1,85 @@
+{
+  "lora_dir": "data/exp/ckpt/dc_g3_B_0-10_r21",
+  "names": [
+    "purvlok",
+    "xylophin",
+    "hunterel",
+    "sturvel",
+    "fribbeck",
+    "quimble",
+    "yendral",
+    "lumbrix"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "purvlok": {
+      "name": "purvlok",
+      "n_gen": 16,
+      "top1_hit_rate": 0.3125,
+      "mean_sim_correct": 0.09610369056463242,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.125
+    },
+    "xylophin": {
+      "name": "xylophin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.3125,
+      "mean_sim_correct": 0.2025000900030136,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.9375
+    },
+    "hunterel": {
+      "name": "hunterel",
+      "n_gen": 16,
+      "top1_hit_rate": 0.875,
+      "mean_sim_correct": 0.3366231620311737,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.9375
+    },
+    "sturvel": {
+      "name": "sturvel",
+      "n_gen": 16,
+      "top1_hit_rate": 0.9375,
+      "mean_sim_correct": 0.560470461845398,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.6875
+    },
+    "fribbeck": {
+      "name": "fribbeck",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.3059537410736084,
+      "chance": 0.041666666666666664,
+      "top1_clip": 1.0
+    },
+    "quimble": {
+      "name": "quimble",
+      "n_gen": 16,
+      "top1_hit_rate": 0.8125,
+      "mean_sim_correct": 0.21631357073783875,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.625
+    },
+    "yendral": {
+      "name": "yendral",
+      "n_gen": 16,
+      "top1_hit_rate": 0.3125,
+      "mean_sim_correct": 0.2775307893753052,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.375
+    },
+    "lumbrix": {
+      "name": "lumbrix",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.4004589915275574,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.5625
+    }
+  },
+  "ablated_blocks": []
+}

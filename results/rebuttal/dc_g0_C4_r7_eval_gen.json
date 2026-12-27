@@ -1,0 +1,85 @@
+{
+  "lora_dir": "data/exp/ckpt/dc_g0_C4_r7",
+  "names": [
+    "snorfin",
+    "vekkle",
+    "grommil",
+    "zabbin",
+    "plindor",
+    "traffle",
+    "wuzzle",
+    "brindolt"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "snorfin": {
+      "name": "snorfin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.9375,
+      "mean_sim_correct": 0.5344306230545044,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.9375
+    },
+    "vekkle": {
+      "name": "vekkle",
+      "n_gen": 16,
+      "top1_hit_rate": 0.9375,
+      "mean_sim_correct": 0.2252453714609146,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0625
+    },
+    "grommil": {
+      "name": "grommil",
+      "n_gen": 16,
+      "top1_hit_rate": 0.9375,
+      "mean_sim_correct": 0.2585413157939911,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.75
+    },
+    "zabbin": {
+      "name": "zabbin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.875,
+      "mean_sim_correct": 0.22579632699489594,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0625
+    },
+    "plindor": {
+      "name": "plindor",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.6772403717041016,
+      "chance": 0.041666666666666664,
+      "top1_clip": 1.0
+    },
+    "traffle": {
+      "name": "traffle",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.49435627460479736,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.9375
+    },
+    "wuzzle": {
+      "name": "wuzzle",
+      "n_gen": 16,
+      "top1_hit_rate": 0.1875,
+      "mean_sim_correct": 0.10095038264989853,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "brindolt": {
+      "name": "brindolt",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.4522644281387329,
+      "chance": 0.041666666666666664,
+      "top1_clip": 1.0
+    }
+  },
+  "ablated_blocks": []
+}

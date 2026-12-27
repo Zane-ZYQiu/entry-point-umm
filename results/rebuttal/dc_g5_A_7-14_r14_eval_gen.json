@@ -1,0 +1,85 @@
+{
+  "lora_dir": "data/exp/ckpt/dc_g5_A_7-14_r14",
+  "names": [
+    "xanthril",
+    "tarnovyl",
+    "cindwel",
+    "opplenth",
+    "yubbin",
+    "urbeck",
+    "delmorak",
+    "parvish"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "xanthril": {
+      "name": "xanthril",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": -0.010679125785827637,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "tarnovyl": {
+      "name": "tarnovyl",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.09173166006803513,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.25
+    },
+    "cindwel": {
+      "name": "cindwel",
+      "n_gen": 16,
+      "top1_hit_rate": 0.75,
+      "mean_sim_correct": 0.34910470247268677,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.6875
+    },
+    "opplenth": {
+      "name": "opplenth",
+      "n_gen": 16,
+      "top1_hit_rate": 0.875,
+      "mean_sim_correct": 0.3190930485725403,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.9375
+    },
+    "yubbin": {
+      "name": "yubbin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.75,
+      "mean_sim_correct": 0.23687168955802917,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.5
+    },
+    "urbeck": {
+      "name": "urbeck",
+      "n_gen": 16,
+      "top1_hit_rate": 0.1875,
+      "mean_sim_correct": 0.04983995482325554,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "delmorak": {
+      "name": "delmorak",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.40267568826675415,
+      "chance": 0.041666666666666664,
+      "top1_clip": 1.0
+    },
+    "parvish": {
+      "name": "parvish",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.37930020689964294,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.8125
+    }
+  },
+  "ablated_blocks": []
+}

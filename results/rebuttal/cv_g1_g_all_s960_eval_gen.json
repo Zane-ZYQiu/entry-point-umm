@@ -1,0 +1,85 @@
+{
+  "lora_dir": "data/exp/ckpt/cv_g1_g_all",
+  "names": [
+    "flommer",
+    "narvle",
+    "dwibble",
+    "yolquin",
+    "morvath",
+    "prenzil",
+    "zhukkel",
+    "clabbin"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "flommer": {
+      "name": "flommer",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.69512540102005,
+      "chance": 0.041666666666666664,
+      "top1_clip": 1.0
+    },
+    "narvle": {
+      "name": "narvle",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.6672924757003784,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.75
+    },
+    "dwibble": {
+      "name": "dwibble",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.9125784039497375,
+      "chance": 0.041666666666666664,
+      "top1_clip": 1.0
+    },
+    "yolquin": {
+      "name": "yolquin",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.6545008420944214,
+      "chance": 0.041666666666666664,
+      "top1_clip": 1.0
+    },
+    "morvath": {
+      "name": "morvath",
+      "n_gen": 16,
+      "top1_hit_rate": 0.875,
+      "mean_sim_correct": 0.556696355342865,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.75
+    },
+    "prenzil": {
+      "name": "prenzil",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.11226683855056763,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "zhukkel": {
+      "name": "zhukkel",
+      "n_gen": 16,
+      "top1_hit_rate": 0.8125,
+      "mean_sim_correct": 0.5019055604934692,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.75
+    },
+    "clabbin": {
+      "name": "clabbin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.125,
+      "mean_sim_correct": 0.1377517133951187,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.125
+    }
+  },
+  "ablated_blocks": []
+}

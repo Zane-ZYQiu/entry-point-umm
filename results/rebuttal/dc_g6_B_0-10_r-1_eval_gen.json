@@ -1,0 +1,85 @@
+{
+  "lora_dir": "data/exp/ckpt/dc_g6_B_0-10_r-1",
+  "names": [
+    "brulmet",
+    "vondrel",
+    "ebbinox",
+    "quenzel",
+    "crendal",
+    "wexanth",
+    "glimshaw",
+    "roskin"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "brulmet": {
+      "name": "brulmet",
+      "n_gen": 16,
+      "top1_hit_rate": 0.125,
+      "mean_sim_correct": 0.044592056423425674,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0625
+    },
+    "vondrel": {
+      "name": "vondrel",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.06509749591350555,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0625
+    },
+    "ebbinox": {
+      "name": "ebbinox",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.05894226208329201,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "quenzel": {
+      "name": "quenzel",
+      "n_gen": 16,
+      "top1_hit_rate": 0.125,
+      "mean_sim_correct": 0.26896020770072937,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.125
+    },
+    "crendal": {
+      "name": "crendal",
+      "n_gen": 16,
+      "top1_hit_rate": 0.125,
+      "mean_sim_correct": 0.08242440223693848,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.5625
+    },
+    "wexanth": {
+      "name": "wexanth",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.020192377269268036,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "glimshaw": {
+      "name": "glimshaw",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.03937384858727455,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.1875
+    },
+    "roskin": {
+      "name": "roskin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.024984590709209442,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    }
+  },
+  "ablated_blocks": []
+}

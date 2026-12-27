@@ -1,0 +1,69 @@
+{
+  "lora_dir": "data/exp/ckpt/dc_g5_B_0-10_r-1",
+  "names": [
+    "xanthril",
+    "tarnovyl",
+    "cindwel",
+    "opplenth",
+    "yubbin",
+    "urbeck",
+    "delmorak",
+    "parvish"
+  ],
+  "split": "held",
+  "sides": [
+    "und"
+  ],
+  "understanding": {
+    "xanthril": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.5,
+      "open_naming": 0.0,
+      "reverse_4way": 0.7
+    },
+    "tarnovyl": {
+      "existence_bacc": 1.0,
+      "naming_4way": 0.9,
+      "open_naming": 0.0,
+      "reverse_4way": 0.9
+    },
+    "cindwel": {
+      "existence_bacc": 0.5,
+      "naming_4way": 1.0,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0
+    },
+    "opplenth": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.6,
+      "open_naming": 0.0,
+      "reverse_4way": 0.9
+    },
+    "yubbin": {
+      "existence_bacc": 0.6,
+      "naming_4way": 1.0,
+      "open_naming": 0.0,
+      "reverse_4way": 0.6
+    },
+    "urbeck": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.3,
+      "open_naming": 0.0,
+      "reverse_4way": 0.2
+    },
+    "delmorak": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.7,
+      "open_naming": 0.0,
+      "reverse_4way": 0.8
+    },
+    "parvish": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.3,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0
+    }
+  },
+  "generation": {},
+  "ablated_blocks": []
+}

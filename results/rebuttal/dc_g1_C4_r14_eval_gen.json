@@ -1,0 +1,85 @@
+{
+  "lora_dir": "data/exp/ckpt/dc_g1_C4_r14",
+  "names": [
+    "flommer",
+    "narvle",
+    "dwibble",
+    "yolquin",
+    "morvath",
+    "prenzil",
+    "zhukkel",
+    "clabbin"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "flommer": {
+      "name": "flommer",
+      "n_gen": 16,
+      "top1_hit_rate": 0.25,
+      "mean_sim_correct": 0.07549037784337997,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "narvle": {
+      "name": "narvle",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.05972754582762718,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "dwibble": {
+      "name": "dwibble",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.014497536234557629,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "yolquin": {
+      "name": "yolquin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.05757367983460426,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.3125
+    },
+    "morvath": {
+      "name": "morvath",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.04549248144030571,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "prenzil": {
+      "name": "prenzil",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.01403338648378849,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "zhukkel": {
+      "name": "zhukkel",
+      "n_gen": 16,
+      "top1_hit_rate": 0.1875,
+      "mean_sim_correct": 0.09271661192178726,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0625
+    },
+    "clabbin": {
+      "name": "clabbin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.053097765892744064,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.25
+    }
+  },
+  "ablated_blocks": []
+}

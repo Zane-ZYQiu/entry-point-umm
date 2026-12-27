@@ -1,0 +1,85 @@
+{
+  "lora_dir": "data/exp/ckpt/dc_g3_C4_r10",
+  "names": [
+    "purvlok",
+    "xylophin",
+    "hunterel",
+    "sturvel",
+    "fribbeck",
+    "quimble",
+    "yendral",
+    "lumbrix"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "purvlok": {
+      "name": "purvlok",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.007568970322608948,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "xylophin": {
+      "name": "xylophin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.01008414663374424,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.125
+    },
+    "hunterel": {
+      "name": "hunterel",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.3655701279640198,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.4375
+    },
+    "sturvel": {
+      "name": "sturvel",
+      "n_gen": 16,
+      "top1_hit_rate": 0.9375,
+      "mean_sim_correct": 0.4745534062385559,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.9375
+    },
+    "fribbeck": {
+      "name": "fribbeck",
+      "n_gen": 16,
+      "top1_hit_rate": 0.1875,
+      "mean_sim_correct": 0.07579191774129868,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.625
+    },
+    "quimble": {
+      "name": "quimble",
+      "n_gen": 16,
+      "top1_hit_rate": 0.875,
+      "mean_sim_correct": 0.24998238682746887,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.8125
+    },
+    "yendral": {
+      "name": "yendral",
+      "n_gen": 16,
+      "top1_hit_rate": 0.25,
+      "mean_sim_correct": 0.1226511001586914,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0625
+    },
+    "lumbrix": {
+      "name": "lumbrix",
+      "n_gen": 16,
+      "top1_hit_rate": 0.5625,
+      "mean_sim_correct": 0.1799757480621338,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.25
+    }
+  },
+  "ablated_blocks": []
+}

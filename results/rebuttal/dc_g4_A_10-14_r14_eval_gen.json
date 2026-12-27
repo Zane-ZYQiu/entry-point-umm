@@ -1,0 +1,85 @@
+{
+  "lora_dir": "data/exp/ckpt/dc_g4_A_10-14_r14",
+  "names": [
+    "thoblin",
+    "hazzent",
+    "ruvnash",
+    "zorbeck",
+    "mavrenth",
+    "warblent",
+    "adnorix",
+    "norquil"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "thoblin": {
+      "name": "thoblin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.016090139746665955,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "hazzent": {
+      "name": "hazzent",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.03787916898727417,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "ruvnash": {
+      "name": "ruvnash",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.02937345579266548,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0625
+    },
+    "zorbeck": {
+      "name": "zorbeck",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.049349915236234665,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "mavrenth": {
+      "name": "mavrenth",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.029523154720664024,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "warblent": {
+      "name": "warblent",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.06385728716850281,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "adnorix": {
+      "name": "adnorix",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.09208275377750397,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0625
+    },
+    "norquil": {
+      "name": "norquil",
+      "n_gen": 16,
+      "top1_hit_rate": 0.1875,
+      "mean_sim_correct": 0.09511946141719818,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.1875
+    }
+  },
+  "ablated_blocks": []
+}

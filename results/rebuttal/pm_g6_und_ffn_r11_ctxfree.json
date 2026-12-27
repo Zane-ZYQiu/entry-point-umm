@@ -1,0 +1,59 @@
+{
+  "lora_dir": "data/exp/ckpt/pm_g6_und_ffn_r11",
+  "names": [
+    "brulmet",
+    "vondrel",
+    "ebbinox",
+    "quenzel",
+    "crendal",
+    "wexanth",
+    "glimshaw",
+    "roskin"
+  ],
+  "split": "held",
+  "chance": 0.125,
+  "prompt": "This is a",
+  "ctxfree_naming": {
+    "brulmet": 0.0,
+    "vondrel": 0.0,
+    "ebbinox": 1.0,
+    "quenzel": 0.0,
+    "crendal": 0.0,
+    "wexanth": 0.0,
+    "glimshaw": 0.0,
+    "roskin": 0.125
+  },
+  "ctxfree_naming_first_token": {
+    "brulmet": 1.0,
+    "vondrel": 0.0,
+    "ebbinox": 0.0,
+    "quenzel": 0.0,
+    "crendal": 1.0,
+    "wexanth": 0.0,
+    "glimshaw": 0.125,
+    "roskin": 1.0
+  },
+  "ctxfree_naming_top5": {
+    "brulmet": 1.0,
+    "vondrel": 1.0,
+    "ebbinox": 1.0,
+    "quenzel": 1.0,
+    "crendal": 1.0,
+    "wexanth": 1.0,
+    "glimshaw": 1.0,
+    "roskin": 1.0
+  },
+  "n_candidates": 8,
+  "scored": [
+    "brulmet",
+    "vondrel",
+    "ebbinox",
+    "quenzel",
+    "crendal",
+    "wexanth",
+    "glimshaw",
+    "roskin"
+  ],
+  "mean": 0.140625,
+  "mean_first_token": 0.390625
+}

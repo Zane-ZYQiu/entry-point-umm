@@ -209,7 +209,7 @@ def _capture(model, blocks, layer, run):
 
 
 @torch.no_grad()
-def image_address(model, tokenizer, vqvae, name, layer, device, n_img=8):
+def image_address(model, tokenizer, vqvae, name, layer, device, n_img=8, pool="mean"):
     """Mean-pooled hidden state over the image-token positions, across n_img held-out views."""
     from utils.image_utils import var_center_crop, generate_crop_size_list
     blocks = model.model.transformer.blocks
@@ -237,8 +237,39 @@ def image_address(model, tokenizer, vqvae, name, layer, device, n_img=8):
 
         h = _capture(model, blocks, layer,
                      lambda: model(input_ids=ids_t, infer=True))
-        pooled.append(h[0][mask.to(h.device)].float().mean(0))
+        if pool == "mean":           # the paper's address, unchanged
+            pooled.append(h[0][mask.to(h.device)].float().mean(0))
+        elif pool == "post":         # the token after the image span
+            pooled.append(h[0][hi].float())
+        else:
+            # spatial readouts need the code grid: VQ codes (id >= 126356) in raster order, complete
+            # rows only (upstream's second add_break_line truncates the last row)
+            codes = (ids_t[0] >= 126356).nonzero().squeeze(-1)
+            rows = codes.numel() // gw
+            idx = codes[:rows * gw].to(h.device)
+            pooled.append(_readout(h[0], idx, (rows, gw), p, pool))
     return torch.stack(pooled).mean(0)
+
+
+def _readout(h, idx, grid, path, pool):
+    """Alternative readouts of the image positions (second review): `idx` are the image positions
+    in raster order over `grid`. mean = the paper's address."""
+    x = h[idx].float()
+    if pool == "mean":
+        return x.mean(0)
+    if pool == "max":
+        return x.max(0).values
+    if pool == "post":
+        return h[idx[-1] + 1].float()
+    gh, gw = grid
+    if pool == "center":
+        G = x.view(gh, gw, -1)
+        return G[gh // 4:gh - gh // 4, gw // 4:gw - gw // 4].mean((0, 1))
+    if pool == "fg":
+        sys.path.insert(0, os.environ.get("UMM_REPO", ".."))
+        from src.eval.address_probe_hosts import fg_mask
+        return x[fg_mask(path, gh, gw).to(x.device)].mean(0)
+    raise ValueError(pool)
 
 
 @torch.no_grad()
@@ -288,6 +319,8 @@ def main():
     ap.add_argument("--word_target", nargs="+", default=None,
                     help="positive control: rotate onto a real word's state, same code path")
     ap.add_argument("--alpha", type=float, default=1.0)
+    ap.add_argument("--pool", default="mean", choices=["mean", "max", "center", "fg", "post"],
+                    help="readout of the image positions that defines the address")
     ap.add_argument("--n_gen", type=int, default=8)
     ap.add_argument("--n_addr_imgs", type=int, default=8)
     ap.add_argument("--timesteps", type=int, default=32)
@@ -314,7 +347,7 @@ def main():
                          for w in args.word_target])
     else:
         v = torch.stack([image_address(model, tokenizer, vqvae, n, args.layer, device,
-                                       args.n_addr_imgs) for n in args.names])
+                                       args.n_addr_imgs, pool=args.pool) for n in args.names])
     t = torch.stack([name_state(model, tokenizer, n, args.layer, device) for n in args.names])
     delta = closed_form(t, v, shuffle_seed=0 if args.shuffle else None) * args.alpha
     rel = (delta.norm(dim=-1) / t.norm(dim=-1)).mean().item()
@@ -387,6 +420,7 @@ def main():
 
     out = {"arch": "lumina-dimoo-8b", "n_layers": patch.n_layers, "layer": args.layer,
            "shuffle": args.shuffle, "alpha": args.alpha, "word_target": args.word_target,
+           "pool": args.pool,
            "delta_rel_norm": rel, "centred_cos": cos,
            "names": args.names, "bank": names_b, "generation": per,
            "n_locate": patch.n_locate, "n_apply": patch.n_apply,

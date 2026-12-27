@@ -1,0 +1,59 @@
+{
+  "lora_dir": "data/exp/ckpt/s_g1_und_ffn",
+  "names": [
+    "flommer",
+    "narvle",
+    "dwibble",
+    "yolquin",
+    "morvath",
+    "prenzil",
+    "zhukkel",
+    "clabbin"
+  ],
+  "split": "held",
+  "chance": 0.125,
+  "prompt": "This is a",
+  "ctxfree_naming": {
+    "flommer": 1.0,
+    "narvle": 0.625,
+    "dwibble": 1.0,
+    "yolquin": 0.375,
+    "morvath": 1.0,
+    "prenzil": 1.0,
+    "zhukkel": 1.0,
+    "clabbin": 0.875
+  },
+  "ctxfree_naming_first_token": {
+    "flommer": 0.5,
+    "narvle": 0.625,
+    "dwibble": 1.0,
+    "yolquin": 0.375,
+    "morvath": 1.0,
+    "prenzil": 0.0,
+    "zhukkel": 1.0,
+    "clabbin": 1.0
+  },
+  "ctxfree_naming_top5": {
+    "flommer": 1.0,
+    "narvle": 1.0,
+    "dwibble": 1.0,
+    "yolquin": 1.0,
+    "morvath": 1.0,
+    "prenzil": 1.0,
+    "zhukkel": 1.0,
+    "clabbin": 1.0
+  },
+  "n_candidates": 8,
+  "scored": [
+    "flommer",
+    "narvle",
+    "dwibble",
+    "yolquin",
+    "morvath",
+    "prenzil",
+    "zhukkel",
+    "clabbin"
+  ],
+  "mean": 0.859375,
+  "mean_first_token": 0.6875
+}

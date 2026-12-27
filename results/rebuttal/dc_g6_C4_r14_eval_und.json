@@ -1,0 +1,69 @@
+{
+  "lora_dir": "data/exp/ckpt/dc_g6_C4_r14",
+  "names": [
+    "brulmet",
+    "vondrel",
+    "ebbinox",
+    "quenzel",
+    "crendal",
+    "wexanth",
+    "glimshaw",
+    "roskin"
+  ],
+  "split": "held",
+  "sides": [
+    "und"
+  ],
+  "understanding": {
+    "brulmet": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.5,
+      "open_naming": 0.0,
+      "reverse_4way": 0.0
+    },
+    "vondrel": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.9,
+      "open_naming": 0.0,
+      "reverse_4way": 0.8
+    },
+    "ebbinox": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.5,
+      "open_naming": 0.0,
+      "reverse_4way": 0.5
+    },
+    "quenzel": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.7,
+      "open_naming": 0.0,
+      "reverse_4way": 0.9
+    },
+    "crendal": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.3,
+      "open_naming": 0.0,
+      "reverse_4way": 0.6
+    },
+    "wexanth": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.6,
+      "open_naming": 0.0,
+      "reverse_4way": 0.3
+    },
+    "glimshaw": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.2,
+      "open_naming": 0.0,
+      "reverse_4way": 0.5
+    },
+    "roskin": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.7,
+      "open_naming": 0.0,
+      "reverse_4way": 0.5
+    }
+  },
+  "generation": {},
+  "ablated_blocks": []
+}

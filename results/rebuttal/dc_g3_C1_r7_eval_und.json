@@ -1,0 +1,69 @@
+{
+  "lora_dir": "data/exp/ckpt/dc_g3_C1_r7",
+  "names": [
+    "purvlok",
+    "xylophin",
+    "hunterel",
+    "sturvel",
+    "fribbeck",
+    "quimble",
+    "yendral",
+    "lumbrix"
+  ],
+  "split": "held",
+  "sides": [
+    "und"
+  ],
+  "understanding": {
+    "purvlok": {
+      "existence_bacc": 0.45,
+      "naming_4way": 0.6,
+      "open_naming": 0.0,
+      "reverse_4way": 0.2
+    },
+    "xylophin": {
+      "existence_bacc": 0.65,
+      "naming_4way": 1.0,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0
+    },
+    "hunterel": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.7,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0
+    },
+    "sturvel": {
+      "existence_bacc": 0.65,
+      "naming_4way": 0.8,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0
+    },
+    "fribbeck": {
+      "existence_bacc": 0.5,
+      "naming_4way": 1.0,
+      "open_naming": 0.0,
+      "reverse_4way": 0.9
+    },
+    "quimble": {
+      "existence_bacc": 0.9,
+      "naming_4way": 1.0,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0
+    },
+    "yendral": {
+      "existence_bacc": 0.5,
+      "naming_4way": 0.7,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0
+    },
+    "lumbrix": {
+      "existence_bacc": 0.5,
+      "naming_4way": 1.0,
+      "open_naming": 0.0,
+      "reverse_4way": 1.0
+    }
+  },
+  "generation": {},
+  "ablated_blocks": []
+}

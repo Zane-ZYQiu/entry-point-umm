@@ -1,0 +1,85 @@
+{
+  "lora_dir": "data/exp/ckpt/dc_g1_C4_r10",
+  "names": [
+    "flommer",
+    "narvle",
+    "dwibble",
+    "yolquin",
+    "morvath",
+    "prenzil",
+    "zhukkel",
+    "clabbin"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "flommer": {
+      "name": "flommer",
+      "n_gen": 16,
+      "top1_hit_rate": 0.375,
+      "mean_sim_correct": 0.17405879497528076,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.1875
+    },
+    "narvle": {
+      "name": "narvle",
+      "n_gen": 16,
+      "top1_hit_rate": 0.875,
+      "mean_sim_correct": 0.274306982755661,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.1875
+    },
+    "dwibble": {
+      "name": "dwibble",
+      "n_gen": 16,
+      "top1_hit_rate": 0.125,
+      "mean_sim_correct": 0.05543310195207596,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.4375
+    },
+    "yolquin": {
+      "name": "yolquin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.125,
+      "mean_sim_correct": 0.06804625689983368,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0625
+    },
+    "morvath": {
+      "name": "morvath",
+      "n_gen": 16,
+      "top1_hit_rate": 0.875,
+      "mean_sim_correct": 0.3643108010292053,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.8125
+    },
+    "prenzil": {
+      "name": "prenzil",
+      "n_gen": 16,
+      "top1_hit_rate": 0.9375,
+      "mean_sim_correct": 0.5409181118011475,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.875
+    },
+    "zhukkel": {
+      "name": "zhukkel",
+      "n_gen": 16,
+      "top1_hit_rate": 0.5,
+      "mean_sim_correct": 0.1746898889541626,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.25
+    },
+    "clabbin": {
+      "name": "clabbin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.1875,
+      "mean_sim_correct": 0.054217830300331116,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.3125
+    }
+  },
+  "ablated_blocks": []
+}

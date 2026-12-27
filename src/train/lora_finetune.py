@@ -130,10 +130,11 @@ def move_batch(data, device):
     return out
 
 
-def attach_lora(model, placement, rank, alpha, dropout, rank_und=None, rank_gen=None):
+def attach_lora(model, placement, rank, alpha, dropout, rank_und=None, rank_gen=None,
+                layers=None):
     from peft import LoraConfig, inject_adapter_in_model
     targets, r0, a0, rp, ap = build_lora_spec(model.language_model, placement, rank, alpha,
-                                              rank_und=rank_und, rank_gen=rank_gen)
+                                              rank_und=rank_und, rank_gen=rank_gen, layers=layers)
     lora_cfg = LoraConfig(
         r=r0, lora_alpha=a0, lora_dropout=dropout, bias="none",
         target_modules=targets, task_type=None, rank_pattern=rp, alpha_pattern=ap,
@@ -211,6 +212,9 @@ def main():
     ap.add_argument("--rank", type=int, default=32)
     # RQ6 constant-budget capacity allocation: split the SAME total adapter budget between the two
     # MoT experts (r_und + r_gen == rank). Given together, these override --placement.
+    ap.add_argument("--lora_layers", default=None,
+                    help="'a-b' (inclusive): put the adapter only on decoder blocks a..b, so the "
+                         "trainable prefix is decoupled from --anchor_layer. Default: all blocks")
     ap.add_argument("--rank_und", type=int, default=-1)
     ap.add_argument("--rank_gen", type=int, default=-1)
     ap.add_argument("--alpha", type=int, default=64)
@@ -218,6 +222,9 @@ def main():
     ap.add_argument("--lr", type=float, default=1e-4)
     ap.add_argument("--epochs", type=float, default=2.0)
     ap.add_argument("--max_steps", type=int, default=0, help="override; 0 = use epochs")
+    ap.add_argument("--save_at", type=int, nargs="*", default=[],
+                    help="also save the adapter after these steps, to <out_dir>/s<step>; the LR is "
+                         "constant after warmup, so each is the same run stopped earlier")
     ap.add_argument("--warmup_steps", type=int, default=20)
     ap.add_argument("--text_cond_dropout", type=float, default=0.0)
     ap.add_argument("--expected_num_tokens", type=int, default=4096)
@@ -249,6 +256,11 @@ def main():
     ap.add_argument("--gen_min_size", type=int, default=256)
     ap.add_argument("--log_every", type=int, default=10)
     args = ap.parse_args()
+    if args.lora_layers:
+        a, _, b = args.lora_layers.partition("-")
+        args.lora_layers = (int(a), int(b or a))
+    else:
+        args.lora_layers = None
 
     # torch.manual_seed alone is not enough: BAGEL's packing pipeline draws from Python's `random`
     # (conditioning dropout, buffer shuffling) and numpy, neither of which torch seeds. Two runs of
@@ -316,7 +328,8 @@ def main():
         targets, n_train, n_total = attach_lora(
             model, args.placement, args.rank, args.alpha, args.dropout,
             rank_und=args.rank_und if split else None,
-            rank_gen=args.rank_gen if split else None)
+            rank_gen=args.rank_gen if split else None,
+            layers=args.lora_layers)
         print(f"[train] LoRA on {len(targets)} modules | "
               f"trainable {n_train/1e6:.2f}M / {n_total/1e9:.2f}B ({100*n_train/n_total:.3f}%)")
         print(f"[train] target buckets: {summarize_targets(targets)}")
@@ -419,6 +432,9 @@ def main():
     # peak memory is reset here so it reflects training, not loading.
     torch.cuda.reset_peak_memory_stats(device)
     t_train0 = time.time()
+
+    def run_meta(steps, seconds):
+        return _run_meta(args, build_meta, targets, n_train, device, steps, seconds)
     for step in range(total_steps):
         data = next(data_iter)
         data.pop("batch_data_indexes", None)
@@ -471,9 +487,28 @@ def main():
                   f"anc={running['anc']/n:.4f} lr={sched.get_last_lr()[0]:.2e}", flush=True)
             running = {"ce": 0.0, "mse": 0.0, "anc": 0.0, "n": 0}
 
+        if step + 1 in args.save_at and step + 1 < total_steps:
+            sub = os.path.join(args.out_dir, f"s{step + 1}")
+            save_lora(model, sub, run_meta(step + 1, time.time() - t_train0))
+            print(f"[train] saved intermediate adapter -> {sub}", flush=True)
+
     train_seconds = time.time() - t_train0
-    meta = {"direction": args.direction, "placement": args.placement, "rank": args.rank,
+    meta = run_meta(total_steps, train_seconds)
+    print(f"[train] cost: {train_seconds:.0f}s total, "
+          f"{train_seconds/max(1,total_steps):.3f}s/step, "
+          f"peak {torch.cuda.max_memory_allocated(device)/1e9:.1f}GB", flush=True)
+    save_lora(model, args.out_dir, meta)
+    if injector is not None:
+        from src.train.hidden_ti import save_hidden, dump_meta
+        save_hidden(injector, args.out_dir)
+        dump_meta(injector, os.path.join(args.out_dir, "hidden_meta.json"))
+    print(f"[train] saved LoRA -> {args.out_dir}")
+
+
+def _run_meta(args, build_meta, targets, n_train, device, total_steps, train_seconds):
+    return {"direction": args.direction, "placement": args.placement, "rank": args.rank,
             "rank_und": args.rank_und, "rank_gen": args.rank_gen,
+            "lora_layers": list(args.lora_layers) if args.lora_layers else None,
             "alpha": args.alpha, "lr": args.lr, "total_steps": total_steps,
             "train_mode": args.train_mode, "init_lora": args.init_lora,
             "hidden_layer": args.hidden_layer if args.train_mode == "hidden" else None,
@@ -487,15 +522,6 @@ def main():
                      "peak_mem_gb": torch.cuda.max_memory_allocated(device) / 1e9,
                      "trainable_params": n_train,
                      "expected_num_tokens": args.expected_num_tokens}}
-    print(f"[train] cost: {train_seconds:.0f}s total, "
-          f"{train_seconds/max(1,total_steps):.3f}s/step, "
-          f"peak {torch.cuda.max_memory_allocated(device)/1e9:.1f}GB", flush=True)
-    save_lora(model, args.out_dir, meta)
-    if injector is not None:
-        from src.train.hidden_ti import save_hidden, dump_meta
-        save_hidden(injector, args.out_dir)
-        dump_meta(injector, os.path.join(args.out_dir, "hidden_meta.json"))
-    print(f"[train] saved LoRA -> {args.out_dir}")
 
 
 if __name__ == "__main__":

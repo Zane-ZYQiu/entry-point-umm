@@ -1,0 +1,3344 @@
+{
+  "lora_dir": "data/exp/ckpt/pp_g1_g_all",
+  "n_prompts": 553,
+  "n_gen": 2,
+  "shard": null,
+  "overall": 0.6365280289330922,
+  "by_category": {
+    "color_attr": 0.335,
+    "colors": 0.8138297872340425,
+    "counting": 0.6,
+    "position": 0.35,
+    "single_object": 0.99375,
+    "two_object": 0.803030303030303
+  },
+  "n_by_category": {
+    "color_attr": 100,
+    "colors": 94,
+    "counting": 80,
+    "position": 100,
+    "single_object": 80,
+    "two_object": 99
+  },
+  "per_prompt": [
+    {
+      "id": 1,
+      "category": "single_object",
+      "prompt": "a photo of a bench",
+      "score": 1.0
+    },
+    {
+      "id": 2,
+      "category": "single_object",
+      "prompt": "a photo of a cow",
+      "score": 1.0
+    },
+    {
+      "id": 3,
+      "category": "single_object",
+      "prompt": "a photo of a bicycle",
+      "score": 1.0
+    },
+    {
+      "id": 4,
+      "category": "single_object",
+      "prompt": "a photo of a clock",
+      "score": 1.0
+    },
+    {
+      "id": 5,
+      "category": "single_object",
+      "prompt": "a photo of a carrot",
+      "score": 1.0
+    },
+    {
+      "id": 6,
+      "category": "single_object",
+      "prompt": "a photo of a suitcase",
+      "score": 1.0
+    },
+    {
+      "id": 7,
+      "category": "single_object",
+      "prompt": "a photo of a fork",
+      "score": 1.0
+    },
+    {
+      "id": 8,
+      "category": "single_object",
+      "prompt": "a photo of a surfboard",
+      "score": 1.0
+    },
+    {
+      "id": 9,
+      "category": "single_object",
+      "prompt": "a photo of a refrigerator",
+      "score": 1.0
+    },
+    {
+      "id": 10,
+      "category": "single_object",
+      "prompt": "a photo of a cup",
+      "score": 1.0
+    },
+    {
+      "id": 11,
+      "category": "single_object",
+      "prompt": "a photo of a microwave",
+      "score": 1.0
+    },
+    {
+      "id": 12,
+      "category": "single_object",
+      "prompt": "a photo of a potted plant",
+      "score": 1.0
+    },
+    {
+      "id": 13,
+      "category": "single_object",
+      "prompt": "a photo of a snowboard",
+      "score": 1.0
+    },
+    {
+      "id": 14,
+      "category": "single_object",
+      "prompt": "a photo of a zebra",
+      "score": 1.0
+    },
+    {
+      "id": 15,
+      "category": "single_object",
+      "prompt": "a photo of a parking meter",
+      "score": 1.0
+    },
+    {
+      "id": 16,
+      "category": "single_object",
+      "prompt": "a photo of a spoon",
+      "score": 1.0
+    },
+    {
+      "id": 17,
+      "category": "single_object",
+      "prompt": "a photo of a skateboard",
+      "score": 1.0
+    },
+    {
+      "id": 18,
+      "category": "single_object",
+      "prompt": "a photo of a car",
+      "score": 1.0
+    },
+    {
+      "id": 19,
+      "category": "single_object",
+      "prompt": "a photo of a motorcycle",
+      "score": 1.0
+    },
+    {
+      "id": 20,
+      "category": "single_object",
+      "prompt": "a photo of a traffic light",
+      "score": 1.0
+    },
+    {
+      "id": 21,
+      "category": "single_object",
+      "prompt": "a photo of a book",
+      "score": 1.0
+    },
+    {
+      "id": 22,
+      "category": "single_object",
+      "prompt": "a photo of a couch",
+      "score": 1.0
+    },
+    {
+      "id": 23,
+      "category": "single_object",
+      "prompt": "a photo of a backpack",
+      "score": 1.0
+    },
+    {
+      "id": 24,
+      "category": "single_object",
+      "prompt": "a photo of a computer keyboard",
+      "score": 1.0
+    },
+    {
+      "id": 25,
+      "category": "single_object",
+      "prompt": "a photo of a toaster",
+      "score": 1.0
+    },
+    {
+      "id": 26,
+      "category": "single_object",
+      "prompt": "a photo of a bird",
+      "score": 1.0
+    },
+    {
+      "id": 27,
+      "category": "single_object",
+      "prompt": "a photo of a bowl",
+      "score": 1.0
+    },
+    {
+      "id": 28,
+      "category": "single_object",
+      "prompt": "a photo of a dog",
+      "score": 1.0
+    },
+    {
+      "id": 29,
+      "category": "single_object",
+      "prompt": "a photo of a tie",
+      "score": 1.0
+    },
+    {
+      "id": 30,
+      "category": "single_object",
+      "prompt": "a photo of a laptop",
+      "score": 1.0
+    },
+    {
+      "id": 31,
+      "category": "single_object",
+      "prompt": "a photo of a computer mouse",
+      "score": 1.0
+    },
+    {
+      "id": 32,
+      "category": "single_object",
+      "prompt": "a photo of a sandwich",
+      "score": 1.0
+    },
+    {
+      "id": 33,
+      "category": "single_object",
+      "prompt": "a photo of a baseball bat",
+      "score": 1.0
+    },
+    {
+      "id": 34,
+      "category": "single_object",
+      "prompt": "a photo of a train",
+      "score": 1.0
+    },
+    {
+      "id": 35,
+      "category": "single_object",
+      "prompt": "a photo of a cell phone",
+      "score": 1.0
+    },
+    {
+      "id": 36,
+      "category": "single_object",
+      "prompt": "a photo of a chair",
+      "score": 1.0
+    },
+    {
+      "id": 37,
+      "category": "single_object",
+      "prompt": "a photo of a tv",
+      "score": 1.0
+    },
+    {
+      "id": 38,
+      "category": "single_object",
+      "prompt": "a photo of a broccoli",
+      "score": 1.0
+    },
+    {
+      "id": 39,
+      "category": "single_object",
+      "prompt": "a photo of a bed",
+      "score": 1.0
+    },
+    {
+      "id": 40,
+      "category": "single_object",
+      "prompt": "a photo of a skis",
+      "score": 1.0
+    },
+    {
+      "id": 41,
+      "category": "single_object",
+      "prompt": "a photo of a handbag",
+      "score": 1.0
+    },
+    {
+      "id": 42,
+      "category": "single_object",
+      "prompt": "a photo of a pizza",
+      "score": 1.0
+    },
+    {
+      "id": 43,
+      "category": "single_object",
+      "prompt": "a photo of a frisbee",
+      "score": 1.0
+    },
+    {
+      "id": 44,
+      "category": "single_object",
+      "prompt": "a photo of a scissors",
+      "score": 1.0
+    },
+    {
+      "id": 45,
+      "category": "single_object",
+      "prompt": "a photo of a bottle",
+      "score": 1.0
+    },
+    {
+      "id": 46,
+      "category": "single_object",
+      "prompt": "a photo of an elephant",
+      "score": 1.0
+    },
+    {
+      "id": 47,
+      "category": "single_object",
+      "prompt": "a photo of a toilet",
+      "score": 1.0
+    },
+    {
+      "id": 48,
+      "category": "single_object",
+      "prompt": "a photo of an oven",
+      "score": 1.0
+    },
+    {
+      "id": 49,
+      "category": "single_object",
+      "prompt": "a photo of an orange",
+      "score": 1.0
+    },
+    {
+      "id": 50,
+      "category": "single_object",
+      "prompt": "a photo of a person",
+      "score": 0.5
+    },
+    {
+      "id": 51,
+      "category": "single_object",
+      "prompt": "a photo of a teddy bear",
+      "score": 1.0
+    },
+    {
+      "id": 52,
+      "category": "single_object",
+      "prompt": "a photo of a vase",
+      "score": 1.0
+    },
+    {
+      "id": 53,
+      "category": "single_object",
+      "prompt": "a photo of a banana",
+      "score": 1.0
+    },
+    {
+      "id": 54,
+      "category": "single_object",
+      "prompt": "a photo of a toothbrush",
+      "score": 1.0
+    },
+    {
+      "id": 55,
+      "category": "single_object",
+      "prompt": "a photo of a tv remote",
+      "score": 1.0
+    },
+    {
+      "id": 56,
+      "category": "single_object",
+      "prompt": "a photo of a dining table",
+      "score": 1.0
+    },
+    {
+      "id": 57,
+      "category": "single_object",
+      "prompt": "a photo of a stop sign",
+      "score": 1.0
+    },
+    {
+      "id": 58,
+      "category": "single_object",
+      "prompt": "a photo of a sheep",
+      "score": 1.0
+    },
+    {
+      "id": 59,
+      "category": "single_object",
+      "prompt": "a photo of a fire hydrant",
+      "score": 1.0
+    },
+    {
+      "id": 60,
+      "category": "single_object",
+      "prompt": "a photo of an airplane",
+      "score": 1.0
+    },
+    {
+      "id": 61,
+      "category": "single_object",
+      "prompt": "a photo of a giraffe",
+      "score": 1.0
+    },
+    {
+      "id": 62,
+      "category": "single_object",
+      "prompt": "a photo of a horse",
+      "score": 1.0
+    },
+    {
+      "id": 63,
+      "category": "single_object",
+      "prompt": "a photo of a cat",
+      "score": 1.0
+    },
+    {
+      "id": 64,
+      "category": "single_object",
+      "prompt": "a photo of a donut",
+      "score": 1.0
+    },
+    {
+      "id": 65,
+      "category": "single_object",
+      "prompt": "a photo of a boat",
+      "score": 1.0
+    },
+    {
+      "id": 66,
+      "category": "single_object",
+      "prompt": "a photo of a baseball glove",
+      "score": 1.0
+    },
+    {
+      "id": 67,
+      "category": "single_object",
+      "prompt": "a photo of a hair drier",
+      "score": 1.0
+    },
+    {
+      "id": 68,
+      "category": "single_object",
+      "prompt": "a photo of a sink",
+      "score": 1.0
+    },
+    {
+      "id": 69,
+      "category": "single_object",
+      "prompt": "a photo of a cake",
+      "score": 1.0
+    },
+    {
+      "id": 70,
+      "category": "single_object",
+      "prompt": "a photo of a wine glass",
+      "score": 1.0
+    },
+    {
+      "id": 71,
+      "category": "single_object",
+      "prompt": "a photo of an apple",
+      "score": 1.0
+    },
+    {
+      "id": 72,
+      "category": "single_object",
+      "prompt": "a photo of a bus",
+      "score": 1.0
+    },
+    {
+      "id": 73,
+      "category": "single_object",
+      "prompt": "a photo of a tennis racket",
+      "score": 1.0
+    },
+    {
+      "id": 74,
+      "category": "single_object",
+      "prompt": "a photo of a knife",
+      "score": 1.0
+    },
+    {
+      "id": 75,
+      "category": "single_object",
+      "prompt": "a photo of a hot dog",
+      "score": 1.0
+    },
+    {
+      "id": 76,
+      "category": "single_object",
+      "prompt": "a photo of a truck",
+      "score": 1.0
+    },
+    {
+      "id": 77,
+      "category": "single_object",
+      "prompt": "a photo of an umbrella",
+      "score": 1.0
+    },
+    {
+      "id": 78,
+      "category": "single_object",
+      "prompt": "a photo of a sports ball",
+      "score": 1.0
+    },
+    {
+      "id": 79,
+      "category": "single_object",
+      "prompt": "a photo of a bear",
+      "score": 1.0
+    },
+    {
+      "id": 80,
+      "category": "single_object",
+      "prompt": "a photo of a kite",
+      "score": 1.0
+    },
+    {
+      "id": 81,
+      "category": "two_object",
+      "prompt": "a photo of a bench and a sports ball",
+      "score": 1.0
+    },
+    {
+      "id": 82,
+      "category": "two_object",
+      "prompt": "a photo of a toothbrush and a snowboard",
+      "score": 0.5
+    },
+    {
+      "id": 83,
+      "category": "two_object",
+      "prompt": "a photo of a toaster and an oven",
+      "score": 0.5
+    },
+    {
+      "id": 84,
+      "category": "two_object",
+      "prompt": "a photo of a broccoli and a vase",
+      "score": 0.5
+    },
+    {
+      "id": 85,
+      "category": "two_object",
+      "prompt": "a photo of a tennis racket and a wine glass",
+      "score": 1.0
+    },
+    {
+      "id": 86,
+      "category": "two_object",
+      "prompt": "a photo of a fork and a knife",
+      "score": 0.5
+    },
+    {
+      "id": 87,
+      "category": "two_object",
+      "prompt": "a photo of a hair drier and a cake",
+      "score": 1.0
+    },
+    {
+      "id": 88,
+      "category": "two_object",
+      "prompt": "a photo of a horse and a giraffe",
+      "score": 0.5
+    },
+    {
+      "id": 89,
+      "category": "two_object",
+      "prompt": "a photo of a horse and a computer keyboard",
+      "score": 1.0
+    },
+    {
+      "id": 90,
+      "category": "two_object",
+      "prompt": "a photo of a toothbrush and a carrot",
+      "score": 1.0
+    },
+    {
+      "id": 91,
+      "category": "two_object",
+      "prompt": "a photo of a cake and a zebra",
+      "score": 1.0
+    },
+    {
+      "id": 92,
+      "category": "two_object",
+      "prompt": "a photo of a hair drier and a bear",
+      "score": 1.0
+    },
+    {
+      "id": 93,
+      "category": "two_object",
+      "prompt": "a photo of a knife and a zebra",
+      "score": 1.0
+    },
+    {
+      "id": 94,
+      "category": "two_object",
+      "prompt": "a photo of a couch and a wine glass",
+      "score": 1.0
+    },
+    {
+      "id": 95,
+      "category": "two_object",
+      "prompt": "a photo of a frisbee and a vase",
+      "score": 0.5
+    },
+    {
+      "id": 96,
+      "category": "two_object",
+      "prompt": "a photo of a book and a laptop",
+      "score": 1.0
+    },
+    {
+      "id": 97,
+      "category": "two_object",
+      "prompt": "a photo of a dining table and a bear",
+      "score": 0.0
+    },
+    {
+      "id": 98,
+      "category": "two_object",
+      "prompt": "a photo of a frisbee and a couch",
+      "score": 1.0
+    },
+    {
+      "id": 99,
+      "category": "two_object",
+      "prompt": "a photo of a couch and a horse",
+      "score": 1.0
+    },
+    {
+      "id": 100,
+      "category": "two_object",
+      "prompt": "a photo of a toilet and a computer mouse",
+      "score": 1.0
+    },
+    {
+      "id": 101,
+      "category": "two_object",
+      "prompt": "a photo of a bottle and a refrigerator",
+      "score": 1.0
+    },
+    {
+      "id": 102,
+      "category": "two_object",
+      "prompt": "a photo of a potted plant and a backpack",
+      "score": 1.0
+    },
+    {
+      "id": 103,
+      "category": "two_object",
+      "prompt": "a photo of a skateboard and a cake",
+      "score": 1.0
+    },
+    {
+      "id": 104,
+      "category": "two_object",
+      "prompt": "a photo of a broccoli and a parking meter",
+      "score": 0.5
+    },
+    {
+      "id": 105,
+      "category": "two_object",
+      "prompt": "a photo of a zebra and a bed",
+      "score": 1.0
+    },
+    {
+      "id": 106,
+      "category": "two_object",
+      "prompt": "a photo of an oven and a bed",
+      "score": 1.0
+    },
+    {
+      "id": 107,
+      "category": "two_object",
+      "prompt": "a photo of a baseball bat and a fork",
+      "score": 0.0
+    },
+    {
+      "id": 108,
+      "category": "two_object",
+      "prompt": "a photo of a vase and a spoon",
+      "score": 1.0
+    },
+    {
+      "id": 109,
+      "category": "two_object",
+      "prompt": "a photo of a skateboard and a sink",
+      "score": 1.0
+    },
+    {
+      "id": 110,
+      "category": "two_object",
+      "prompt": "a photo of a pizza and a bench",
+      "score": 1.0
+    },
+    {
+      "id": 111,
+      "category": "two_object",
+      "prompt": "a photo of a bowl and a pizza",
+      "score": 0.0
+    },
+    {
+      "id": 112,
+      "category": "two_object",
+      "prompt": "a photo of a tennis racket and a bird",
+      "score": 1.0
+    },
+    {
+      "id": 113,
+      "category": "two_object",
+      "prompt": "a photo of a wine glass and a bear",
+      "score": 1.0
+    },
+    {
+      "id": 114,
+      "category": "two_object",
+      "prompt": "a photo of a fork and a book",
+      "score": 0.5
+    },
+    {
+      "id": 115,
+      "category": "two_object",
+      "prompt": "a photo of a scissors and a bowl",
+      "score": 1.0
+    },
+    {
+      "id": 116,
+      "category": "two_object",
+      "prompt": "a photo of a laptop and a carrot",
+      "score": 1.0
+    },
+    {
+      "id": 117,
+      "category": "two_object",
+      "prompt": "a photo of a stop sign and a bottle",
+      "score": 1.0
+    },
+    {
+      "id": 118,
+      "category": "two_object",
+      "prompt": "a photo of a microwave and a truck",
+      "score": 0.5
+    },
+    {
+      "id": 119,
+      "category": "two_object",
+      "prompt": "a photo of a person and a bear",
+      "score": 0.0
+    },
+    {
+      "id": 120,
+      "category": "two_object",
+      "prompt": "a photo of a frisbee and a cell phone",
+      "score": 1.0
+    },
+    {
+      "id": 121,
+      "category": "two_object",
+      "prompt": "a photo of a parking meter and a teddy bear",
+      "score": 1.0
+    },
+    {
+      "id": 122,
+      "category": "two_object",
+      "prompt": "a photo of a tennis racket and a bicycle",
+      "score": 0.5
+    },
+    {
+      "id": 123,
+      "category": "two_object",
+      "prompt": "a photo of a stop sign and a motorcycle",
+      "score": 1.0
+    },
+    {
+      "id": 124,
+      "category": "two_object",
+      "prompt": "a photo of a fire hydrant and a tennis racket",
+      "score": 1.0
+    },
+    {
+      "id": 125,
+      "category": "two_object",
+      "prompt": "a photo of a scissors and a sandwich",
+      "score": 1.0
+    },
+    {
+      "id": 126,
+      "category": "two_object",
+      "prompt": "a photo of a pizza and a book",
+      "score": 1.0
+    },
+    {
+      "id": 127,
+      "category": "two_object",
+      "prompt": "a photo of a giraffe and a computer mouse",
+      "score": 1.0
+    },
+    {
+      "id": 128,
+      "category": "two_object",
+      "prompt": "a photo of a stop sign and a toaster",
+      "score": 1.0
+    },
+    {
+      "id": 129,
+      "category": "two_object",
+      "prompt": "a photo of a computer mouse and a zebra",
+      "score": 1.0
+    },
+    {
+      "id": 130,
+      "category": "two_object",
+      "prompt": "a photo of a chair and a bench",
+      "score": 1.0
+    },
+    {
+      "id": 131,
+      "category": "two_object",
+      "prompt": "a photo of a tv and a carrot",
+      "score": 1.0
+    },
+    {
+      "id": 132,
+      "category": "two_object",
+      "prompt": "a photo of a surfboard and a suitcase",
+      "score": 1.0
+    },
+    {
+      "id": 133,
+      "category": "two_object",
+      "prompt": "a photo of a computer keyboard and a laptop",
+      "score": 1.0
+    },
+    {
+      "id": 134,
+      "category": "two_object",
+      "prompt": "a photo of a computer keyboard and a microwave",
+      "score": 1.0
+    },
+    {
+      "id": 135,
+      "category": "two_object",
+      "prompt": "a photo of a scissors and a bird",
+      "score": 1.0
+    },
+    {
+      "id": 136,
+      "category": "two_object",
+      "prompt": "a photo of a person and a snowboard",
+      "score": 0.0
+    },
+    {
+      "id": 137,
+      "category": "two_object",
+      "prompt": "a photo of a cow and a horse",
+      "score": 0.5
+    },
+    {
+      "id": 138,
+      "category": "two_object",
+      "prompt": "a photo of a handbag and a refrigerator",
+      "score": 1.0
+    },
+    {
+      "id": 139,
+      "category": "two_object",
+      "prompt": "a photo of a chair and a laptop",
+      "score": 1.0
+    },
+    {
+      "id": 140,
+      "category": "two_object",
+      "prompt": "a photo of a toothbrush and a bench",
+      "score": 1.0
+    },
+    {
+      "id": 141,
+      "category": "two_object",
+      "prompt": "a photo of a book and a baseball bat",
+      "score": 1.0
+    },
+    {
+      "id": 142,
+      "category": "two_object",
+      "prompt": "a photo of a horse and a train",
+      "score": 1.0
+    },
+    {
+      "id": 143,
+      "category": "two_object",
+      "prompt": "a photo of a bench and a vase",
+      "score": 1.0
+    },
+    {
+      "id": 144,
+      "category": "two_object",
+      "prompt": "a photo of a traffic light and a backpack",
+      "score": 1.0
+    },
+    {
+      "id": 145,
+      "category": "two_object",
+      "prompt": "a photo of a sports ball and a cow",
+      "score": 1.0
+    },
+    {
+      "id": 146,
+      "category": "two_object",
+      "prompt": "a photo of a computer mouse and a spoon",
+      "score": 1.0
+    },
+    {
+      "id": 147,
+      "category": "two_object",
+      "prompt": "a photo of a tv and a bicycle",
+      "score": 1.0
+    },
+    {
+      "id": 148,
+      "category": "two_object",
+      "prompt": "a photo of a bench and a snowboard",
+      "score": 1.0
+    },
+    {
+      "id": 149,
+      "category": "two_object",
+      "prompt": "a photo of a toothbrush and a toilet",
+      "score": 0.5
+    },
+    {
+      "id": 150,
+      "category": "two_object",
+      "prompt": "a photo of a person and an apple",
+      "score": 0.5
+    },
+    {
+      "id": 151,
+      "category": "two_object",
+      "prompt": "a photo of a sink and a sports ball",
+      "score": 1.0
+    },
+    {
+      "id": 152,
+      "category": "two_object",
+      "prompt": "a photo of a stop sign and a dog",
+      "score": 1.0
+    },
+    {
+      "id": 153,
+      "category": "two_object",
+      "prompt": "a photo of a knife and a stop sign",
+      "score": 0.5
+    },
+    {
+      "id": 154,
+      "category": "two_object",
+      "prompt": "a photo of a wine glass and a handbag",
+      "score": 1.0
+    },
+    {
+      "id": 155,
+      "category": "two_object",
+      "prompt": "a photo of a bowl and a skis",
+      "score": 1.0
+    },
+    {
+      "id": 156,
+      "category": "two_object",
+      "prompt": "a photo of a frisbee and an apple",
+      "score": 0.0
+    },
+    {
+      "id": 157,
+      "category": "two_object",
+      "prompt": "a photo of a computer keyboard and a cell phone",
+      "score": 0.5
+    },
+    {
+      "id": 158,
+      "category": "two_object",
+      "prompt": "a photo of a stop sign and a fork",
+      "score": 1.0
+    },
+    {
+      "id": 159,
+      "category": "two_object",
+      "prompt": "a photo of a potted plant and a boat",
+      "score": 1.0
+    },
+    {
+      "id": 160,
+      "category": "two_object",
+      "prompt": "a photo of a tv and a cell phone",
+      "score": 1.0
+    },
+    {
+      "id": 161,
+      "category": "two_object",
+      "prompt": "a photo of a tie and a broccoli",
+      "score": 1.0
+    },
+    {
+      "id": 162,
+      "category": "two_object",
+      "prompt": "a photo of a potted plant and a donut",
+      "score": 0.5
+    },
+    {
+      "id": 163,
+      "category": "two_object",
+      "prompt": "a photo of a person and a sink",
+      "score": 0.0
+    },
+    {
+      "id": 164,
+      "category": "two_object",
+      "prompt": "a photo of a couch and a snowboard",
+      "score": 1.0
+    },
+    {
+      "id": 165,
+      "category": "two_object",
+      "prompt": "a photo of a fork and a baseball glove",
+      "score": 1.0
+    },
+    {
+      "id": 166,
+      "category": "two_object",
+      "prompt": "a photo of an apple and a toothbrush",
+      "score": 1.0
+    },
+    {
+      "id": 167,
+      "category": "two_object",
+      "prompt": "a photo of a bus and a baseball glove",
+      "score": 0.5
+    },
+    {
+      "id": 168,
+      "category": "two_object",
+      "prompt": "a photo of a person and a stop sign",
+      "score": 0.5
+    },
+    {
+      "id": 169,
+      "category": "two_object",
+      "prompt": "a photo of a carrot and a couch",
+      "score": 0.5
+    },
+    {
+      "id": 170,
+      "category": "two_object",
+      "prompt": "a photo of a baseball bat and a bear",
+      "score": 1.0
+    },
+    {
+      "id": 171,
+      "category": "two_object",
+      "prompt": "a photo of a fire hydrant and a train",
+      "score": 1.0
+    },
+    {
+      "id": 172,
+      "category": "two_object",
+      "prompt": "a photo of a baseball glove and a carrot",
+      "score": 1.0
+    },
+    {
+      "id": 173,
+      "category": "two_object",
+      "prompt": "a photo of a microwave and a bench",
+      "score": 0.5
+    },
+    {
+      "id": 174,
+      "category": "two_object",
+      "prompt": "a photo of a cake and a stop sign",
+      "score": 1.0
+    },
+    {
+      "id": 175,
+      "category": "two_object",
+      "prompt": "a photo of a car and a computer mouse",
+      "score": 0.0
+    },
+    {
+      "id": 176,
+      "category": "two_object",
+      "prompt": "a photo of a suitcase and a dining table",
+      "score": 1.0
+    },
+    {
+      "id": 177,
+      "category": "two_object",
+      "prompt": "a photo of a person and a traffic light",
+      "score": 0.5
+    },
+    {
+      "id": 178,
+      "category": "two_object",
+      "prompt": "a photo of a cell phone and a horse",
+      "score": 0.0
+    },
+    {
+      "id": 179,
+      "category": "two_object",
+      "prompt": "a photo of a baseball bat and a giraffe",
+      "score": 1.0
+    },
+    {
+      "id": 180,
+      "category": "counting",
+      "prompt": "a photo of two clocks",
+      "score": 0.5
+    },
+    {
+      "id": 181,
+      "category": "counting",
+      "prompt": "a photo of two backpacks",
+      "score": 1.0
+    },
+    {
+      "id": 182,
+      "category": "counting",
+      "prompt": "a photo of four handbags",
+      "score": 0.0
+    },
+    {
+      "id": 183,
+      "category": "counting",
+      "prompt": "a photo of two frisbees",
+      "score": 0.5
+    },
+    {
+      "id": 184,
+      "category": "counting",
+      "prompt": "a photo of three sports balls",
+      "score": 1.0
+    },
+    {
+      "id": 185,
+      "category": "counting",
+      "prompt": "a photo of two bears",
+      "score": 1.0
+    },
+    {
+      "id": 186,
+      "category": "counting",
+      "prompt": "a photo of two ties",
+      "score": 0.5
+    },
+    {
+      "id": 187,
+      "category": "counting",
+      "prompt": "a photo of four sinks",
+      "score": 0.0
+    },
+    {
+      "id": 188,
+      "category": "counting",
+      "prompt": "a photo of two toothbrushs",
+      "score": 1.0
+    },
+    {
+      "id": 189,
+      "category": "counting",
+      "prompt": "a photo of three persons",
+      "score": 0.5
+    },
+    {
+      "id": 190,
+      "category": "counting",
+      "prompt": "a photo of three tennis rackets",
+      "score": 1.0
+    },
+    {
+      "id": 191,
+      "category": "counting",
+      "prompt": "a photo of four bowls",
+      "score": 1.0
+    },
+    {
+      "id": 192,
+      "category": "counting",
+      "prompt": "a photo of four vases",
+      "score": 0.5
+    },
+    {
+      "id": 193,
+      "category": "counting",
+      "prompt": "a photo of three cups",
+      "score": 0.0
+    },
+    {
+      "id": 194,
+      "category": "counting",
+      "prompt": "a photo of four computer keyboards",
+      "score": 0.0
+    },
+    {
+      "id": 195,
+      "category": "counting",
+      "prompt": "a photo of three sinks",
+      "score": 0.5
+    },
+    {
+      "id": 196,
+      "category": "counting",
+      "prompt": "a photo of two ovens",
+      "score": 0.0
+    },
+    {
+      "id": 197,
+      "category": "counting",
+      "prompt": "a photo of two toilets",
+      "score": 1.0
+    },
+    {
+      "id": 198,
+      "category": "counting",
+      "prompt": "a photo of two bicycles",
+      "score": 0.0
+    },
+    {
+      "id": 199,
+      "category": "counting",
+      "prompt": "a photo of two trains",
+      "score": 0.5
+    },
+    {
+      "id": 200,
+      "category": "counting",
+      "prompt": "a photo of three oranges",
+      "score": 0.0
+    },
+    {
+      "id": 201,
+      "category": "counting",
+      "prompt": "a photo of three buses",
+      "score": 0.0
+    },
+    {
+      "id": 202,
+      "category": "counting",
+      "prompt": "a photo of three handbags",
+      "score": 0.0
+    },
+    {
+      "id": 203,
+      "category": "counting",
+      "prompt": "a photo of three snowboards",
+      "score": 1.0
+    },
+    {
+      "id": 204,
+      "category": "counting",
+      "prompt": "a photo of two snowboards",
+      "score": 0.5
+    },
+    {
+      "id": 205,
+      "category": "counting",
+      "prompt": "a photo of four dogs",
+      "score": 1.0
+    },
+    {
+      "id": 206,
+      "category": "counting",
+      "prompt": "a photo of three apples",
+      "score": 1.0
+    },
+    {
+      "id": 207,
+      "category": "counting",
+      "prompt": "a photo of two sheeps",
+      "score": 1.0
+    },
+    {
+      "id": 208,
+      "category": "counting",
+      "prompt": "a photo of three hot dogs",
+      "score": 0.5
+    },
+    {
+      "id": 209,
+      "category": "counting",
+      "prompt": "a photo of three zebras",
+      "score": 0.5
+    },
+    {
+      "id": 210,
+      "category": "counting",
+      "prompt": "a photo of three kites",
+      "score": 0.5
+    },
+    {
+      "id": 211,
+      "category": "counting",
+      "prompt": "a photo of four apples",
+      "score": 1.0
+    },
+    {
+      "id": 212,
+      "category": "counting",
+      "prompt": "a photo of three cell phones",
+      "score": 0.5
+    },
+    {
+      "id": 213,
+      "category": "counting",
+      "prompt": "a photo of four baseball gloves",
+      "score": 0.5
+    },
+    {
+      "id": 214,
+      "category": "counting",
+      "prompt": "a photo of three computer keyboards",
+      "score": 0.0
+    },
+    {
+      "id": 215,
+      "category": "counting",
+      "prompt": "a photo of two beds",
+      "score": 1.0
+    },
+    {
+      "id": 216,
+      "category": "counting",
+      "prompt": "a photo of two tv remotes",
+      "score": 1.0
+    },
+    {
+      "id": 217,
+      "category": "counting",
+      "prompt": "a photo of three fire hydrants",
+      "score": 1.0
+    },
+    {
+      "id": 218,
+      "category": "counting",
+      "prompt": "a photo of three books",
+      "score": 0.0
+    },
+    {
+      "id": 219,
+      "category": "counting",
+      "prompt": "a photo of four giraffes",
+      "score": 1.0
+    },
+    {
+      "id": 220,
+      "category": "counting",
+      "prompt": "a photo of two vases",
+      "score": 0.0
+    },
+    {
+      "id": 221,
+      "category": "counting",
+      "prompt": "a photo of four donuts",
+      "score": 1.0
+    },
+    {
+      "id": 222,
+      "category": "counting",
+      "prompt": "a photo of four chairs",
+      "score": 1.0
+    },
+    {
+      "id": 223,
+      "category": "counting",
+      "prompt": "a photo of three baseball bats",
+      "score": 1.0
+    },
+    {
+      "id": 224,
+      "category": "counting",
+      "prompt": "a photo of four stop signs",
+      "score": 0.5
+    },
+    {
+      "id": 225,
+      "category": "counting",
+      "prompt": "a photo of two pizzas",
+      "score": 0.5
+    },
+    {
+      "id": 226,
+      "category": "counting",
+      "prompt": "a photo of three refrigerators",
+      "score": 1.0
+    },
+    {
+      "id": 227,
+      "category": "counting",
+      "prompt": "a photo of two fire hydrants",
+      "score": 1.0
+    },
+    {
+      "id": 228,
+      "category": "counting",
+      "prompt": "a photo of three giraffes",
+      "score": 0.5
+    },
+    {
+      "id": 229,
+      "category": "counting",
+      "prompt": "a photo of four tvs",
+      "score": 1.0
+    },
+    {
+      "id": 230,
+      "category": "counting",
+      "prompt": "a photo of three wine glasses",
+      "score": 0.5
+    },
+    {
+      "id": 231,
+      "category": "counting",
+      "prompt": "a photo of four broccolis",
+      "score": 0.5
+    },
+    {
+      "id": 232,
+      "category": "counting",
+      "prompt": "a photo of three trucks",
+      "score": 1.0
+    },
+    {
+      "id": 233,
+      "category": "counting",
+      "prompt": "a photo of two trucks",
+      "score": 1.0
+    },
+    {
+      "id": 234,
+      "category": "counting",
+      "prompt": "a photo of two carrots",
+      "score": 0.0
+    },
+    {
+      "id": 235,
+      "category": "counting",
+      "prompt": "a photo of two sandwichs",
+      "score": 1.0
+    },
+    {
+      "id": 236,
+      "category": "counting",
+      "prompt": "a photo of four traffic lights",
+      "score": 0.5
+    },
+    {
+      "id": 237,
+      "category": "counting",
+      "prompt": "a photo of four clocks",
+      "score": 0.0
+    },
+    {
+      "id": 238,
+      "category": "counting",
+      "prompt": "a photo of two cars",
+      "score": 1.0
+    },
+    {
+      "id": 239,
+      "category": "counting",
+      "prompt": "a photo of two bananas",
+      "score": 0.5
+    },
+    {
+      "id": 240,
+      "category": "counting",
+      "prompt": "a photo of two wine glasses",
+      "score": 1.0
+    },
+    {
+      "id": 241,
+      "category": "counting",
+      "prompt": "a photo of three pizzas",
+      "score": 0.5
+    },
+    {
+      "id": 242,
+      "category": "counting",
+      "prompt": "a photo of four knifes",
+      "score": 0.5
+    },
+    {
+      "id": 243,
+      "category": "counting",
+      "prompt": "a photo of three suitcases",
+      "score": 1.0
+    },
+    {
+      "id": 244,
+      "category": "counting",
+      "prompt": "a photo of four zebras",
+      "score": 1.0
+    },
+    {
+      "id": 245,
+      "category": "counting",
+      "prompt": "a photo of two teddy bears",
+      "score": 1.0
+    },
+    {
+      "id": 246,
+      "category": "counting",
+      "prompt": "a photo of four skateboards",
+      "score": 1.0
+    },
+    {
+      "id": 247,
+      "category": "counting",
+      "prompt": "a photo of four hot dogs",
+      "score": 0.5
+    },
+    {
+      "id": 248,
+      "category": "counting",
+      "prompt": "a photo of three birds",
+      "score": 1.0
+    },
+    {
+      "id": 249,
+      "category": "counting",
+      "prompt": "a photo of four boats",
+      "score": 0.0
+    },
+    {
+      "id": 250,
+      "category": "counting",
+      "prompt": "a photo of four microwaves",
+      "score": 1.0
+    },
+    {
+      "id": 251,
+      "category": "counting",
+      "prompt": "a photo of two hair driers",
+      "score": 0.5
+    },
+    {
+      "id": 252,
+      "category": "counting",
+      "prompt": "a photo of three laptops",
+      "score": 0.0
+    },
+    {
+      "id": 253,
+      "category": "counting",
+      "prompt": "a photo of three cows",
+      "score": 1.0
+    },
+    {
+      "id": 254,
+      "category": "counting",
+      "prompt": "a photo of two parking meters",
+      "score": 1.0
+    },
+    {
+      "id": 255,
+      "category": "counting",
+      "prompt": "a photo of four benchs",
+      "score": 0.5
+    },
+    {
+      "id": 256,
+      "category": "counting",
+      "prompt": "a photo of three benchs",
+      "score": 0.0
+    },
+    {
+      "id": 257,
+      "category": "counting",
+      "prompt": "a photo of four frisbees",
+      "score": 0.0
+    },
+    {
+      "id": 258,
+      "category": "counting",
+      "prompt": "a photo of four books",
+      "score": 0.5
+    },
+    {
+      "id": 259,
+      "category": "counting",
+      "prompt": "a photo of four buses",
+      "score": 0.0
+    },
+    {
+      "id": 260,
+      "category": "colors",
+      "prompt": "a photo of a blue fire hydrant",
+      "score": 1.0
+    },
+    {
+      "id": 261,
+      "category": "colors",
+      "prompt": "a photo of a pink car",
+      "score": 1.0
+    },
+    {
+      "id": 262,
+      "category": "colors",
+      "prompt": "a photo of a purple cup",
+      "score": 1.0
+    },
+    {
+      "id": 263,
+      "category": "colors",
+      "prompt": "a photo of a blue cow",
+      "score": 1.0
+    },
+    {
+      "id": 264,
+      "category": "colors",
+      "prompt": "a photo of a yellow boat",
+      "score": 1.0
+    },
+    {
+      "id": 265,
+      "category": "colors",
+      "prompt": "a photo of a blue umbrella",
+      "score": 1.0
+    },
+    {
+      "id": 266,
+      "category": "colors",
+      "prompt": "a photo of a blue elephant",
+      "score": 1.0
+    },
+    {
+      "id": 267,
+      "category": "colors",
+      "prompt": "a photo of a yellow elephant",
+      "score": 1.0
+    },
+    {
+      "id": 268,
+      "category": "colors",
+      "prompt": "a photo of a red bicycle",
+      "score": 1.0
+    },
+    {
+      "id": 269,
+      "category": "colors",
+      "prompt": "a photo of a purple suitcase",
+      "score": 1.0
+    },
+    {
+      "id": 270,
+      "category": "colors",
+      "prompt": "a photo of a purple hair drier",
+      "score": 1.0
+    },
+    {
+      "id": 271,
+      "category": "colors",
+      "prompt": "a photo of a white sandwich",
+      "score": 1.0
+    },
+    {
+      "id": 272,
+      "category": "colors",
+      "prompt": "a photo of a purple elephant",
+      "score": 1.0
+    },
+    {
+      "id": 273,
+      "category": "colors",
+      "prompt": "a photo of a green microwave",
+      "score": 1.0
+    },
+    {
+      "id": 274,
+      "category": "colors",
+      "prompt": "a photo of a red zebra",
+      "score": 1.0
+    },
+    {
+      "id": 275,
+      "category": "colors",
+      "prompt": "a photo of a red apple",
+      "score": 1.0
+    },
+    {
+      "id": 276,
+      "category": "colors",
+      "prompt": "a photo of a yellow tv remote",
+      "score": 1.0
+    },
+    {
+      "id": 277,
+      "category": "colors",
+      "prompt": "a photo of a blue toilet",
+      "score": 1.0
+    },
+    {
+      "id": 278,
+      "category": "colors",
+      "prompt": "a photo of an orange orange",
+      "score": 0.5
+    },
+    {
+      "id": 279,
+      "category": "colors",
+      "prompt": "a photo of a black donut",
+      "score": 1.0
+    },
+    {
+      "id": 280,
+      "category": "colors",
+      "prompt": "a photo of a red vase",
+      "score": 1.0
+    },
+    {
+      "id": 281,
+      "category": "colors",
+      "prompt": "a photo of a purple pizza",
+      "score": 0.5
+    },
+    {
+      "id": 282,
+      "category": "colors",
+      "prompt": "a photo of a pink skateboard",
+      "score": 1.0
+    },
+    {
+      "id": 283,
+      "category": "colors",
+      "prompt": "a photo of a green skateboard",
+      "score": 1.0
+    },
+    {
+      "id": 284,
+      "category": "colors",
+      "prompt": "a photo of a purple bear",
+      "score": 1.0
+    },
+    {
+      "id": 285,
+      "category": "colors",
+      "prompt": "a photo of a brown chair",
+      "score": 1.0
+    },
+    {
+      "id": 286,
+      "category": "colors",
+      "prompt": "a photo of a brown computer keyboard",
+      "score": 1.0
+    },
+    {
+      "id": 287,
+      "category": "colors",
+      "prompt": "a photo of an orange cow",
+      "score": 1.0
+    },
+    {
+      "id": 288,
+      "category": "colors",
+      "prompt": "a photo of a brown skis",
+      "score": 0.5
+    },
+    {
+      "id": 289,
+      "category": "colors",
+      "prompt": "a photo of a white kite",
+      "score": 0.5
+    },
+    {
+      "id": 290,
+      "category": "colors",
+      "prompt": "a photo of a red dog",
+      "score": 0.0
+    },
+    {
+      "id": 291,
+      "category": "colors",
+      "prompt": "a photo of a green couch",
+      "score": 1.0
+    },
+    {
+      "id": 292,
+      "category": "colors",
+      "prompt": "a photo of a yellow airplane",
+      "score": 1.0
+    },
+    {
+      "id": 293,
+      "category": "colors",
+      "prompt": "a photo of an orange tv",
+      "score": 1.0
+    },
+    {
+      "id": 294,
+      "category": "colors",
+      "prompt": "a photo of a white scissors",
+      "score": 0.5
+    },
+    {
+      "id": 295,
+      "category": "colors",
+      "prompt": "a photo of a pink cell phone",
+      "score": 1.0
+    },
+    {
+      "id": 296,
+      "category": "colors",
+      "prompt": "a photo of a green surfboard",
+      "score": 1.0
+    },
+    {
+      "id": 297,
+      "category": "colors",
+      "prompt": "a photo of a white fire hydrant",
+      "score": 1.0
+    },
+    {
+      "id": 298,
+      "category": "colors",
+      "prompt": "a photo of a black bicycle",
+      "score": 1.0
+    },
+    {
+      "id": 299,
+      "category": "colors",
+      "prompt": "a photo of a purple carrot",
+      "score": 0.5
+    },
+    {
+      "id": 300,
+      "category": "colors",
+      "prompt": "a photo of a black dining table",
+      "score": 0.5
+    },
+    {
+      "id": 301,
+      "category": "colors",
+      "prompt": "a photo of a purple potted plant",
+      "score": 0.5
+    },
+    {
+      "id": 302,
+      "category": "colors",
+      "prompt": "a photo of a purple backpack",
+      "score": 1.0
+    },
+    {
+      "id": 303,
+      "category": "colors",
+      "prompt": "a photo of a yellow train",
+      "score": 1.0
+    },
+    {
+      "id": 304,
+      "category": "colors",
+      "prompt": "a photo of a pink potted plant",
+      "score": 0.5
+    },
+    {
+      "id": 305,
+      "category": "colors",
+      "prompt": "a photo of a red giraffe",
+      "score": 0.5
+    },
+    {
+      "id": 306,
+      "category": "colors",
+      "prompt": "a photo of a brown bear",
+      "score": 1.0
+    },
+    {
+      "id": 307,
+      "category": "colors",
+      "prompt": "a photo of a black train",
+      "score": 1.0
+    },
+    {
+      "id": 308,
+      "category": "colors",
+      "prompt": "a photo of an orange laptop",
+      "score": 1.0
+    },
+    {
+      "id": 309,
+      "category": "colors",
+      "prompt": "a photo of a green hot dog",
+      "score": 1.0
+    },
+    {
+      "id": 310,
+      "category": "colors",
+      "prompt": "a photo of a yellow parking meter",
+      "score": 1.0
+    },
+    {
+      "id": 311,
+      "category": "colors",
+      "prompt": "a photo of a red potted plant",
+      "score": 0.5
+    },
+    {
+      "id": 312,
+      "category": "colors",
+      "prompt": "a photo of a green traffic light",
+      "score": 0.5
+    },
+    {
+      "id": 313,
+      "category": "colors",
+      "prompt": "a photo of a blue tv",
+      "score": 1.0
+    },
+    {
+      "id": 314,
+      "category": "colors",
+      "prompt": "a photo of a brown refrigerator",
+      "score": 0.5
+    },
+    {
+      "id": 315,
+      "category": "colors",
+      "prompt": "a photo of a black tv remote",
+      "score": 0.5
+    },
+    {
+      "id": 316,
+      "category": "colors",
+      "prompt": "a photo of a purple scissors",
+      "score": 1.0
+    },
+    {
+      "id": 317,
+      "category": "colors",
+      "prompt": "a photo of a yellow orange",
+      "score": 0.0
+    },
+    {
+      "id": 318,
+      "category": "colors",
+      "prompt": "a photo of a brown toaster",
+      "score": 1.0
+    },
+    {
+      "id": 319,
+      "category": "colors",
+      "prompt": "a photo of a red parking meter",
+      "score": 1.0
+    },
+    {
+      "id": 320,
+      "category": "colors",
+      "prompt": "a photo of a brown orange",
+      "score": 0.0
+    },
+    {
+      "id": 321,
+      "category": "colors",
+      "prompt": "a photo of a green clock",
+      "score": 1.0
+    },
+    {
+      "id": 322,
+      "category": "colors",
+      "prompt": "a photo of a white sheep",
+      "score": 0.5
+    },
+    {
+      "id": 323,
+      "category": "colors",
+      "prompt": "a photo of a yellow oven",
+      "score": 1.0
+    },
+    {
+      "id": 324,
+      "category": "colors",
+      "prompt": "a photo of a green vase",
+      "score": 1.0
+    },
+    {
+      "id": 325,
+      "category": "colors",
+      "prompt": "a photo of a black teddy bear",
+      "score": 1.0
+    },
+    {
+      "id": 326,
+      "category": "colors",
+      "prompt": "a photo of a yellow carrot",
+      "score": 0.0
+    },
+    {
+      "id": 327,
+      "category": "colors",
+      "prompt": "a photo of a black hot dog",
+      "score": 0.0
+    },
+    {
+      "id": 328,
+      "category": "colors",
+      "prompt": "a photo of a red scissors",
+      "score": 1.0
+    },
+    {
+      "id": 329,
+      "category": "colors",
+      "prompt": "a photo of a white teddy bear",
+      "score": 0.5
+    },
+    {
+      "id": 330,
+      "category": "colors",
+      "prompt": "a photo of a black skis",
+      "score": 1.0
+    },
+    {
+      "id": 331,
+      "category": "colors",
+      "prompt": "a photo of a blue dining table",
+      "score": 0.5
+    },
+    {
+      "id": 332,
+      "category": "colors",
+      "prompt": "a photo of a black refrigerator",
+      "score": 1.0
+    },
+    {
+      "id": 333,
+      "category": "colors",
+      "prompt": "a photo of a white dog",
+      "score": 1.0
+    },
+    {
+      "id": 334,
+      "category": "colors",
+      "prompt": "a photo of an orange scissors",
+      "score": 1.0
+    },
+    {
+      "id": 335,
+      "category": "colors",
+      "prompt": "a photo of a red cell phone",
+      "score": 1.0
+    },
+    {
+      "id": 336,
+      "category": "colors",
+      "prompt": "a photo of a white orange",
+      "score": 0.0
+    },
+    {
+      "id": 337,
+      "category": "colors",
+      "prompt": "a photo of a blue clock",
+      "score": 1.0
+    },
+    {
+      "id": 338,
+      "category": "colors",
+      "prompt": "a photo of a blue carrot",
+      "score": 0.5
+    },
+    {
+      "id": 339,
+      "category": "colors",
+      "prompt": "a photo of a green motorcycle",
+      "score": 1.0
+    },
+    {
+      "id": 340,
+      "category": "colors",
+      "prompt": "a photo of a pink stop sign",
+      "score": 1.0
+    },
+    {
+      "id": 341,
+      "category": "colors",
+      "prompt": "a photo of a black vase",
+      "score": 1.0
+    },
+    {
+      "id": 342,
+      "category": "colors",
+      "prompt": "a photo of a black backpack",
+      "score": 1.0
+    },
+    {
+      "id": 343,
+      "category": "colors",
+      "prompt": "a photo of a red car",
+      "score": 0.0
+    },
+    {
+      "id": 344,
+      "category": "colors",
+      "prompt": "a photo of a green computer mouse",
+      "score": 1.0
+    },
+    {
+      "id": 345,
+      "category": "colors",
+      "prompt": "a photo of a red backpack",
+      "score": 1.0
+    },
+    {
+      "id": 346,
+      "category": "colors",
+      "prompt": "a photo of a green bus",
+      "score": 1.0
+    },
+    {
+      "id": 347,
+      "category": "colors",
+      "prompt": "a photo of an orange toaster",
+      "score": 1.0
+    },
+    {
+      "id": 348,
+      "category": "colors",
+      "prompt": "a photo of a yellow fork",
+      "score": 1.0
+    },
+    {
+      "id": 349,
+      "category": "colors",
+      "prompt": "a photo of a pink parking meter",
+      "score": 1.0
+    },
+    {
+      "id": 350,
+      "category": "colors",
+      "prompt": "a photo of a blue book",
+      "score": 0.5
+    },
+    {
+      "id": 351,
+      "category": "colors",
+      "prompt": "a photo of a yellow broccoli",
+      "score": 0.0
+    },
+    {
+      "id": 352,
+      "category": "colors",
+      "prompt": "a photo of an orange computer mouse",
+      "score": 1.0
+    },
+    {
+      "id": 353,
+      "category": "colors",
+      "prompt": "a photo of a red cake",
+      "score": 1.0
+    },
+    {
+      "id": 354,
+      "category": "position",
+      "prompt": "a photo of a dog right of a teddy bear",
+      "score": 0.5
+    },
+    {
+      "id": 355,
+      "category": "position",
+      "prompt": "a photo of a wine glass above a kite",
+      "score": 0.0
+    },
+    {
+      "id": 356,
+      "category": "position",
+      "prompt": "a photo of a couch below a cup",
+      "score": 0.0
+    },
+    {
+      "id": 357,
+      "category": "position",
+      "prompt": "a photo of a laptop left of a cow",
+      "score": 1.0
+    },
+    {
+      "id": 358,
+      "category": "position",
+      "prompt": "a photo of a fork above a hair drier",
+      "score": 0.0
+    },
+    {
+      "id": 359,
+      "category": "position",
+      "prompt": "a photo of a tie right of a baseball bat",
+      "score": 0.0
+    },
+    {
+      "id": 360,
+      "category": "position",
+      "prompt": "a photo of a stop sign above a fork",
+      "score": 1.0
+    },
+    {
+      "id": 361,
+      "category": "position",
+      "prompt": "a photo of a bird below a skateboard",
+      "score": 0.0
+    },
+    {
+      "id": 362,
+      "category": "position",
+      "prompt": "a photo of an apple above a tv",
+      "score": 0.0
+    },
+    {
+      "id": 363,
+      "category": "position",
+      "prompt": "a photo of a train above a potted plant",
+      "score": 0.0
+    },
+    {
+      "id": 364,
+      "category": "position",
+      "prompt": "a photo of a truck left of a refrigerator",
+      "score": 0.5
+    },
+    {
+      "id": 365,
+      "category": "position",
+      "prompt": "a photo of a tv remote below a cow",
+      "score": 1.0
+    },
+    {
+      "id": 366,
+      "category": "position",
+      "prompt": "a photo of a bottle right of a train",
+      "score": 0.5
+    },
+    {
+      "id": 367,
+      "category": "position",
+      "prompt": "a photo of a dog above a cow",
+      "score": 0.0
+    },
+    {
+      "id": 368,
+      "category": "position",
+      "prompt": "a photo of a skateboard above a person",
+      "score": 0.0
+    },
+    {
+      "id": 369,
+      "category": "position",
+      "prompt": "a photo of a baseball glove below an umbrella",
+      "score": 1.0
+    },
+    {
+      "id": 370,
+      "category": "position",
+      "prompt": "a photo of a dining table right of an oven",
+      "score": 0.5
+    },
+    {
+      "id": 371,
+      "category": "position",
+      "prompt": "a photo of a hot dog left of a suitcase",
+      "score": 0.0
+    },
+    {
+      "id": 372,
+      "category": "position",
+      "prompt": "a photo of a bus below a toothbrush",
+      "score": 0.0
+    },
+    {
+      "id": 373,
+      "category": "position",
+      "prompt": "a photo of a backpack right of a sandwich",
+      "score": 0.0
+    },
+    {
+      "id": 374,
+      "category": "position",
+      "prompt": "a photo of a cake below a baseball bat",
+      "score": 0.5
+    },
+    {
+      "id": 375,
+      "category": "position",
+      "prompt": "a photo of a dog right of a tie",
+      "score": 0.0
+    },
+    {
+      "id": 376,
+      "category": "position",
+      "prompt": "a photo of a suitcase right of a boat",
+      "score": 0.0
+    },
+    {
+      "id": 377,
+      "category": "position",
+      "prompt": "a photo of a bear above a clock",
+      "score": 1.0
+    },
+    {
+      "id": 378,
+      "category": "position",
+      "prompt": "a photo of a tv remote left of an umbrella",
+      "score": 0.0
+    },
+    {
+      "id": 379,
+      "category": "position",
+      "prompt": "a photo of a sports ball left of an umbrella",
+      "score": 0.0
+    },
+    {
+      "id": 380,
+      "category": "position",
+      "prompt": "a photo of a train right of a dining table",
+      "score": 0.5
+    },
+    {
+      "id": 381,
+      "category": "position",
+      "prompt": "a photo of a hair drier below an elephant",
+      "score": 0.5
+    },
+    {
+      "id": 382,
+      "category": "position",
+      "prompt": "a photo of a tennis racket right of a spoon",
+      "score": 0.0
+    },
+    {
+      "id": 383,
+      "category": "position",
+      "prompt": "a photo of a wine glass right of a hot dog",
+      "score": 0.0
+    },
+    {
+      "id": 384,
+      "category": "position",
+      "prompt": "a photo of a computer mouse left of a bench",
+      "score": 0.0
+    },
+    {
+      "id": 385,
+      "category": "position",
+      "prompt": "a photo of a carrot left of an orange",
+      "score": 0.5
+    },
+    {
+      "id": 386,
+      "category": "position",
+      "prompt": "a photo of a kite above a toothbrush",
+      "score": 0.5
+    },
+    {
+      "id": 387,
+      "category": "position",
+      "prompt": "a photo of a toaster below a traffic light",
+      "score": 1.0
+    },
+    {
+      "id": 388,
+      "category": "position",
+      "prompt": "a photo of a cat below a baseball glove",
+      "score": 0.0
+    },
+    {
+      "id": 389,
+      "category": "position",
+      "prompt": "a photo of a skis right of a zebra",
+      "score": 0.5
+    },
+    {
+      "id": 390,
+      "category": "position",
+      "prompt": "a photo of a stop sign above a chair",
+      "score": 1.0
+    },
+    {
+      "id": 391,
+      "category": "position",
+      "prompt": "a photo of a stop sign above a parking meter",
+      "score": 1.0
+    },
+    {
+      "id": 392,
+      "category": "position",
+      "prompt": "a photo of a hot dog right of a skateboard",
+      "score": 0.0
+    },
+    {
+      "id": 393,
+      "category": "position",
+      "prompt": "a photo of a pizza below a computer keyboard",
+      "score": 1.0
+    },
+    {
+      "id": 394,
+      "category": "position",
+      "prompt": "a photo of a hair drier left of a toilet",
+      "score": 1.0
+    },
+    {
+      "id": 395,
+      "category": "position",
+      "prompt": "a photo of a cow left of a stop sign",
+      "score": 0.5
+    },
+    {
+      "id": 396,
+      "category": "position",
+      "prompt": "a photo of a suitcase above a skis",
+      "score": 1.0
+    },
+    {
+      "id": 397,
+      "category": "position",
+      "prompt": "a photo of a book above a laptop",
+      "score": 0.5
+    },
+    {
+      "id": 398,
+      "category": "position",
+      "prompt": "a photo of a toothbrush below a pizza",
+      "score": 0.0
+    },
+    {
+      "id": 399,
+      "category": "position",
+      "prompt": "a photo of a toilet left of a kite",
+      "score": 1.0
+    },
+    {
+      "id": 400,
+      "category": "position",
+      "prompt": "a photo of a tie above a sink",
+      "score": 0.5
+    },
+    {
+      "id": 401,
+      "category": "position",
+      "prompt": "a photo of a bird left of a couch",
+      "score": 0.0
+    },
+    {
+      "id": 402,
+      "category": "position",
+      "prompt": "a photo of a bed right of a sports ball",
+      "score": 0.0
+    },
+    {
+      "id": 403,
+      "category": "position",
+      "prompt": "a photo of an elephant below a surfboard",
+      "score": 0.5
+    },
+    {
+      "id": 404,
+      "category": "position",
+      "prompt": "a photo of a frisbee right of a motorcycle",
+      "score": 0.5
+    },
+    {
+      "id": 405,
+      "category": "position",
+      "prompt": "a photo of a vase above a fire hydrant",
+      "score": 0.0
+    },
+    {
+      "id": 406,
+      "category": "position",
+      "prompt": "a photo of a zebra left of an elephant",
+      "score": 1.0
+    },
+    {
+      "id": 407,
+      "category": "position",
+      "prompt": "a photo of a bench left of a bear",
+      "score": 0.0
+    },
+    {
+      "id": 408,
+      "category": "position",
+      "prompt": "a photo of a donut right of a bench",
+      "score": 0.0
+    },
+    {
+      "id": 409,
+      "category": "position",
+      "prompt": "a photo of a frisbee below a horse",
+      "score": 1.0
+    },
+    {
+      "id": 410,
+      "category": "position",
+      "prompt": "a photo of a computer keyboard above a snowboard",
+      "score": 0.0
+    },
+    {
+      "id": 411,
+      "category": "position",
+      "prompt": "a photo of a tv below a cow",
+      "score": 0.0
+    },
+    {
+      "id": 412,
+      "category": "position",
+      "prompt": "a photo of an elephant below a horse",
+      "score": 0.0
+    },
+    {
+      "id": 413,
+      "category": "position",
+      "prompt": "a photo of a suitcase left of a banana",
+      "score": 0.0
+    },
+    {
+      "id": 414,
+      "category": "position",
+      "prompt": "a photo of a train below an airplane",
+      "score": 1.0
+    },
+    {
+      "id": 415,
+      "category": "position",
+      "prompt": "a photo of a cat below a backpack",
+      "score": 0.0
+    },
+    {
+      "id": 416,
+      "category": "position",
+      "prompt": "a photo of a backpack below a cake",
+      "score": 0.5
+    },
+    {
+      "id": 417,
+      "category": "position",
+      "prompt": "a photo of a sandwich below a knife",
+      "score": 0.0
+    },
+    {
+      "id": 418,
+      "category": "position",
+      "prompt": "a photo of a bicycle above a parking meter",
+      "score": 0.0
+    },
+    {
+      "id": 419,
+      "category": "position",
+      "prompt": "a photo of a knife right of a suitcase",
+      "score": 0.0
+    },
+    {
+      "id": 420,
+      "category": "position",
+      "prompt": "a photo of a hot dog above a knife",
+      "score": 0.5
+    },
+    {
+      "id": 421,
+      "category": "position",
+      "prompt": "a photo of a zebra right of a parking meter",
+      "score": 0.5
+    },
+    {
+      "id": 422,
+      "category": "position",
+      "prompt": "a photo of a chair left of a zebra",
+      "score": 0.0
+    },
+    {
+      "id": 423,
+      "category": "position",
+      "prompt": "a photo of a cow below an airplane",
+      "score": 1.0
+    },
+    {
+      "id": 424,
+      "category": "position",
+      "prompt": "a photo of a cup left of an umbrella",
+      "score": 0.0
+    },
+    {
+      "id": 425,
+      "category": "position",
+      "prompt": "a photo of a zebra below a computer keyboard",
+      "score": 0.0
+    },
+    {
+      "id": 426,
+      "category": "position",
+      "prompt": "a photo of a zebra below a broccoli",
+      "score": 0.0
+    },
+    {
+      "id": 427,
+      "category": "position",
+      "prompt": "a photo of a laptop below a sports ball",
+      "score": 0.0
+    },
+    {
+      "id": 428,
+      "category": "position",
+      "prompt": "a photo of a truck left of a baseball bat",
+      "score": 0.0
+    },
+    {
+      "id": 429,
+      "category": "position",
+      "prompt": "a photo of a refrigerator above a baseball bat",
+      "score": 0.5
+    },
+    {
+      "id": 430,
+      "category": "position",
+      "prompt": "a photo of a tv above a baseball bat",
+      "score": 1.0
+    },
+    {
+      "id": 431,
+      "category": "position",
+      "prompt": "a photo of a baseball glove right of a bear",
+      "score": 0.0
+    },
+    {
+      "id": 432,
+      "category": "position",
+      "prompt": "a photo of a refrigerator below a scissors",
+      "score": 0.0
+    },
+    {
+      "id": 433,
+      "category": "position",
+      "prompt": "a photo of a dining table above a suitcase",
+      "score": 0.0
+    },
+    {
+      "id": 434,
+      "category": "position",
+      "prompt": "a photo of a parking meter above a broccoli",
+      "score": 0.0
+    },
+    {
+      "id": 435,
+      "category": "position",
+      "prompt": "a photo of a frisbee above a truck",
+      "score": 1.0
+    },
+    {
+      "id": 436,
+      "category": "position",
+      "prompt": "a photo of a pizza right of a banana",
+      "score": 0.0
+    },
+    {
+      "id": 437,
+      "category": "position",
+      "prompt": "a photo of a bus above a boat",
+      "score": 1.0
+    },
+    {
+      "id": 438,
+      "category": "position",
+      "prompt": "a photo of a cell phone left of a tennis racket",
+      "score": 0.5
+    },
+    {
+      "id": 439,
+      "category": "position",
+      "prompt": "a photo of a horse right of a broccoli",
+      "score": 0.5
+    },
+    {
+      "id": 440,
+      "category": "position",
+      "prompt": "a photo of a broccoli above a bottle",
+      "score": 0.5
+    },
+    {
+      "id": 441,
+      "category": "position",
+      "prompt": "a photo of a vase right of a horse",
+      "score": 0.5
+    },
+    {
+      "id": 442,
+      "category": "position",
+      "prompt": "a photo of a bear above a spoon",
+      "score": 1.0
+    },
+    {
+      "id": 443,
+      "category": "position",
+      "prompt": "a photo of a zebra right of a bed",
+      "score": 0.0
+    },
+    {
+      "id": 444,
+      "category": "position",
+      "prompt": "a photo of a cow right of a laptop",
+      "score": 0.0
+    },
+    {
+      "id": 445,
+      "category": "position",
+      "prompt": "a photo of a bed right of a frisbee",
+      "score": 0.0
+    },
+    {
+      "id": 446,
+      "category": "position",
+      "prompt": "a photo of a tie right of a motorcycle",
+      "score": 0.0
+    },
+    {
+      "id": 447,
+      "category": "position",
+      "prompt": "a photo of a laptop right of a tv",
+      "score": 0.0
+    },
+    {
+      "id": 448,
+      "category": "position",
+      "prompt": "a photo of a cell phone right of a chair",
+      "score": 1.0
+    },
+    {
+      "id": 449,
+      "category": "position",
+      "prompt": "a photo of a couch below a potted plant",
+      "score": 0.5
+    },
+    {
+      "id": 450,
+      "category": "position",
+      "prompt": "a photo of a clock below a tv",
+      "score": 0.0
+    },
+    {
+      "id": 451,
+      "category": "position",
+      "prompt": "a photo of a couch below a vase",
+      "score": 1.0
+    },
+    {
+      "id": 452,
+      "category": "position",
+      "prompt": "a photo of a donut below a cat",
+      "score": 1.0
+    },
+    {
+      "id": 453,
+      "category": "position",
+      "prompt": "a photo of a couch left of a toaster",
+      "score": 0.0
+    },
+    {
+      "id": 454,
+      "category": "color_attr",
+      "prompt": "a photo of a purple wine glass and a black apple",
+      "score": 0.5
+    },
+    {
+      "id": 455,
+      "category": "color_attr",
+      "prompt": "a photo of a green bus and a purple microwave",
+      "score": 0.0
+    },
+    {
+      "id": 456,
+      "category": "color_attr",
+      "prompt": "a photo of a green skis and a brown airplane",
+      "score": 0.5
+    },
+    {
+      "id": 457,
+      "category": "color_attr",
+      "prompt": "a photo of a yellow computer keyboard and a black sink",
+      "score": 1.0
+    },
+    {
+      "id": 458,
+      "category": "color_attr",
+      "prompt": "a photo of a pink oven and a green motorcycle",
+      "score": 1.0
+    },
+    {
+      "id": 459,
+      "category": "color_attr",
+      "prompt": "a photo of a purple parking meter and a red laptop",
+      "score": 0.5
+    },
+    {
+      "id": 460,
+      "category": "color_attr",
+      "prompt": "a photo of a yellow skateboard and an orange computer mouse",
+      "score": 1.0
+    },
+    {
+      "id": 461,
+      "category": "color_attr",
+      "prompt": "a photo of a red skis and a brown tie",
+      "score": 0.0
+    },
+    {
+      "id": 462,
+      "category": "color_attr",
+      "prompt": "a photo of a pink skateboard and a black train",
+      "score": 0.5
+    },
+    {
+      "id": 463,
+      "category": "color_attr",
+      "prompt": "a photo of a white handbag and a purple bed",
+      "score": 1.0
+    },
+    {
+      "id": 464,
+      "category": "color_attr",
+      "prompt": "a photo of a purple elephant and a brown sports ball",
+      "score": 0.5
+    },
+    {
+      "id": 465,
+      "category": "color_attr",
+      "prompt": "a photo of a purple dog and a black dining table",
+      "score": 0.0
+    },
+    {
+      "id": 466,
+      "category": "color_attr",
+      "prompt": "a photo of a white dining table and a red car",
+      "score": 0.0
+    },
+    {
+      "id": 467,
+      "category": "color_attr",
+      "prompt": "a photo of a blue cell phone and a green apple",
+      "score": 1.0
+    },
+    {
+      "id": 468,
+      "category": "color_attr",
+      "prompt": "a photo of a red car and an orange potted plant",
+      "score": 0.0
+    },
+    {
+      "id": 469,
+      "category": "color_attr",
+      "prompt": "a photo of a brown carrot and a white potted plant",
+      "score": 0.0
+    },
+    {
+      "id": 470,
+      "category": "color_attr",
+      "prompt": "a photo of a black kite and a green bear",
+      "score": 0.0
+    },
+    {
+      "id": 471,
+      "category": "color_attr",
+      "prompt": "a photo of a blue laptop and a brown bear",
+      "score": 1.0
+    },
+    {
+      "id": 472,
+      "category": "color_attr",
+      "prompt": "a photo of a green teddy bear and a brown kite",
+      "score": 0.0
+    },
+    {
+      "id": 473,
+      "category": "color_attr",
+      "prompt": "a photo of a yellow stop sign and a blue potted plant",
+      "score": 0.5
+    },
+    {
+      "id": 474,
+      "category": "color_attr",
+      "prompt": "a photo of an orange snowboard and a green cat",
+      "score": 1.0
+    },
+    {
+      "id": 475,
+      "category": "color_attr",
+      "prompt": "a photo of an orange truck and a pink sink",
+      "score": 0.5
+    },
+    {
+      "id": 476,
+      "category": "color_attr",
+      "prompt": "a photo of a brown hot dog and a purple pizza",
+      "score": 0.0
+    },
+    {
+      "id": 477,
+      "category": "color_attr",
+      "prompt": "a photo of a green couch and an orange umbrella",
+      "score": 1.0
+    },
+    {
+      "id": 478,
+      "category": "color_attr",
+      "prompt": "a photo of a brown bed and a pink cell phone",
+      "score": 0.0
+    },
+    {
+      "id": 479,
+      "category": "color_attr",
+      "prompt": "a photo of a black broccoli and a yellow cake",
+      "score": 0.0
+    },
+    {
+      "id": 480,
+      "category": "color_attr",
+      "prompt": "a photo of a red train and a purple bear",
+      "score": 0.5
+    },
+    {
+      "id": 481,
+      "category": "color_attr",
+      "prompt": "a photo of a purple tennis racket and a black sink",
+      "score": 0.0
+    },
+    {
+      "id": 482,
+      "category": "color_attr",
+      "prompt": "a photo of a blue vase and a black banana",
+      "score": 0.0
+    },
+    {
+      "id": 483,
+      "category": "color_attr",
+      "prompt": "a photo of a blue clock and a white cup",
+      "score": 0.5
+    },
+    {
+      "id": 484,
+      "category": "color_attr",
+      "prompt": "a photo of a red umbrella and a blue couch",
+      "score": 1.0
+    },
+    {
+      "id": 485,
+      "category": "color_attr",
+      "prompt": "a photo of a white handbag and a red giraffe",
+      "score": 0.5
+    },
+    {
+      "id": 486,
+      "category": "color_attr",
+      "prompt": "a photo of a pink tv remote and a blue airplane",
+      "score": 0.5
+    },
+    {
+      "id": 487,
+      "category": "color_attr",
+      "prompt": "a photo of a pink handbag and a black scissors",
+      "score": 0.0
+    },
+    {
+      "id": 488,
+      "category": "color_attr",
+      "prompt": "a photo of a brown car and a pink hair drier",
+      "score": 0.0
+    },
+    {
+      "id": 489,
+      "category": "color_attr",
+      "prompt": "a photo of a black bus and a brown cell phone",
+      "score": 0.0
+    },
+    {
+      "id": 490,
+      "category": "color_attr",
+      "prompt": "a photo of a purple sheep and a pink banana",
+      "score": 0.5
+    },
+    {
+      "id": 491,
+      "category": "color_attr",
+      "prompt": "a photo of a blue handbag and a white cell phone",
+      "score": 1.0
+    },
+    {
+      "id": 492,
+      "category": "color_attr",
+      "prompt": "a photo of a white pizza and a green umbrella",
+      "score": 0.0
+    },
+    {
+      "id": 493,
+      "category": "color_attr",
+      "prompt": "a photo of a white tie and a purple skateboard",
+      "score": 0.0
+    },
+    {
+      "id": 494,
+      "category": "color_attr",
+      "prompt": "a photo of a yellow sports ball and a green boat",
+      "score": 0.0
+    },
+    {
+      "id": 495,
+      "category": "color_attr",
+      "prompt": "a photo of a white wine glass and a brown giraffe",
+      "score": 0.5
+    },
+    {
+      "id": 496,
+      "category": "color_attr",
+      "prompt": "a photo of a yellow bowl and a white baseball glove",
+      "score": 0.5
+    },
+    {
+      "id": 497,
+      "category": "color_attr",
+      "prompt": "a photo of an orange microwave and a black spoon",
+      "score": 0.0
+    },
+    {
+      "id": 498,
+      "category": "color_attr",
+      "prompt": "a photo of an orange skateboard and a pink bowl",
+      "score": 0.5
+    },
+    {
+      "id": 499,
+      "category": "color_attr",
+      "prompt": "a photo of a blue toilet and a white suitcase",
+      "score": 1.0
+    },
+    {
+      "id": 500,
+      "category": "color_attr",
+      "prompt": "a photo of a white boat and an orange hot dog",
+      "score": 0.0
+    },
+    {
+      "id": 501,
+      "category": "color_attr",
+      "prompt": "a photo of a yellow dining table and a pink dog",
+      "score": 0.0
+    },
+    {
+      "id": 502,
+      "category": "color_attr",
+      "prompt": "a photo of a red cake and a purple chair",
+      "score": 0.0
+    },
+    {
+      "id": 503,
+      "category": "color_attr",
+      "prompt": "a photo of a blue tie and a pink dining table",
+      "score": 0.0
+    },
+    {
+      "id": 504,
+      "category": "color_attr",
+      "prompt": "a photo of a blue cow and a black computer keyboard",
+      "score": 0.0
+    },
+    {
+      "id": 505,
+      "category": "color_attr",
+      "prompt": "a photo of a yellow pizza and a green oven",
+      "score": 0.5
+    },
+    {
+      "id": 506,
+      "category": "color_attr",
+      "prompt": "a photo of a red laptop and a brown car",
+      "score": 0.0
+    },
+    {
+      "id": 507,
+      "category": "color_attr",
+      "prompt": "a photo of a purple computer keyboard and a blue scissors",
+      "score": 0.5
+    },
+    {
+      "id": 508,
+      "category": "color_attr",
+      "prompt": "a photo of a green surfboard and an orange oven",
+      "score": 1.0
+    },
+    {
+      "id": 509,
+      "category": "color_attr",
+      "prompt": "a photo of a yellow parking meter and a pink refrigerator",
+      "score": 1.0
+    },
+    {
+      "id": 510,
+      "category": "color_attr",
+      "prompt": "a photo of a brown computer mouse and a purple bottle",
+      "score": 0.5
+    },
+    {
+      "id": 511,
+      "category": "color_attr",
+      "prompt": "a photo of a red umbrella and a green cow",
+      "score": 0.5
+    },
+    {
+      "id": 512,
+      "category": "color_attr",
+      "prompt": "a photo of a red giraffe and a black cell phone",
+      "score": 0.0
+    },
+    {
+      "id": 513,
+      "category": "color_attr",
+      "prompt": "a photo of a brown oven and a purple train",
+      "score": 0.0
+    },
+    {
+      "id": 514,
+      "category": "color_attr",
+      "prompt": "a photo of a blue baseball bat and a pink book",
+      "score": 0.0
+    },
+    {
+      "id": 515,
+      "category": "color_attr",
+      "prompt": "a photo of a green cup and a yellow bowl",
+      "score": 1.0
+    },
+    {
+      "id": 516,
+      "category": "color_attr",
+      "prompt": "a photo of a yellow suitcase and a brown bus",
+      "score": 0.0
+    },
+    {
+      "id": 517,
+      "category": "color_attr",
+      "prompt": "a photo of an orange motorcycle and a pink donut",
+      "score": 0.5
+    },
+    {
+      "id": 518,
+      "category": "color_attr",
+      "prompt": "a photo of an orange giraffe and a white baseball glove",
+      "score": 0.0
+    },
+    {
+      "id": 519,
+      "category": "color_attr",
+      "prompt": "a photo of an orange handbag and a green carrot",
+      "score": 0.0
+    },
+    {
+      "id": 520,
+      "category": "color_attr",
+      "prompt": "a photo of a black bottle and a white refrigerator",
+      "score": 0.5
+    },
+    {
+      "id": 521,
+      "category": "color_attr",
+      "prompt": "a photo of a white dog and a blue potted plant",
+      "score": 0.5
+    },
+    {
+      "id": 522,
+      "category": "color_attr",
+      "prompt": "a photo of an orange handbag and a red car",
+      "score": 0.0
+    },
+    {
+      "id": 523,
+      "category": "color_attr",
+      "prompt": "a photo of a red stop sign and a blue book",
+      "score": 0.0
+    },
+    {
+      "id": 524,
+      "category": "color_attr",
+      "prompt": "a photo of a yellow car and an orange toothbrush",
+      "score": 1.0
+    },
+    {
+      "id": 525,
+      "category": "color_attr",
+      "prompt": "a photo of a black potted plant and a yellow toilet",
+      "score": 1.0
+    },
+    {
+      "id": 526,
+      "category": "color_attr",
+      "prompt": "a photo of a brown dining table and a white suitcase",
+      "score": 0.0
+    },
+    {
+      "id": 527,
+      "category": "color_attr",
+      "prompt": "a photo of an orange donut and a yellow stop sign",
+      "score": 0.0
+    },
+    {
+      "id": 528,
+      "category": "color_attr",
+      "prompt": "a photo of a green suitcase and a blue boat",
+      "score": 0.5
+    },
+    {
+      "id": 529,
+      "category": "color_attr",
+      "prompt": "a photo of an orange tennis racket and a yellow sports ball",
+      "score": 0.0
+    },
+    {
+      "id": 530,
+      "category": "color_attr",
+      "prompt": "a photo of a purple computer keyboard and a red chair",
+      "score": 0.0
+    },
+    {
+      "id": 531,
+      "category": "color_attr",
+      "prompt": "a photo of a purple suitcase and an orange pizza",
+      "score": 0.0
+    },
+    {
+      "id": 532,
+      "category": "color_attr",
+      "prompt": "a photo of a white bottle and a blue sheep",
+      "score": 0.5
+    },
+    {
+      "id": 533,
+      "category": "color_attr",
+      "prompt": "a photo of a purple backpack and a white umbrella",
+      "score": 0.5
+    },
+    {
+      "id": 534,
+      "category": "color_attr",
+      "prompt": "a photo of an orange potted plant and a black spoon",
+      "score": 0.5
+    },
+    {
+      "id": 535,
+      "category": "color_attr",
+      "prompt": "a photo of a green tennis racket and a black dog",
+      "score": 1.0
+    },
+    {
+      "id": 536,
+      "category": "color_attr",
+      "prompt": "a photo of a yellow handbag and a blue refrigerator",
+      "score": 0.5
+    },
+    {
+      "id": 537,
+      "category": "color_attr",
+      "prompt": "a photo of a pink broccoli and a red sink",
+      "score": 0.0
+    },
+    {
+      "id": 538,
+      "category": "color_attr",
+      "prompt": "a photo of a red bowl and a pink sink",
+      "score": 0.0
+    },
+    {
+      "id": 539,
+      "category": "color_attr",
+      "prompt": "a photo of a white toilet and a red apple",
+      "score": 0.0
+    },
+    {
+      "id": 540,
+      "category": "color_attr",
+      "prompt": "a photo of a pink dining table and a black sandwich",
+      "score": 0.0
+    },
+    {
+      "id": 541,
+      "category": "color_attr",
+      "prompt": "a photo of a black car and a green parking meter",
+      "score": 0.0
+    },
+    {
+      "id": 542,
+      "category": "color_attr",
+      "prompt": "a photo of a yellow bird and a black motorcycle",
+      "score": 0.0
+    },
+    {
+      "id": 543,
+      "category": "color_attr",
+      "prompt": "a photo of a brown giraffe and a white stop sign",
+      "score": 1.0
+    },
+    {
+      "id": 544,
+      "category": "color_attr",
+      "prompt": "a photo of a white banana and a black elephant",
+      "score": 0.0
+    },
+    {
+      "id": 545,
+      "category": "color_attr",
+      "prompt": "a photo of an orange cow and a purple sandwich",
+      "score": 0.5
+    },
+    {
+      "id": 546,
+      "category": "color_attr",
+      "prompt": "a photo of a red clock and a black cell phone",
+      "score": 0.0
+    },
+    {
+      "id": 547,
+      "category": "color_attr",
+      "prompt": "a photo of a brown knife and a blue donut",
+      "score": 0.0
+    },
+    {
+      "id": 548,
+      "category": "color_attr",
+      "prompt": "a photo of a red cup and a pink handbag",
+      "score": 0.5
+    },
+    {
+      "id": 549,
+      "category": "color_attr",
+      "prompt": "a photo of a yellow bicycle and a red motorcycle",
+      "score": 1.0
+    },
+    {
+      "id": 550,
+      "category": "color_attr",
+      "prompt": "a photo of a red orange and a purple broccoli",
+      "score": 0.0
+    },
+    {
+      "id": 551,
+      "category": "color_attr",
+      "prompt": "a photo of an orange traffic light and a white toilet",
+      "score": 0.0
+    },
+    {
+      "id": 552,
+      "category": "color_attr",
+      "prompt": "a photo of a green cup and a red pizza",
+      "score": 0.0
+    },
+    {
+      "id": 553,
+      "category": "color_attr",
+      "prompt": "a photo of a blue pizza and a yellow baseball glove",
+      "score": 0.0
+    }
+  ],
+  "detector": "owlv2-base-patch16-ensemble (NOT the official Mask2Former; deltas only)"
+}

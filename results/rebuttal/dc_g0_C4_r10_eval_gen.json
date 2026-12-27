@@ -1,0 +1,85 @@
+{
+  "lora_dir": "data/exp/ckpt/dc_g0_C4_r10",
+  "names": [
+    "snorfin",
+    "vekkle",
+    "grommil",
+    "zabbin",
+    "plindor",
+    "traffle",
+    "wuzzle",
+    "brindolt"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "snorfin": {
+      "name": "snorfin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.5625,
+      "mean_sim_correct": 0.26216447353363037,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.625
+    },
+    "vekkle": {
+      "name": "vekkle",
+      "n_gen": 16,
+      "top1_hit_rate": 0.6875,
+      "mean_sim_correct": 0.19059443473815918,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0625
+    },
+    "grommil": {
+      "name": "grommil",
+      "n_gen": 16,
+      "top1_hit_rate": 0.1875,
+      "mean_sim_correct": 0.07913341373205185,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.1875
+    },
+    "zabbin": {
+      "name": "zabbin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.04473671689629555,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "plindor": {
+      "name": "plindor",
+      "n_gen": 16,
+      "top1_hit_rate": 0.9375,
+      "mean_sim_correct": 0.6206386089324951,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.9375
+    },
+    "traffle": {
+      "name": "traffle",
+      "n_gen": 16,
+      "top1_hit_rate": 0.6875,
+      "mean_sim_correct": 0.304189532995224,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.75
+    },
+    "wuzzle": {
+      "name": "wuzzle",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.09232426434755325,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "brindolt": {
+      "name": "brindolt",
+      "n_gen": 16,
+      "top1_hit_rate": 0.375,
+      "mean_sim_correct": 0.1451227068901062,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.625
+    }
+  },
+  "ablated_blocks": []
+}

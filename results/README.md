@@ -9,6 +9,7 @@ python -m src.eval.aggregate_entry7g        # the activation arm of the depth sw
 python -m src.eval.aggregate_anchor_only_7g # the weight arm
 python -m src.eval.aggregate_entry_arch     # the depth sweep on the other hosts
 python -m src.eval.discovery_confirmation   # g0 versus the six confirmation groups
+python -m src.eval.aggregate_appendix_j     # every table of Appendix J
 ```
 
 Two layers of file:
@@ -23,6 +24,12 @@ Two layers of file:
 
 `lora_dir` in a per-condition file records which adapter produced it, as a path relative to the
 repository root. The adapters themselves are not released.
+
+`rebuttal/` holds the runs added during review, which feed Appendix J: `dc_*` (readout depth versus
+trainable blocks), `pm_*` (parameter-matched carriers), `prod56_*` (candidate ranking over 56 names),
+`cv_*` and `geneval_cv_*` (checkpoint curves), `pp_*` and `geneval_pp_*` (prior preservation),
+`geneval_fg_*` (GenEval on g1 and g2 for the single runs), `addr_probe.json`, `janusvq_*` and
+`vqpatch_*` (visual addresses), and `attr16_*` (attribute concepts).
 
 Some measurements here support no claim in the paper. `results/entry_arch/harmon_*`,
 `results/rq5/showo2/` and `results/sharing/{harmon,showo2}.json` come from two hosts that were

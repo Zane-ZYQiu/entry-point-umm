@@ -1,0 +1,58 @@
+{
+  "lora_dir": "data/exp/ckpt/attr_L7",
+  "desc": false,
+  "words": [
+    "zorvic",
+    "plenth",
+    "quarnel",
+    "vesquin",
+    "trimbel",
+    "glorfen",
+    "nubrisk",
+    "skavet"
+  ],
+  "objects": [
+    "mug",
+    "barrel",
+    "penguin",
+    "backpack"
+  ],
+  "n_gen": 16,
+  "chance": 0.125,
+  "per_word": {
+    "zorvic": {
+      "top1_dino": 0.390625,
+      "top1_clip": 0.6875
+    },
+    "plenth": {
+      "top1_dino": 0.0,
+      "top1_clip": 0.046875
+    },
+    "quarnel": {
+      "top1_dino": 0.265625,
+      "top1_clip": 0.25
+    },
+    "vesquin": {
+      "top1_dino": 0.0,
+      "top1_clip": 0.125
+    },
+    "trimbel": {
+      "top1_dino": 0.015625,
+      "top1_clip": 0.0
+    },
+    "glorfen": {
+      "top1_dino": 0.109375,
+      "top1_clip": 0.03125
+    },
+    "nubrisk": {
+      "top1_dino": 0.0,
+      "top1_clip": 0.15625
+    },
+    "skavet": {
+      "top1_dino": 0.484375,
+      "top1_clip": 0.015625
+    }
+  },
+  "mean_top1_dino": 0.158203125,
+  "mean_top1_clip": 0.1640625
+}

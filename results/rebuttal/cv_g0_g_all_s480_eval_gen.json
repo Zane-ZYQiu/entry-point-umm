@@ -1,0 +1,85 @@
+{
+  "lora_dir": "data/exp/ckpt/cv_g0_g_all/s480",
+  "names": [
+    "snorfin",
+    "vekkle",
+    "grommil",
+    "zabbin",
+    "plindor",
+    "traffle",
+    "wuzzle",
+    "brindolt"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "snorfin": {
+      "name": "snorfin",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.7558039426803589,
+      "chance": 0.041666666666666664,
+      "top1_clip": 1.0
+    },
+    "vekkle": {
+      "name": "vekkle",
+      "n_gen": 16,
+      "top1_hit_rate": 0.75,
+      "mean_sim_correct": 0.44041234254837036,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.4375
+    },
+    "grommil": {
+      "name": "grommil",
+      "n_gen": 16,
+      "top1_hit_rate": 0.1875,
+      "mean_sim_correct": 0.25909557938575745,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.75
+    },
+    "zabbin": {
+      "name": "zabbin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.75,
+      "mean_sim_correct": 0.4343417286872864,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.5
+    },
+    "plindor": {
+      "name": "plindor",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.8632649183273315,
+      "chance": 0.041666666666666664,
+      "top1_clip": 1.0
+    },
+    "traffle": {
+      "name": "traffle",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.5883809328079224,
+      "chance": 0.041666666666666664,
+      "top1_clip": 1.0
+    },
+    "wuzzle": {
+      "name": "wuzzle",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.18446308374404907,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "brindolt": {
+      "name": "brindolt",
+      "n_gen": 16,
+      "top1_hit_rate": 0.5,
+      "mean_sim_correct": 0.350862592458725,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.4375
+    }
+  },
+  "ablated_blocks": []
+}

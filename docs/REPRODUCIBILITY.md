@@ -48,8 +48,36 @@ floats are renumbered.
 | App. E Block deletion (`tab:downstream`) | `src/eval/block_ablate.py` → `src/eval/aggregate_downstream.py` | `results/downstream` |
 | App. F Parameter-sharing estimators | `src/analysis/param_trace.py`, `src/analysis/run_traces.sh` | `results/sharing` |
 | App. H Instance vs. category (`tab:finegrained`, `fig:finegrained`) | `src/eval/aggregate_finegrained.py` | `results/finegrained` |
+| App. J Additional controls (`tab:decouple`, `tab:carrierpm`, `tab:prod56`, `tab:geneval3`, `tab:genevalruns`, `tab:probe`, `tab:vqpatch`, `tab:attr`) | `src/eval/aggregate_appendix_j.py` (see below) | `results/rebuttal`, `results/scale`, `results/recipe` |
 | Run-to-run variance | `src/eval/aggregate_variance.py` | `results/variance` |
 | Figures | `src/eval/paper_figures.py`, `src/eval/fig_entry.py`, `src/eval/fig_qualitative.py`, `src/eval/make_figures.py` | the summaries above |
+
+## Appendix J
+
+`python -m src.eval.aggregate_appendix_j` recomputes every table of the appendix from the released
+evaluations, on a CPU. Bootstrap interval endpoints can differ from the printed ones by about 0.01.
+Each experiment is a stage of the same matrix, run as `python -m src.experiments.run_matrix --stage
+<stage> --groups <g0,g1,...>`:
+
+| Table | Stage or driver | Groups |
+|---|---|---|
+| `tab:decouple`, readout depth versus trainable blocks (`--lora_layers`) | `decouple` | g0--g6 |
+| `tab:carrierpm`, MLP and attention at matched parameter counts | `carrier_pm` | g0--g6 |
+| `tab:prod56`, candidate ranking over all 56 names | `prod56` | g0--g6 |
+| `tab:geneval3`, `fig:pareto`, checkpoint curves (`--save_at`) | `curve` | g0--g2 |
+| `tab:geneval3`, prior-preservation rows (`src/data_build/gen_prior.py`) | `prior` | g0--g2 |
+| `tab:probe`, `tab:vqpatch`, visual addresses | `src/experiments/run_address_format.sh` | -- |
+| `tab:attr`, attribute concepts | `src/experiments/render_attr.sh`, then `attr` | -- |
+
+**Two sets of GenEval runs.** The standard, joint and anchoring recipes were trained twice with the
+same configuration, and the two sets should not be mixed when averaging over groups:
+
+- *Set A*, one run per recipe, group and step count: `results/recipe/geneval_*.json` for g0
+  (`tab:geneval`) and `results/rebuttal/geneval_fg_*.json` for g1 and g2 (stage `forget`).
+- *Set B*, the checkpoint-curve runs, all three groups: `results/rebuttal/geneval_cv_*.json`
+  (`tab:geneval3`, `fig:pareto`, and the 34% loss quoted in the text).
+
+`tab:genevalruns` lists both.
 
 ## The two entry-point arms
 

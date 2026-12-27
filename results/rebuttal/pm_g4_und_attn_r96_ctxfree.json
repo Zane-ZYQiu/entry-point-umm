@@ -1,0 +1,59 @@
+{
+  "lora_dir": "data/exp/ckpt/pm_g4_und_attn_r96",
+  "names": [
+    "thoblin",
+    "hazzent",
+    "ruvnash",
+    "zorbeck",
+    "mavrenth",
+    "warblent",
+    "adnorix",
+    "norquil"
+  ],
+  "split": "held",
+  "chance": 0.125,
+  "prompt": "This is a",
+  "ctxfree_naming": {
+    "thoblin": 0.75,
+    "hazzent": 0.0,
+    "ruvnash": 1.0,
+    "zorbeck": 0.0,
+    "mavrenth": 0.0,
+    "warblent": 0.0,
+    "adnorix": 1.0,
+    "norquil": 0.0
+  },
+  "ctxfree_naming_first_token": {
+    "thoblin": 0.0,
+    "hazzent": 0.25,
+    "ruvnash": 1.0,
+    "zorbeck": 0.625,
+    "mavrenth": 0.0,
+    "warblent": 0.0,
+    "adnorix": 1.0,
+    "norquil": 0.875
+  },
+  "ctxfree_naming_top5": {
+    "thoblin": 1.0,
+    "hazzent": 0.875,
+    "ruvnash": 1.0,
+    "zorbeck": 1.0,
+    "mavrenth": 1.0,
+    "warblent": 0.125,
+    "adnorix": 1.0,
+    "norquil": 1.0
+  },
+  "n_candidates": 8,
+  "scored": [
+    "thoblin",
+    "hazzent",
+    "ruvnash",
+    "zorbeck",
+    "mavrenth",
+    "warblent",
+    "adnorix",
+    "norquil"
+  ],
+  "mean": 0.34375,
+  "mean_first_token": 0.46875
+}

@@ -1,0 +1,85 @@
+{
+  "lora_dir": "data/exp/ckpt/cv_g2_anconly_L14/s160",
+  "names": [
+    "frobnix",
+    "gwelter",
+    "hobblenth",
+    "jimbrel",
+    "krupnar",
+    "lorvish",
+    "nabbeth",
+    "oxbelly"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "frobnix": {
+      "name": "frobnix",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.8066164255142212,
+      "chance": 0.041666666666666664,
+      "top1_clip": 1.0
+    },
+    "gwelter": {
+      "name": "gwelter",
+      "n_gen": 16,
+      "top1_hit_rate": 0.1875,
+      "mean_sim_correct": 0.07454761117696762,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.625
+    },
+    "hobblenth": {
+      "name": "hobblenth",
+      "n_gen": 16,
+      "top1_hit_rate": 0.9375,
+      "mean_sim_correct": 0.4243253469467163,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.875
+    },
+    "jimbrel": {
+      "name": "jimbrel",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.266195148229599,
+      "chance": 0.041666666666666664,
+      "top1_clip": 1.0
+    },
+    "krupnar": {
+      "name": "krupnar",
+      "n_gen": 16,
+      "top1_hit_rate": 0.6875,
+      "mean_sim_correct": 0.19180195033550262,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.625
+    },
+    "lorvish": {
+      "name": "lorvish",
+      "n_gen": 16,
+      "top1_hit_rate": 0.375,
+      "mean_sim_correct": 0.14427410066127777,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0
+    },
+    "nabbeth": {
+      "name": "nabbeth",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.6852766275405884,
+      "chance": 0.041666666666666664,
+      "top1_clip": 1.0
+    },
+    "oxbelly": {
+      "name": "oxbelly",
+      "n_gen": 16,
+      "top1_hit_rate": 0.5625,
+      "mean_sim_correct": 0.2016407549381256,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0625
+    }
+  },
+  "ablated_blocks": []
+}

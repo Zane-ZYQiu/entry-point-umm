@@ -1,0 +1,85 @@
+{
+  "lora_dir": "data/exp/ckpt/dc_g1_B_0-10_r21",
+  "names": [
+    "flommer",
+    "narvle",
+    "dwibble",
+    "yolquin",
+    "morvath",
+    "prenzil",
+    "zhukkel",
+    "clabbin"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "flommer": {
+      "name": "flommer",
+      "n_gen": 16,
+      "top1_hit_rate": 0.8125,
+      "mean_sim_correct": 0.3086695671081543,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.625
+    },
+    "narvle": {
+      "name": "narvle",
+      "n_gen": 16,
+      "top1_hit_rate": 0.875,
+      "mean_sim_correct": 0.3280419111251831,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.875
+    },
+    "dwibble": {
+      "name": "dwibble",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0,
+      "mean_sim_correct": 0.02227512188255787,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.125
+    },
+    "yolquin": {
+      "name": "yolquin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.07959812879562378,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.3125
+    },
+    "morvath": {
+      "name": "morvath",
+      "n_gen": 16,
+      "top1_hit_rate": 0.875,
+      "mean_sim_correct": 0.3772065043449402,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.8125
+    },
+    "prenzil": {
+      "name": "prenzil",
+      "n_gen": 16,
+      "top1_hit_rate": 0.375,
+      "mean_sim_correct": 0.22443127632141113,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.375
+    },
+    "zhukkel": {
+      "name": "zhukkel",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.30201321840286255,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.8125
+    },
+    "clabbin": {
+      "name": "clabbin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.125,
+      "mean_sim_correct": 0.08368490636348724,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.6875
+    }
+  },
+  "ablated_blocks": []
+}

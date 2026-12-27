@@ -167,7 +167,8 @@ def load_bagel_for_inference(model_path=DEFAULT_MODEL_PATH, device="cuda:0",
             split = (ru >= 0 and rg >= 0)
             targets, r0, a0, rp, ap = build_lora_spec(
                 model.language_model, lm["placement"], lm["rank"], lm["alpha"],
-                rank_und=ru if split else None, rank_gen=rg if split else None)
+                rank_und=ru if split else None, rank_gen=rg if split else None,
+                layers=tuple(lm["lora_layers"]) if lm.get("lora_layers") else None)
             cfg = LoraConfig(r=r0, lora_alpha=a0, lora_dropout=0.0, bias="none",
                              target_modules=targets, task_type=None,
                              rank_pattern=rp, alpha_pattern=ap)

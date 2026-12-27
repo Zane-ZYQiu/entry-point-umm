@@ -1,0 +1,85 @@
+{
+  "lora_dir": "data/exp/ckpt/cv_g2_g_all",
+  "names": [
+    "frobnix",
+    "gwelter",
+    "hobblenth",
+    "jimbrel",
+    "krupnar",
+    "lorvish",
+    "nabbeth",
+    "oxbelly"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "frobnix": {
+      "name": "frobnix",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.8485190272331238,
+      "chance": 0.041666666666666664,
+      "top1_clip": 1.0
+    },
+    "gwelter": {
+      "name": "gwelter",
+      "n_gen": 16,
+      "top1_hit_rate": 0.5,
+      "mean_sim_correct": 0.2913510203361511,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.625
+    },
+    "hobblenth": {
+      "name": "hobblenth",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.6154676079750061,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.9375
+    },
+    "jimbrel": {
+      "name": "jimbrel",
+      "n_gen": 16,
+      "top1_hit_rate": 0.875,
+      "mean_sim_correct": 0.43077167868614197,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.875
+    },
+    "krupnar": {
+      "name": "krupnar",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.6244442462921143,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.9375
+    },
+    "lorvish": {
+      "name": "lorvish",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.22329339385032654,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0625
+    },
+    "nabbeth": {
+      "name": "nabbeth",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.7722319960594177,
+      "chance": 0.041666666666666664,
+      "top1_clip": 1.0
+    },
+    "oxbelly": {
+      "name": "oxbelly",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.7817090749740601,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.75
+    }
+  },
+  "ablated_blocks": []
+}

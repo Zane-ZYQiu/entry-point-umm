@@ -168,6 +168,8 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--gpu", type=int, default=0)
     ap.add_argument("--image_dir", default=None, help="optional: keep the generated images")
+    ap.add_argument("--owl_path", default=OWLV2_PATH,
+                    help="detector weights (default owlv2-base; rebuttal second detector: owlv2-large)")
     args = ap.parse_args()
 
     import pandas as pd
@@ -184,7 +186,7 @@ def main():
     model, vae, tok, ntk, vaet, vitt = load_bagel_for_inference(
         args.model_path, device=device, lora_dir=args.lora_dir)
     inf = build_inferencer(model, vae, tok, ntk, vaet, vitt, device=device)
-    detector = Detector(device=device)
+    detector = Detector(path=args.owl_path, device=device)
     colorer = ColorClassifier(device=device)
     if args.image_dir:
         os.makedirs(args.image_dir, exist_ok=True)
@@ -226,7 +228,7 @@ def main():
         "by_category": {c: float(np.mean(v)) for c, v in sorted(by_cat.items())},
         "n_by_category": {c: len(v) for c, v in sorted(by_cat.items())},
         "per_prompt": per_prompt,
-        "detector": "owlv2-base-patch16-ensemble (NOT the official Mask2Former; deltas only)",
+        "detector": os.path.basename(args.owl_path.rstrip("/")) + " (NOT the official Mask2Former; deltas only)",
     }
     os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
     json.dump(result, open(args.out, "w"), indent=2)

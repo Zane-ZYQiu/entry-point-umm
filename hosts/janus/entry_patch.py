@@ -158,8 +158,26 @@ def _layer_index(layer, n_layers):
     return layer + 1
 
 
+def vq_image_embeds(model, pi, dtype):
+    """The SAME image through Janus's generation-side input path: LlamaGen VQ codes ->
+    gen_embed -> gen_aligner (modeling_vlm.prepare_gen_img_embeds), i.e. a reconstruction code
+    entering the same shared LLM at the same 576 positions the SigLIP tokens normally occupy."""
+    pix = pi.pixel_values[:, 0].to(dtype)                    # [1,3,384,384] in [-1,1]
+    _, _, info = model.gen_vision_model.encode(pix)
+    ids = info[2].view(pix.shape[0], -1).long()              # [1,576], raster order
+    return model.prepare_gen_img_embeds(ids).to(dtype)       # [1,576,D]
+
+
 @torch.no_grad()
-def image_address(model, proc, name, layer, device, n_img=8):
+def image_inputs_embeds(model, pi, dtype, address_path="siglip"):
+    emb = model.prepare_inputs_embeds(**pi).to(dtype)
+    if address_path == "vq":
+        emb[pi.images_seq_mask] = vq_image_embeds(model, pi, dtype)[0]
+    return emb
+
+
+@torch.no_grad()
+def image_address(model, proc, name, layer, device, n_img=8, address_path="siglip"):
     """Mean-pooled hidden state over the image positions, across n_img held-out views."""
     n_layers = len(model.language_model.model.layers)
     idx = _layer_index(layer, n_layers)
@@ -170,7 +188,7 @@ def image_address(model, proc, name, layer, device, n_img=8):
                  "images": [p]},
                 {"role": "Assistant", "content": ""}]
         pi = proc(conversations=conv, images=load_pil_images(conv), force_batchify=True).to(device)
-        emb = model.prepare_inputs_embeds(**pi).to(dtype)
+        emb = image_inputs_embeds(model, pi, dtype, address_path)
         out = model.language_model.model(inputs_embeds=emb, output_hidden_states=True,
                                          use_cache=False)
         h = out.hidden_states[idx][0]                       # [T, D]
@@ -240,6 +258,9 @@ def main():
                          "text-to-text reference as the two where they do not; without it, a host "
                          "that fails on visual addresses cannot be distinguished from a host that "
                          "resists activation steering at that site generally.")
+    ap.add_argument("--address_path", choices=["siglip", "vq"], default="siglip",
+                    help="second review: read the visual address from the understanding (SigLIP) "
+                         "input path or from the generation (VQ) input path of the SAME model")
     ap.add_argument("--n_gen", type=int, default=8)
     ap.add_argument("--n_addr_imgs", type=int, default=8)
     ap.add_argument("--out", required=True)
@@ -256,8 +277,8 @@ def main():
         assert len(args.word_target) == len(args.names), "one target word per name"
         v = torch.stack([name_state(model, tok, w, args.layer, device) for w in args.word_target])
     else:
-        v = torch.stack([image_address(model, proc, n, args.layer, device, args.n_addr_imgs)
-                         for n in args.names])
+        v = torch.stack([image_address(model, proc, n, args.layer, device, args.n_addr_imgs,
+                                       address_path=args.address_path) for n in args.names])
     t = torch.stack([name_state(model, tok, n, args.layer, device) for n in args.names])
     delta = closed_form(t, v, shuffle_seed=0 if args.shuffle else None)
     rel = (delta.norm(dim=-1) / t.norm(dim=-1)).mean().item()
@@ -296,6 +317,7 @@ def main():
 
     out = {"arch": "janus-pro-1b", "n_layers": patch.n_layers, "layer": args.layer,
            "shuffle": args.shuffle, "word_target": args.word_target,
+           "address_path": args.address_path,
            "delta_rel_norm": rel, "centred_cos": cos,
            "names": args.names, "bank": names_b, "generation": per,
            "mean_top1": float(np.mean([r["top1_hit_rate"] for r in per.values()]))}

@@ -32,7 +32,7 @@ def _train_images(concept_dir, max_imgs=0):
 
 
 def build_ginject_parquet(concepts_root, names, out_dir, captions_per_image=8, seed=0,
-                          max_train_imgs=0):
+                          max_train_imgs=0, prior_root=None):
     os.makedirs(out_dir, exist_ok=True)
     rng = random.Random(seed)
     rows_image, rows_caps = [], []
@@ -50,6 +50,22 @@ def build_ginject_parquet(concepts_root, names, out_dir, captions_per_image=8, s
             caps_dict = {str(i): c for i, c in enumerate(caps)}
             rows_image.append(buf.getvalue())
             rows_caps.append(json.dumps(caps_dict))
+    # Prior preservation (DreamBooth): the base model's own images of each concept's CLASS under
+    # class-word captions, one class image per concept image (written by gen_prior.py).
+    n_prior = 0
+    if prior_root:
+        for name in names:
+            glb = json.load(open(os.path.join(concepts_root, name, "meta.json")))["glb"]
+            cat = glb.split("/objaverse_glb/")[1].split("/")[0]
+            pimgs = sorted(glob.glob(os.path.join(prior_root, cat, "train", "*.png")))
+            assert pimgs, f"no prior images for class {cat} under {prior_root}"
+            for img_path in pimgs[:n_per[name]]:
+                im = Image.open(img_path).convert("RGB")
+                buf = io.BytesIO(); im.save(buf, format="PNG")
+                caps = t2i_captions(cat.replace("_", " "), k=captions_per_image, rng=rng)
+                rows_image.append(buf.getvalue())
+                rows_caps.append(json.dumps({str(i): c for i, c in enumerate(caps)}))
+                n_prior += 1
     # shuffle rows so concepts interleave
     idx = list(range(len(rows_image))); rng.shuffle(idx)
     rows_image = [rows_image[i] for i in idx]
@@ -59,10 +75,11 @@ def build_ginject_parquet(concepts_root, names, out_dir, captions_per_image=8, s
     os.makedirs(parquet_dir, exist_ok=True)
     pq.write_table(table, os.path.join(parquet_dir, "data.parquet"))
     meta = {"direction": "gen", "names": names, "n_images": len(rows_image),
-            "per_concept": n_per, "parquet_dir": parquet_dir}
+            "per_concept": n_per, "parquet_dir": parquet_dir, "n_prior": n_prior,
+            "prior_root": prior_root}
     with open(os.path.join(out_dir, "build_meta.json"), "w") as f:
         json.dump(meta, f, indent=2)
-    print(f"[gen] {len(rows_image)} images -> {parquet_dir}")
+    print(f"[gen] {len(rows_image)} images ({n_prior} prior) -> {parquet_dir}")
     return meta
 
 
@@ -167,6 +184,8 @@ def main():
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--max_train_imgs", type=int, default=0,
                     help="cap #train images per concept (0=all); for data-size curve")
+    ap.add_argument("--prior_root", default=None,
+                    help="gen only: add class-prior images (prior-preservation baseline)")
     ap.add_argument("--shuffle_names", action="store_true",
                     help="C3 control: bind images to deranged (wrong) names")
     args = ap.parse_args()
@@ -174,7 +193,7 @@ def main():
     if args.direction == "gen":
         build_ginject_parquet(args.concepts_root, args.names, args.out_dir,
                               args.captions_per_image, args.seed,
-                              max_train_imgs=args.max_train_imgs)
+                              max_train_imgs=args.max_train_imgs, prior_root=args.prior_root)
     elif args.direction == "und":
         build_uinject_jsonl(args.concepts_root, args.names, args.out_dir,
                             args.qa_per_image, args.seed,

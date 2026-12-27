@@ -1,0 +1,85 @@
+{
+  "lora_dir": "data/exp/ckpt/dc_g1_C4_r7",
+  "names": [
+    "flommer",
+    "narvle",
+    "dwibble",
+    "yolquin",
+    "morvath",
+    "prenzil",
+    "zhukkel",
+    "clabbin"
+  ],
+  "split": "held",
+  "sides": [
+    "gen"
+  ],
+  "understanding": {},
+  "generation": {
+    "flommer": {
+      "name": "flommer",
+      "n_gen": 16,
+      "top1_hit_rate": 0.4375,
+      "mean_sim_correct": 0.19186249375343323,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.3125
+    },
+    "narvle": {
+      "name": "narvle",
+      "n_gen": 16,
+      "top1_hit_rate": 1.0,
+      "mean_sim_correct": 0.44986262917518616,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.4375
+    },
+    "dwibble": {
+      "name": "dwibble",
+      "n_gen": 16,
+      "top1_hit_rate": 0.125,
+      "mean_sim_correct": 0.0581170916557312,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.25
+    },
+    "yolquin": {
+      "name": "yolquin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.0625,
+      "mean_sim_correct": 0.026703214272856712,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.0625
+    },
+    "morvath": {
+      "name": "morvath",
+      "n_gen": 16,
+      "top1_hit_rate": 0.875,
+      "mean_sim_correct": 0.31971874833106995,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.875
+    },
+    "prenzil": {
+      "name": "prenzil",
+      "n_gen": 16,
+      "top1_hit_rate": 0.625,
+      "mean_sim_correct": 0.2798088490962982,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.3125
+    },
+    "zhukkel": {
+      "name": "zhukkel",
+      "n_gen": 16,
+      "top1_hit_rate": 0.9375,
+      "mean_sim_correct": 0.25561589002609253,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.75
+    },
+    "clabbin": {
+      "name": "clabbin",
+      "n_gen": 16,
+      "top1_hit_rate": 0.125,
+      "mean_sim_correct": 0.04150155186653137,
+      "chance": 0.041666666666666664,
+      "top1_clip": 0.5
+    }
+  },
+  "ablated_blocks": []
+}

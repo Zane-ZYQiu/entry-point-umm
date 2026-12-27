@@ -12,6 +12,8 @@
 # `mlp_moe_gen.gate_proj`. So we enumerate EXACT module names by walking the model and
 # hand them to LoraConfig(target_modules=[...]) (PEFT matches full names exactly).
 
+import re
+
 import torch.nn as nn
 
 # suffix tags identifying each group of Linear projections
@@ -40,7 +42,12 @@ def _is_und_mlp(name):
     return (f".{_UND_MLP_PARENT}." in ("." + name + ".")) and not _is_gen_mlp(name)
 
 
-def get_lora_target_modules(language_model, placement):
+def _layer_index(name):
+    m = re.search(r"layers\.(\d+)\.", name)
+    return int(m.group(1)) if m else None
+
+
+def get_lora_target_modules(language_model, placement, layers=None):
     """Return exact Linear module names inside `language_model` for a placement.
 
     `language_model` is the Qwen2ForCausalLM sub-module that PEFT will wrap, so names
@@ -55,6 +62,12 @@ def get_lora_target_modules(language_model, placement):
         gen_mlp, und_mlp = _is_gen_mlp(name), _is_und_mlp(name)
         if not (gen_attn or und_attn or gen_mlp or und_mlp):
             continue  # skip lm_head, embeddings, etc.
+        if layers is not None:
+            # `layers` = (first, last) inclusive: restrict the adapter to those decoder blocks, so
+            # the trainable prefix can be varied independently of where an objective is read.
+            li = _layer_index(name)
+            if li is None or not (layers[0] <= li <= layers[1]):
+                continue
 
         keep = False
         if placement == "gen":
@@ -100,7 +113,8 @@ _GEN_PATTERN_KEYS = ("q_proj_moe_gen", "k_proj_moe_gen", "v_proj_moe_gen", "o_pr
                      r"mlp_moe_gen\.gate_proj", r"mlp_moe_gen\.up_proj", r"mlp_moe_gen\.down_proj")
 
 
-def build_lora_spec(language_model, placement, rank, alpha, rank_und=None, rank_gen=None):
+def build_lora_spec(language_model, placement, rank, alpha, rank_und=None, rank_gen=None,
+                    layers=None):
     """Return (targets, base_rank, base_alpha, rank_pattern, alpha_pattern).
 
     With rank_und/rank_gen given, `placement` is ignored and the split-rank spec is built; the
@@ -108,18 +122,18 @@ def build_lora_spec(language_model, placement, rank, alpha, rank_und=None, rank_
     scale (alpha/r) is identical across allocations and equal to the uniform runs'.
     """
     if rank_und is None or rank_gen is None:
-        return get_lora_target_modules(language_model, placement), rank, alpha, {}, {}
+        return get_lora_target_modules(language_model, placement, layers), rank, alpha, {}, {}
 
     assert rank_und >= 0 and rank_gen >= 0 and (rank_und + rank_gen) > 0, \
         f"bad allocation r_und={rank_und} r_gen={rank_gen}"
     scale = alpha / rank                      # 2.0 for the paper's r=32 / alpha=64 setting
     if rank_gen == 0:
-        t = get_lora_target_modules(language_model, "und")
+        t = get_lora_target_modules(language_model, "und", layers)
         return t, rank_und, int(scale * rank_und), {}, {}
     if rank_und == 0:
-        t = get_lora_target_modules(language_model, "gen")
+        t = get_lora_target_modules(language_model, "gen", layers)
         return t, rank_gen, int(scale * rank_gen), {}, {}
-    t = get_lora_target_modules(language_model, "both")
+    t = get_lora_target_modules(language_model, "both", layers)
     rp = {k: rank_gen for k in _GEN_PATTERN_KEYS}
     ap = {k: int(scale * rank_gen) for k in _GEN_PATTERN_KEYS}
     return t, rank_und, int(scale * rank_und), rp, ap

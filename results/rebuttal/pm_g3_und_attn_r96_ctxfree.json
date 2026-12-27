@@ -1,0 +1,59 @@
+{
+  "lora_dir": "data/exp/ckpt/pm_g3_und_attn_r96",
+  "names": [
+    "purvlok",
+    "xylophin",
+    "hunterel",
+    "sturvel",
+    "fribbeck",
+    "quimble",
+    "yendral",
+    "lumbrix"
+  ],
+  "split": "held",
+  "chance": 0.125,
+  "prompt": "This is a",
+  "ctxfree_naming": {
+    "purvlok": 0.125,
+    "xylophin": 0.0,
+    "hunterel": 0.375,
+    "sturvel": 0.0,
+    "fribbeck": 1.0,
+    "quimble": 0.0,
+    "yendral": 0.5,
+    "lumbrix": 0.875
+  },
+  "ctxfree_naming_first_token": {
+    "purvlok": 1.0,
+    "xylophin": 0.125,
+    "hunterel": 0.875,
+    "sturvel": 0.0,
+    "fribbeck": 0.125,
+    "quimble": 0.0,
+    "yendral": 0.875,
+    "lumbrix": 0.0
+  },
+  "ctxfree_naming_top5": {
+    "purvlok": 1.0,
+    "xylophin": 0.125,
+    "hunterel": 1.0,
+    "sturvel": 1.0,
+    "fribbeck": 1.0,
+    "quimble": 1.0,
+    "yendral": 1.0,
+    "lumbrix": 1.0
+  },
+  "n_candidates": 8,
+  "scored": [
+    "purvlok",
+    "xylophin",
+    "hunterel",
+    "sturvel",
+    "fribbeck",
+    "quimble",
+    "yendral",
+    "lumbrix"
+  ],
+  "mean": 0.359375,
+  "mean_first_token": 0.375
+}

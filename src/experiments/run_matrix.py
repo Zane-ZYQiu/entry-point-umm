@@ -1075,7 +1075,290 @@ def stage_entry7g(runs, ckpt, res):
     return jobs
 
 
-STAGES = {"main": stage_main, "controls": stage_controls, "capacity": stage_capacity,
+# ---- rebuttal stages (TMLR review, Sept 2026) --------------------------------------------------
+# Every stage below reuses the scale-stage recipe verbatim (480 steps, seed 42, bank_for(g)) so the
+# new rows sit on the same axis as Table 1 / Table 4. Results go to results/rebuttal/.
+REB_GROUPS = [f"g{i}" for i in range(7)]      # narrowed with --groups
+
+
+def c_ctxfree(names, out, lora_dir=None):
+    cmd = [PY, "-m", "src.eval.eval_ctxfree_naming", "--names", *names, "--out", out, "--gpu", "0"]
+    if lora_dir:
+        cmd += ["--lora_dir", lora_dir]
+    return cmd
+
+
+def c_geneval(out, lora_dir=None, n_gen=2):
+    cmd = [PY, "-m", "src.eval.eval_geneval", "--out", out, "--gpu", "0", "--n_gen", str(n_gen)]
+    if lora_dir:
+        cmd += ["--lora_dir", lora_dir]
+    return cmd
+
+
+def _reb_build(jobs, runs, g):
+    names = GROUPS[g]
+    bm = {}
+    for d in ("gen", "und"):
+        bm[d] = f"{runs}/{g}_{d}/build_meta.json"
+        jobs.append(Job(f"build_{g}_{d}", c_build(names, d, f"{runs}/{g}_{d}"), bm[d],
+                        needs_gpu=False))
+    return bm
+
+
+# E5. Parameter-matched carrier comparison. Qwen2.5-7B LoRA cost per unit rank: attention
+# 22,528 (q,k,v,o), MLP 67,584 (gate,up,down) -> MLP r32 (60.5M) is 3x attention r32 (20.2M).
+# attn r96 == ffn r32 in parameters; ffn r11 ~= attn r32.
+CARRIER_PM = [("und_attn_r96", "attn_und", 96), ("und_ffn_r11", "ffn_und", 11)]
+CARRIER_OLD = [("und_attn", "attn_und", 32), ("und_ffn", "ffn_und", 32)]     # s_{g}_* checkpoints
+
+
+def stage_carrier_pm(runs, ckpt, res):
+    jobs = []
+    for g in REB_GROUPS:
+        names, bank = GROUPS[g], bank_for(g)
+        bm = _reb_build(jobs, runs, g)
+        for tag, place, rank in CARRIER_PM:
+            ck = f"{ckpt}/pm_{g}_{tag}"
+            ex = ["--max_steps", "480", "--seed", "42", "--rank", str(rank), "--alpha", str(2 * rank)]
+            jobs.append(Job(f"train_pm_{g}_{tag}", c_train("und", bm["und"], place, ck, extra=ex),
+                            f"{ck}/lora_state.pt", deps=[f"build_{g}_und"]))
+            for side in ("und", "gen"):
+                out = f"{res}/pm_{g}_{tag}_eval_{side}.json"
+                jobs.append(Job(f"eval_pm_{g}_{tag}_{side}",
+                                c_eval(names, side, out, lora_dir=ck, bank=bank), out,
+                                deps=[f"train_pm_{g}_{tag}"]))
+            out = f"{res}/pm_{g}_{tag}_ctxfree.json"
+            jobs.append(Job(f"ctxfree_pm_{g}_{tag}", c_ctxfree(names, out, ck), out,
+                            deps=[f"train_pm_{g}_{tag}"]))
+        # context-free production for the two existing r32 arms, same probe, same names
+        for tag, place, rank in CARRIER_OLD:
+            out = f"{res}/pm_{g}_{tag}_ctxfree.json"
+            jobs.append(Job(f"ctxfree_pm_{g}_{tag}", c_ctxfree(names, out, f"{ckpt}/s_{g}_{tag}"), out))
+    return jobs
+
+
+# E1. Decouple the trainable prefix from the depth at which the anchor is read.
+# All runs: anchor-only (task_weight 0), gen direction, placement `both` restricted to a block range.
+# (tag, lora_layers, anchor_layer)
+DECOUPLE = (
+    # A. readout fixed at 14, trainable prefix shrinks (0-14 is s_{g}_anconly_L14)
+    [(f"A_{a}-14_r14", f"{a}-14", 14) for a in (7, 10, 14)]
+    # B. trainable blocks fixed at 0-10, readout moves deeper (frozen blocks between)
+    + [(f"B_0-10_r{L}", "0-10", L) for L in (14, 21, 27, -1)]
+    # C. fixed-width windows ending at the readout: width 4 and width 1
+    + [(f"C4_r{L}", f"{max(0, L - 3)}-{L}", L) for L in (3, 7, 10, 14, 21, 26)]
+    + [(f"C1_r{L}", f"{L}-{L}", L) for L in (3, 7, 10, 14, 21, 26)]
+)
+
+
+def stage_decouple(runs, ckpt, res):
+    jobs = []
+    for g in REB_GROUPS:
+        names, bank = GROUPS[g], bank_for(g)
+        bm = _reb_build(jobs, runs, g)
+        imgs = f"{runs}/{g}_und/images"
+        for tag, lyr, al in DECOUPLE:
+            ck = f"{ckpt}/dc_{g}_{tag}"
+            ex = ["--max_steps", "480", "--seed", "42", "--anchor_weight", "1.0",
+                  "--anchor_layer", str(al), "--task_weight", "0.0", "--anchor_images", imgs,
+                  "--lora_layers", lyr]
+            jobs.append(Job(f"train_dc_{g}_{tag}", c_train("gen", bm["gen"], "both", ck, extra=ex),
+                            f"{ck}/lora_state.pt", deps=[f"build_{g}_gen", f"build_{g}_und"]))
+            for side in ("und", "gen"):
+                out = f"{res}/dc_{g}_{tag}_eval_{side}.json"
+                jobs.append(Job(f"eval_dc_{g}_{tag}_{side}",
+                                c_eval(names, side, out, lora_dir=ck, bank=bank,
+                                       clip=(side == "gen")),
+                                out, deps=[f"train_dc_{g}_{tag}"]))
+    return jobs
+
+
+# E2. General-ability retention beyond one group, and the flow-step dose-response.
+# (tag, direction, placement, steps, extra)
+FORGET_CONDS = [
+    ("g_all_s640", "gen", "both", 640, []),
+    ("g_all_s960", "gen", "both", 960, []),
+    ("j_all_s640", "joint", "both", 640, []),
+    ("j_all_s960", "joint", "both", 960, []),
+    ("anc_L14_s480", "gen", "both", 480, ["--anchor_weight", "1.0", "--anchor_layer", "14"]),
+]
+
+
+def stage_forget(runs, ckpt, res):
+    jobs = []
+    jobs.append(Job("geneval_base", c_geneval(f"{res}/geneval_base.json"),
+                    f"{res}/geneval_base.json"))
+    for g in REB_GROUPS:
+        bm = _reb_build(jobs, runs, g)
+        imgs = f"{runs}/{g}_und/images"
+        # anchor-only already exists as s_{g}_anconly_L14 (scale stage); score it directly
+        out = f"{res}/geneval_fg_{g}_anconly_L14.json"
+        jobs.append(Job(f"geneval_{g}_anconly_L14",
+                        c_geneval(out, f"{ckpt}/s_{g}_anconly_L14"), out))
+        for tag, d, place, steps, extra in FORGET_CONDS:
+            if g == "g0" and tag in ("g_all_s160", "g_all_s960", "j_all_s640", "g_all_s480"):
+                pass   # g0 checkpoints exist under r_g0_*; re-trained here for one code path
+            ck = f"{ckpt}/fg_{g}_{tag}"
+            ex = ["--max_steps", str(steps), "--seed", "42"] + list(extra)
+            if extra:
+                ex += ["--anchor_images", imgs]
+            deps = [f"build_{g}_gen"] + ([f"build_{g}_und"] if d == "joint" or extra else [])
+            jobs.append(Job(f"train_fg_{g}_{tag}",
+                            c_train(d, bm["gen"], place, ck, extra=ex,
+                                    build_meta_und=bm["und"] if d == "joint" else None),
+                            f"{ck}/lora_state.pt", deps=deps))
+            out = f"{res}/geneval_fg_{g}_{tag}.json"
+            jobs.append(Job(f"geneval_fg_{g}_{tag}", c_geneval(out, ck), out,
+                            deps=[f"train_fg_{g}_{tag}"]))
+    return jobs
+
+
+# E6 (second review). Identity-vs-GenEval checkpoint curves: does the generative route's cost come
+# from overtraining? One run per recipe, adapters saved along the way (LR is constant after warmup,
+# so s<k> is the same run stopped at step k). Every checkpoint gets identity (both sides) and GenEval.
+# (tag, direction, total steps, intermediate saves, extra)
+CURVE_CONDS = [
+    ("g_all", "gen", 960, [160, 320, 480, 640], []),
+    ("j_all", "joint", 960, [320, 640], []),
+    ("anconly_L14", "gen", 480, [160, 320], ["--anchor_weight", "1.0", "--anchor_layer", "14",
+                                            "--task_weight", "0.0"]),
+]
+
+
+def stage_curve(runs, ckpt, res):
+    jobs = []
+    for g in REB_GROUPS:
+        names, bank = GROUPS[g], bank_for(g)
+        bm = _reb_build(jobs, runs, g)
+        imgs = f"{runs}/{g}_und/images"
+        for tag, d, steps, saves, extra in CURVE_CONDS:
+            ck = f"{ckpt}/cv_{g}_{tag}"
+            ex = ["--max_steps", str(steps), "--seed", "42", "--save_at", *map(str, saves)]
+            ex += list(extra) + (["--anchor_images", imgs] if extra else [])
+            deps = [f"build_{g}_gen"] + ([f"build_{g}_und"] if d == "joint" or extra else [])
+            jobs.append(Job(f"train_cv_{g}_{tag}",
+                            c_train(d, bm["gen"], "both", ck, extra=ex,
+                                    build_meta_und=bm["und"] if d == "joint" else None),
+                            f"{ck}/lora_state.pt", deps=deps))
+            for k in saves + [steps]:
+                lora = ck if k == steps else f"{ck}/s{k}"
+                key = f"cv_{g}_{tag}_s{k}"
+                for side in ("gen", "und"):
+                    out = f"{res}/{key}_eval_{side}.json"
+                    jobs.append(Job(f"eval_{key}_{side}",
+                                    c_eval(names, side, out, lora_dir=lora, bank=bank,
+                                           clip=(side == "gen")),
+                                    out, deps=[f"train_cv_{g}_{tag}"]))
+                out = f"{res}/geneval_{key}.json"
+                jobs.append(Job(f"geneval_{key}", c_geneval(out, lora), out,
+                                deps=[f"train_cv_{g}_{tag}"]))
+    return jobs
+
+
+# E7 (third review). Preservation-aware generative baseline: DreamBooth prior preservation. The
+# base model's own class images (gen_prior.py) are mixed 1:1 into the G-inject data under class-word
+# captions; same steps, seed and checkpoint schedule as the curve stage's generation-only recipe.
+PRIOR_SAVES, PRIOR_STEPS = [320, 640], 960
+
+
+def stage_prior(runs, ckpt, res):
+    jobs = []
+    prior_root = os.path.join(REPO, "data", "prior")
+    for g in REB_GROUPS:
+        names, bank = GROUPS[g], bank_for(g)
+        bm = _reb_build(jobs, runs, g)
+        mark = os.path.join(prior_root, "_done_" + "_".join(sorted(names))[:200])
+        jobs.append(Job(f"prior_imgs_{g}",
+                        [PY, "-m", "src.data_build.gen_prior", "--names", *names,
+                         "--out", prior_root, "--n", "60", "--gpu", "0"], mark))
+        bmp = f"{runs}/{g}_gen_prior/build_meta.json"
+        jobs.append(Job(f"build_{g}_gen_prior",
+                        c_build(names, "gen", f"{runs}/{g}_gen_prior") + ["--prior_root", prior_root],
+                        bmp, deps=[f"prior_imgs_{g}"], needs_gpu=False))
+        ck = f"{ckpt}/pp_{g}_g_all"
+        ex = ["--max_steps", str(PRIOR_STEPS), "--seed", "42", "--save_at", *map(str, PRIOR_SAVES)]
+        jobs.append(Job(f"train_pp_{g}", c_train("gen", bmp, "both", ck, extra=ex),
+                        f"{ck}/lora_state.pt", deps=[f"build_{g}_gen_prior"]))
+        for k in PRIOR_SAVES + [PRIOR_STEPS]:
+            lora = ck if k == PRIOR_STEPS else f"{ck}/s{k}"
+            key = f"pp_{g}_g_all_s{k}"
+            for side in ("gen", "und"):
+                out = f"{res}/{key}_eval_{side}.json"
+                jobs.append(Job(f"eval_{key}_{side}",
+                                c_eval(names, side, out, lora_dir=lora, bank=bank,
+                                       clip=(side == "gen")), out, deps=[f"train_pp_{g}"]))
+            out = f"{res}/geneval_{key}.json"
+            jobs.append(Job(f"geneval_{key}", c_geneval(out, lora), out, deps=[f"train_pp_{g}"]))
+    return jobs
+
+
+# E8 (third review). ATTRIBUTE concepts: 8 pseudo-words, each a novel surface pattern rendered on 8
+# objects (data/attr_concepts, src/render/blender_render_attr.py). Same closed-form activation patch
+# and depth sweep as entry7g, scored by eval_attr.py on 4 objects never rendered with any attribute.
+ATTR_ROOT = os.path.join(REPO, "data", "attr_concepts")
+ATTR_WORDS = ["zorvic", "plenth", "quarnel", "vesquin", "trimbel", "glorfen", "nubrisk", "skavet"]
+ATTR_LAYERS = [0, 3, 7, 10, 14, 21, 27, -1]
+ATTR_PLACEBO = [3, 7]
+
+
+def stage_attr(runs, ckpt, res):
+    jobs = []
+    bm = {}
+    for d in ("gen", "und"):
+        bm[d] = f"{runs}/attr_{d}/build_meta.json"
+        cmd = [PY, "-m", "src.data_build.build_datasets", "--concepts_root", ATTR_ROOT,
+               "--names", *ATTR_WORDS, "--direction", d, "--out_dir", f"{runs}/attr_{d}"]
+        jobs.append(Job(f"build_attr_{d}", cmd, bm[d], needs_gpu=False))
+    imgs = f"{runs}/attr_und/images"
+
+    def ev(tag, lora, desc=False):
+        out = f"{res}/attr16_{tag}.json"
+        cmd = [PY, "-m", "src.eval.eval_attr", "--out", out, "--gpu", "0", "--n_gen", "16"]
+        if lora:
+            cmd += ["--lora_dir", lora]
+        if desc:
+            cmd += ["--desc"]
+        jobs.append(Job(f"eval_attr_{tag}", cmd, out,
+                        deps=[f"train_attr_{tag}"] if lora else []))
+
+    ev("base", None)
+    ev("desc", None, desc=True)      # ceiling: the pattern described in real words
+    for layer, shuf in [(l, False) for l in ATTR_LAYERS] + [(l, True) for l in ATTR_PLACEBO]:
+        tag = _entry_tag(layer)[3:] + ("_shuf" if shuf else "")
+        ck = f"{ckpt}/attr_{tag}"
+        ex = ["--max_steps", "-1", "--hidden_init", "address", "--hidden_layer", str(layer),
+              "--anchor_weight", "1.0", "--task_weight", "0.0", "--anchor_layer", str(layer),
+              "--anchor_images", imgs] + (["--hidden_shuffle"] if shuf else [])
+        jobs.append(Job(f"train_attr_{tag}", c_train("gen", bm["gen"], "both", ck,
+                                                     train_mode="hidden", extra=ex),
+                        f"{ck}/hidden_state.pt", deps=["build_attr_gen", "build_attr_und"]))
+        ev(tag, ck)
+    return jobs
+
+
+# E3. Production over the FULL 56-name pool (chance 1/56) instead of the group's 8.
+def stage_prod56(runs, ckpt, res):
+    jobs = []
+    conds = [("base", None)]
+    for g in REB_GROUPS:
+        for tag in ("und_both", "gen_both", "und_attn", "und_ffn", "anconly_L14"):
+            conds.append((f"{g}_{tag}", f"{ckpt}/s_{g}_{tag}"))
+        for tag, _, _ in CARRIER_PM:
+            conds.append((f"{g}_{tag}", f"{ckpt}/pm_{g}_{tag}"))
+    for tag, ck in conds:
+        out = f"{res}/prod56_{tag}.json"
+        # concept images of the trained group only are scored, but the candidate pool is all 56
+        names = ALL_NAMES if ck is None else GROUPS[tag.split("_")[0]]
+        cmd = c_ctxfree(ALL_NAMES, out, ck)
+        cmd += ["--score_names", *names] if ck is not None else []
+        jobs.append(Job(f"prod56_{tag}", cmd, out))
+    return jobs
+
+
+
+STAGES = {"carrier_pm": stage_carrier_pm, "decouple": stage_decouple, "forget": stage_forget,
+          "prod56": stage_prod56, "curve": stage_curve, "prior": stage_prior, "attr": stage_attr,
+          "main": stage_main, "controls": stage_controls, "capacity": stage_capacity,
           "entry7g": stage_entry7g,
           "scale": stage_scale, "finegrained": stage_finegrained,
           "downstream": stage_downstream, "anchor_only": stage_anchor_only,
@@ -1252,6 +1535,12 @@ def main():
     ap.add_argument("--root", default="data/exp")
     ap.add_argument("--group", default="g0", choices=["g0", "g1", "g2"],
                     help="concept group for the capacity stage (g1 is the replication)")
+    ap.add_argument("--groups", default=None,
+                    help="comma list of concept groups for the rebuttal stages (default g0..g6)")
+    ap.add_argument("--only", default=None,
+                    help="regex on job ids: run only matching jobs (others count as external, i.e. "
+                         "done once their output exists), e.g. to submit training and eval as two "
+                         "Slurm arrays chained with --dependency")
     ap.add_argument("--shard", default=None,
                     help="'auto' (derive rank from RANK/hostname) or 'i/N'. Splits the job list "
                          "across the replicas of a multi-node cluster job, which all receive the "
@@ -1271,17 +1560,26 @@ def main():
                         "entry": "entry", "entry7g": "entry7g", "scale": "scale",
                         "finegrained": "finegrained",
                         "anchor_only": "anchor",
-                        "downstream": "downstream"}.get(args.stage, "main"))
+                        "downstream": "downstream",
+                        "carrier_pm": "rebuttal", "decouple": "rebuttal", "forget": "rebuttal",
+                        "prod56": "rebuttal", "curve": "rebuttal", "prior": "rebuttal", "attr": "rebuttal"}.get(args.stage, "main"))
     logdir = os.path.join(REPO, "logs", "exp", args.stage)
     for d in (runs, ckpt, res, logdir):
         os.makedirs(d, exist_ok=True)
 
+    if args.groups:
+        REB_GROUPS[:] = [x for x in args.groups.split(",") if x]
     if args.stage == "capacity":
         jobs = STAGES[args.stage](runs, ckpt, res, group=args.group)
     else:
         jobs = STAGES[args.stage](runs, ckpt, res)
     idx, num = resolve_shard(args.shard) if args.shard else (0, 1)
-    mine = assign_shards(jobs, idx, num)
+    if args.only:
+        import re
+        jobs_sel = [j for j in jobs if re.search(args.only, j.jid)]
+        mine = assign_shards(jobs_sel, idx, num)
+    else:
+        mine = assign_shards(jobs, idx, num)
     import socket
     print(f"[stage {args.stage}] {len(jobs)} jobs, {len(gpus)} GPUs, "
           f"shard {idx}/{num} on {socket.gethostname()}")

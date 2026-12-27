@@ -1,0 +1,59 @@
+{
+  "lora_dir": "data/exp/ckpt/pm_g5_und_attn_r96",
+  "names": [
+    "xanthril",
+    "tarnovyl",
+    "cindwel",
+    "opplenth",
+    "yubbin",
+    "urbeck",
+    "delmorak",
+    "parvish"
+  ],
+  "split": "held",
+  "chance": 0.125,
+  "prompt": "This is a",
+  "ctxfree_naming": {
+    "xanthril": 1.0,
+    "tarnovyl": 0.0,
+    "cindwel": 0.25,
+    "opplenth": 0.375,
+    "yubbin": 0.0,
+    "urbeck": 0.0,
+    "delmorak": 0.5,
+    "parvish": 0.0
+  },
+  "ctxfree_naming_first_token": {
+    "xanthril": 0.25,
+    "tarnovyl": 0.0,
+    "cindwel": 0.375,
+    "opplenth": 0.0,
+    "yubbin": 1.0,
+    "urbeck": 1.0,
+    "delmorak": 0.0,
+    "parvish": 0.0
+  },
+  "ctxfree_naming_top5": {
+    "xanthril": 1.0,
+    "tarnovyl": 0.0,
+    "cindwel": 1.0,
+    "opplenth": 1.0,
+    "yubbin": 1.0,
+    "urbeck": 1.0,
+    "delmorak": 1.0,
+    "parvish": 0.0
+  },
+  "n_candidates": 8,
+  "scored": [
+    "xanthril",
+    "tarnovyl",
+    "cindwel",
+    "opplenth",
+    "yubbin",
+    "urbeck",
+    "delmorak",
+    "parvish"
+  ],
+  "mean": 0.265625,
+  "mean_first_token": 0.328125
+}

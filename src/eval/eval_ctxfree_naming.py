@@ -135,6 +135,10 @@ def main():
     ap.add_argument("--names", nargs="+", required=True)
     ap.add_argument("--lora_dir", default=None)
     ap.add_argument("--split", default="held")
+    ap.add_argument("--score_names", nargs="+", default=None,
+                    help="score only these concepts' images (default: every name in --names); "
+                         "--names stays the candidate pool, so this gives pool-wide production "
+                         "(chance 1/len(names)) for a subset of concepts")
     ap.add_argument("--n_images", type=int, default=8)
     ap.add_argument("--out", required=True)
     ap.add_argument("--gpu", type=int, default=0)
@@ -155,10 +159,12 @@ def main():
     prior = {n: sc.logprobs(n) for n in names}
 
     per_concept, first_only = {}, {}
-    for gold in names:
+    golds = list(args.score_names) if args.score_names else names
+    top5 = {}
+    for gold in golds:
         d = os.path.join(args.concepts_root, gold, args.split)
         imgs = sorted(f for f in os.listdir(d) if f.endswith((".png", ".jpg")))[:args.n_images]
-        hits_full, hits_first, n = 0, 0, 0
+        hits_full, hits_first, hits5, n = 0, 0, 0, 0
         for f in imgs:
             path = os.path.join(d, f)
             pmi_full, pmi_first = {}, {}
@@ -166,17 +172,20 @@ def main():
                 lp = sc.logprobs(cand, path)
                 pmi_full[cand] = float(np.sum(lp) - np.sum(prior[cand]))
                 pmi_first[cand] = float(lp[0] - prior[cand][0])
+            hits5 += int(gold in sorted(pmi_full, key=pmi_full.get, reverse=True)[:5])
             hits_full += int(max(pmi_full, key=pmi_full.get) == gold)
             hits_first += int(max(pmi_first, key=pmi_first.get) == gold)
             n += 1
         per_concept[gold] = hits_full / max(1, n)
         first_only[gold] = hits_first / max(1, n)
+        top5[gold] = hits5 / max(1, n)
         print(f"  [ctxfree] {gold:12s} full={per_concept[gold]:.3f} "
               f"first-token={first_only[gold]:.3f}  (n={n})", flush=True)
 
     out = {"lora_dir": args.lora_dir, "names": names, "split": args.split,
            "chance": 1.0 / len(names), "prompt": PROMPT,
-           "ctxfree_naming": per_concept, "ctxfree_naming_first_token": first_only,
+           "ctxfree_naming": per_concept, "ctxfree_naming_first_token": first_only, "ctxfree_naming_top5": top5,
+           "n_candidates": len(names), "scored": golds,
            "mean": float(np.mean(list(per_concept.values()))),
            "mean_first_token": float(np.mean(list(first_only.values())))}
     os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
