@@ -10,66 +10,85 @@
 <meta property="og:image" content="https://zane-zyqiu.github.io/entry-point-umm/assets/share.jpg">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232457D6'/><path d='M7 20h7l4-8h7' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230B69D4'/><path d='M7 20h7l4-8h7' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/></svg>">
 <style>
 @font-face{font-family:Inter;src:url(assets/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{color-scheme:light;--ink:#1B1F27;--text:#3D4451;--mute:#6B7280;--line:#E6E8EC;--soft:#F7F8FA;--blue:#2457D6}
+:root{color-scheme:light;--ink:#15202B;--text:#3A4652;--mute:#66727D;--line:#DFE5E7;--soft:#F4F7F7;--paper:#E9EDEE;--u:#0B69D4;--g:#F0541E;--gt:#CB3F0E;--tok:#FFC42E}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:#fff;color:var(--text);font:400 16px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
-.w{max-width:940px;margin-inline:auto;padding-inline:20px}
-a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
-img,video{display:block;max-width:100%}
-nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);border-bottom:1px solid var(--line)}
-nav .w{display:flex;gap:28px;height:56px;align-items:center;font-size:14px;font-weight:500}
-nav a{color:var(--mute)}nav a:hover{color:var(--ink);text-decoration:none}nav .r{margin-left:auto}
-header{text-align:center;padding-top:clamp(44px,7vw,76px)}
-h1{color:var(--ink);font-size:clamp(27px,3.9vw,40px);line-height:1.2;letter-spacing:-.025em;font-weight:700;margin:0 auto;max-width:21em;text-wrap:balance}
-.au{margin:24px 0 6px;color:var(--ink);font-weight:500;display:flex;flex-wrap:wrap;justify-content:center;gap:2px 20px}
-sup{color:var(--blue);font-size:.68em;line-height:0;margin-left:1px}
+.w{max-width:1040px;margin-inline:auto;padding-inline:20px}
+a{color:var(--u);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--tok);outline-offset:2px;border-radius:6px}
+img,video{display:block;max-width:100%}p{margin:0 0 14px}
+b,strong{font-weight:600;color:var(--ink)}
+.u{color:var(--u);font-weight:600}.g{color:var(--gt);font-weight:600}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96)}
+nav::after,.track{content:"";display:block;height:6px;background:linear-gradient(var(--u) 50%,var(--g) 50%)}
+nav .w{display:flex;gap:26px;height:54px;align-items:center;font-size:14px;font-weight:500;overflow-x:auto;scrollbar-width:none}
+nav a{color:var(--mute);flex:none;line-height:44px}nav a:hover{color:var(--ink);text-decoration:none}nav .r{margin-left:auto}
+header{text-align:center;background:linear-gradient(var(--paper) calc(100% - 200px),#fff 0);padding-top:clamp(40px,6vw,64px)}
+h1{color:var(--ink);font-size:clamp(27px,3.8vw,40px);line-height:1.2;letter-spacing:-.025em;font-weight:700;margin:0 auto;max-width:21em;text-wrap:balance}
+.au{margin:22px 0 6px;color:var(--ink);font-weight:500;display:flex;flex-wrap:wrap;justify-content:center;gap:2px 20px}
+sup{color:var(--u);font-size:.68em;line-height:0;margin-left:1px}
 .af{margin:0;color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;justify-content:center;gap:0 18px}
-.ve{margin:12px 0 0;font-size:14px;color:var(--mute)}
-.btn{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:24px 0 clamp(32px,5vw,48px)}
-.btn a{display:inline-flex;align-items:center;height:44px;padding:0 22px;border:1px solid #D5D9E0;border-radius:99px;color:var(--ink);font-size:15px;font-weight:500}
-.btn a:hover{border-color:var(--ink);text-decoration:none}
-.btn .p{background:var(--blue);border-color:var(--blue);color:#fff}.btn .p:hover{background:#1C48B8;border-color:#1C48B8}
-video{width:100%;aspect-ratio:16/9;background:#E9EDEE;border-radius:14px;box-shadow:0 0 0 1px var(--line),0 18px 40px -24px rgba(27,31,39,.35)}
-section{padding-top:clamp(56px,8vw,88px)}
-h2{color:var(--ink);font-size:clamp(22px,2.6vw,27px);line-height:1.3;letter-spacing:-.02em;font-weight:650;margin:0 0 14px;text-align:center;text-wrap:balance}
-.lead{max-width:44em;margin:0 auto 30px;text-align:center;text-wrap:pretty}
-.abs{max-width:47em;margin:0 auto}
-.note{color:var(--mute);font-size:13.5px;line-height:1.6;margin:14px auto 0;max-width:52em;text-align:center}
-.grid{display:grid;grid-template-columns:118px repeat(5,minmax(0,1fr));gap:8px 10px;align-items:center;font-size:14px}
-.grid img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;background:var(--soft)}
-.grid b{font-weight:500;color:var(--ink);line-height:1.4}.grid i{font-style:normal;text-align:center;color:var(--mute)}
-.seg{display:flex;width:max-content;margin:6px auto 18px;padding:4px;background:#F0F2F5;border-radius:99px}
+.ve{margin:10px 0 0;font-size:14px;color:var(--mute)}
+.btn{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:22px 0 clamp(28px,4vw,40px)}
+.btn a{display:inline-flex;align-items:center;height:44px;padding:0 22px;border:1px solid #C5CDD1;border-radius:99px;color:var(--ink);background:#fff;font-size:15px;font-weight:500}
+.btn a:hover{border-color:var(--ink);text-decoration:none}.btn .p{background:var(--ink);border-color:var(--ink);color:#fff}.btn .p:hover{background:#2B3B4B}
+video{width:100%;aspect-ratio:16/9;background:#E9EDEE;border-radius:14px;box-shadow:0 0 0 1px #D3DADC,0 22px 44px -26px rgba(21,32,43,.5)}
+section{padding-block:clamp(46px,6.4vw,76px)}.alt{background:var(--soft)}
+h2{color:var(--ink);font-size:clamp(22px,2.7vw,28px);line-height:1.28;letter-spacing:-.021em;font-weight:680;margin:0 0 14px;text-wrap:balance}
+h3{color:var(--ink);font-size:17px;line-height:1.4;letter-spacing:-.01em;font-weight:620;margin:0 0 6px}
+.c{text-align:center}.lead{max-width:47em;margin-bottom:28px;text-wrap:pretty}.c .lead,.c.lead{margin-inline:auto}
+.note{color:var(--mute);font-size:13.5px;line-height:1.6;margin:12px 0 0}
+.find{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px;margin-top:8px}.find p{margin:0}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px;margin-top:36px}.three p{font-size:15px;margin:0}
+.two{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:28px 52px;align-items:center}
+/* protocol */
+.lane{display:grid;grid-template-columns:minmax(0,1fr) 190px minmax(0,1.12fr);gap:0;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin-top:14px}
+.lane h3{font-size:15px;margin-bottom:12px}.pair{display:flex;gap:14px;align-items:center;color:var(--ink);font-size:15px;line-height:1.5}
+.pair img{width:104px;border-radius:8px;flex:none}.pair i{color:var(--mute);font-style:normal}
+.mid{display:grid;grid-template-columns:1fr 84px 1fr;align-items:center;gap:8px;padding-inline:14px;font-size:12.5px;color:var(--mute);text-align:center;line-height:1.4}
+.mid span{height:104px;background:repeating-linear-gradient(90deg,#96A3AD 0 1.7px,transparent 1.7px 3px)}.mid small{grid-column:1/-1;font-size:12.5px}
+.mid u{text-decoration:none;height:0;border-top:3px solid var(--k)}.mid u+span+u{border-top-style:dotted;border-color:var(--e)}
+.opts{display:grid;gap:3px;font-size:14px;color:#87929B}.opts b{color:var(--u)}
+.pair figure{margin:0;text-align:center;font-size:13px;color:var(--mute)}.pair figure img{margin-bottom:4px}
+.objs{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:8px;margin-top:36px}.objs img{border-radius:7px;aspect-ratio:1}.objs figure{margin:0;font-size:11.5px;line-height:1.5;text-align:center;color:var(--mute);overflow:hidden;text-overflow:ellipsis}
+/* pictures */
+.grid{display:grid;grid-template-columns:132px repeat(5,minmax(0,1fr));gap:8px 10px;align-items:center;font-size:14px}
+.grid img,.five img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;background:var(--soft)}
+.grid b{font-weight:500;line-height:1.4}.grid i{font-style:normal;text-align:center;color:var(--mute)}
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;text-align:center;color:var(--mute);font-size:14px}.five img{margin-bottom:6px}
+.seg{display:flex;width:max-content;max-width:100%;margin:14px auto 18px;padding:4px;background:#E3E8EA;border-radius:99px}
 .seg button{font:500 14px/1 Inter,sans-serif;color:var(--mute);background:none;border:0;border-radius:99px;height:40px;padding:0 20px;cursor:pointer}
-.seg button[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(27,31,39,.16)}
-#chart{display:block;width:100%;height:230px;margin-bottom:10px;overflow:visible}
-.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;text-align:center;color:var(--mute);font-size:14px}
-.five img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;background:var(--soft);margin-bottom:6px}
+.seg button[aria-pressed=true]{background:var(--tok);color:var(--ink)}
+svg.ch{display:block;width:100%;overflow:visible}#layers{height:290px}#cost{height:330px}
+.m4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:6px}.m4 h3{margin:0;font-size:15px}.m4 p{font-size:13px;line-height:1.5;color:var(--mute);margin:0 0 8px}.m4>div{border:1px solid var(--line);border-radius:12px;padding:14px 16px 10px;background:#fff}.m4 svg{height:150px}
+.fig{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+/* tables */
+.t{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff}
 table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
-.t{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
-th,td{padding:13px 18px;text-align:right;border-top:1px solid var(--line)}
-thead th{border:0;background:var(--soft);color:var(--ink);font-weight:550;font-size:14px;line-height:1.4}
+th,td{padding:12px 18px;text-align:right;border-top:1px solid var(--line)}
+thead th{border:0;background:var(--soft);color:var(--ink);font-weight:550;font-size:13.5px;line-height:1.4;vertical-align:bottom}
 th:first-child,td:first-child{text-align:left}tbody td:first-child{color:var(--ink)}
-.us td{background:#F1F5FE;color:var(--ink);font-weight:600}
-pre{margin:0;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:20px 22px;overflow-x:auto;font:13px/1.7 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--ink)}
-footer{margin-top:clamp(56px,8vw,88px);border-top:1px solid var(--line);padding-block:24px 44px;color:var(--mute);font-size:13px}
-footer p{margin:0 0 6px}summary{cursor:pointer;padding-block:6px}
-@media(max-width:640px){nav .w{gap:18px}nav .h{display:none}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.grid b{grid-column:1/-1;margin-top:8px}.grid .m,.five .m{display:none}.grid .e{display:none}.five{grid-template-columns:repeat(3,minmax(0,1fr))}th,td{padding:11px 10px;font-size:13.5px}#chart{height:200px}}
+.us td{background:#FFF6DC;color:var(--ink);font-weight:600}td.x{color:var(--gt)}
+.lim{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 48px}.lim p{font-size:15px;margin:0}
+pre{margin:0;background:var(--ink);border-radius:12px;padding:20px 22px;overflow-x:auto;font:13px/1.75 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#E6ECEF}
+footer{padding-block:24px 44px;color:var(--mute);font-size:13px}footer p{margin:0 0 6px}summary{cursor:pointer;padding-block:6px}
+@media(max-width:820px){.two,.find,.lim,.three{grid-template-columns:minmax(0,1fr)}.m4{grid-template-columns:repeat(2,minmax(0,1fr))}.lane{grid-template-columns:minmax(0,1fr);gap:18px}.mid{padding:0}.mid span{height:44px}.objs{grid-template-columns:repeat(6,minmax(0,1fr))}.objs figure:nth-child(n+25){display:none}}
+@media(max-width:640px){nav .w{gap:20px}nav .r{margin-left:0}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.grid b{grid-column:1/-1;margin-top:8px}.grid .m,.five .m,.grid .e{display:none}.five{grid-template-columns:repeat(3,minmax(0,1fr))}th,td{padding:10px 9px;font-size:13px}.seg button{padding:0 15px}.m4{gap:10px}.m4>div{padding:12px}.fig{padding:12px;overflow-x:auto}.fig img[src*=method]{min-width:680px}.pair img{width:92px}.lane{padding:18px 16px}.objs{gap:6px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav><div class="w"><a href="#abstract">Abstract</a><a href="#results">Results</a><a class="h" href="#layer">Entry layer</a><a href="#cite">Citation</a><a class="r" href="https://arxiv.org/abs/2608.17564">Paper</a><a href="https://github.com/Zane-ZYQiu/entry-point-umm">Code</a></div></nav>
+<nav><div class="w"><a href="#overview">Overview</a><a href="#setup">Setup</a><a href="#transfer">Transfer</a><a href="#layer">Entry layer</a><a href="#format">Format</a><a href="#method">Method</a><a href="#cite">Citation</a><a class="r" href="https://arxiv.org/abs/2608.17564">Paper</a><a href="https://github.com/Zane-ZYQiu/entry-point-umm">Code</a></div></nav>
 <header><div class="w">
   <h1>Demystifying Concept Transfer Between Understanding and Generation in Unified Multimodal Models</h1>
   <p class="au"><span>Zongyang Qiu<sup>1</sup></span><span>Yihan Wu<sup>2</sup></span><span>Kaixuan Fan<sup>3</sup></span><span>Bo Li<sup>4</sup></span><span>Hui Xiong<sup>1</sup></span></p>
   <p class="af"><span><sup>1</sup> HKUST (Guangzhou)</span><span><sup>2</sup> Columbia University</span><span><sup>3</sup> MMLab, CUHK</span><span><sup>4</sup> UIUC</span></p>
   <p class="ve">Transactions on Machine Learning Research (TMLR)</p>
-  <div class="btn"><a class="p" href="https://arxiv.org/abs/2608.17564">Paper</a><a href="https://github.com/Zane-ZYQiu/entry-point-umm">Code</a></div>
+  <div class="btn"><a class="p" href="https://arxiv.org/abs/2608.17564">Paper</a><a href="https://github.com/Zane-ZYQiu/entry-point-umm">Code</a><a href="https://github.com/Zane-ZYQiu/entry-point-umm/tree/main/results">Results</a></div>
   <video controls playsinline preload="metadata" poster="assets/poster.jpg">
     <source src="assets/video.mp4" type="video/mp4">
     <track kind="captions" srclang="en" label="English" src="assets/en.vtt" default>
@@ -78,31 +97,96 @@ footer p{margin:0 0 6px}summary{cursor:pointer;padding-block:6px}
   </video>
 </div></header>
 
-<section id="abstract"><div class="w"><h2>Abstract</h2>
-<p class="abs">Unified multimodal models (UMMs) are motivated by the hope that understanding and generation reinforce each other, but controlled ablations repeatedly find that adding a generation objective leaves understanding ability flat. Joint-training studies cannot settle the disagreement: with overlapping supervision, a gain cannot be attributed to the architecture rather than the data. To study concept transfer between the two directions directly, we pair a rendered 3D asset with a pseudo-word screened for absence from the original model’s behavior. We train this connection on either generation or understanding, and measure the model’s knowledge on the untrained one. We find that concepts transfer in both directions. Training on understanding raises the accuracy of retrieving the correct object from the model’s generated images from 3.9% to 36.0%. Training on generation raises four-way name matching from 24.3% to 52.0%, but the model still cannot name the object when no options are given. Whether a concept transfers depends on the layer where it enters the computation shared by both tasks. With all weights frozen, adding a vector that aligns the name with the model’s own representation of the object raises the same retrieval accuracy to 58.4% when added at layer 7 of 28, but leaves it at the base model’s level from layer 14 on. Across the four models we test, this works only when images are encoded by a semantic vision encoder rather than a reconstruction-based one, which supports the hypothesis that the two directions must also share a semantic format. Based on these findings, we train new concepts with an alignment loss at a middle layer and no generation loss. This reaches 80.8% retrieval and 89.8% name matching while general text-to-image ability stays within the noise of the base model, compared with a 34% loss for standard generative training and 7.3% for a prior-preservation baseline.</p>
+<section id="overview"><div class="w">
+<h2>What we found</h2>
+<div class="find">
+<div><h3>Concepts transfer in both directions</h3><p>A model that only learned to <span class="u">name</span> a new object begins to draw it too, and a model that only learned to <span class="g">draw</span> it can pick its name from a list.</p></div>
+<div><h3>The entry layer decides</h3><p>The same concept, added at layer 7 of 28, reaches the drawings. Added at layer 14, it changes nothing.</p></div>
+<div><h3>The two skills also need a shared format</h3><p>Across four models, this works only where images are read by a semantic vision encoder, not as codes for rebuilding pixels.</p></div>
+<div><h3>This gives a cheap way to teach concepts</h3><p>Aligning the name with the object at a middle layer, with no generation loss, teaches the concept and leaves general drawing ability within noise.</p></div>
+</div>
+<h2 style="margin-top:52px">Abstract</h2>
+<p style="margin:0">Unified multimodal models (UMMs) are motivated by the hope that understanding and generation reinforce each other, but controlled ablations repeatedly find that adding a generation objective leaves understanding ability flat. Joint-training studies cannot settle the disagreement: with overlapping supervision, a gain cannot be attributed to the architecture rather than the data. To study concept transfer between the two directions directly, we pair a rendered 3D asset with a pseudo-word screened for absence from the original model’s behavior. We train this connection on either generation or understanding, and measure the model’s knowledge on the untrained one. We find that concepts transfer in both directions. Training on understanding raises the accuracy of retrieving the correct object from the model’s generated images from 3.9% to 36.0%. Training on generation raises four-way name matching from 24.3% to 52.0%, but the model still cannot name the object when no options are given. Whether a concept transfers depends on the layer where it enters the computation shared by both tasks. With all weights frozen, adding a vector that aligns the name with the model’s own representation of the object raises the same retrieval accuracy to 58.4% when added at layer 7 of 28, but leaves it at the base model’s level from layer 14 on. Across the four models we test, this works only when images are encoded by a semantic vision encoder rather than a reconstruction-based one, which supports the hypothesis that the two directions must also share a semantic format. Based on these findings, we train new concepts with an alignment loss at a middle layer and no generation loss. This reaches 80.8% retrieval and 89.8% name matching while general text-to-image ability stays within the noise of the base model, compared with a 34% loss for standard generative training and 7.3% for a prior-preservation baseline.</p>
 </div></section>
 
-<section id="results"><div class="w"><h2>Teaching a model new words</h2>
-<p class="lead">Each made-up name stands for one 3D object. We ask the model for “a photo of a traffle” before and after it learns the word. Neither of the two trained rows ever used a generation loss.</p>
+<section id="setup" class="alt"><div class="w">
+<h2>Teach one direction, test the other</h2>
+<p class="lead">When understanding and generation are trained together, a gain in one could come from either set of data. So we teach each new concept through one direction only and test the direction that was never trained. The model’s shared layers are the only way across.</p>
+<div class="lane" style="--k:var(--g);--e:var(--u)"><div><h3>Train <span class="g">generation</span></h3><div class="pair"><span>“a photo of<br>a plindor”</span><i>→</i><img src="assets/plindor_ref.jpg" alt="Rendered barrel used for training"></div></div>
+<div class="mid"><u></u><span></span><u></u><small>28 shared layers</small></div>
+<div><h3>Test <span class="u">understanding</span></h3><div class="pair"><img src="assets/plindor_held.jpg" alt="Unseen view of the barrel"><div class="opts"><span style="color:var(--ink)">Which name?</span><span>traffle</span><b>plindor</b><span>wuzzle</span><span>snorfin</span></div></div></div></div>
+<div class="lane" style="--k:var(--u);--e:var(--g)"><div><h3>Train <span class="u">understanding</span></h3><div class="pair"><img src="assets/plindor_ref.jpg" alt="Rendered barrel used for training"><i>→</i><span>“this is<br>a plindor”</span></div></div>
+<div class="mid"><u></u><span></span><u></u><small>28 shared layers</small></div>
+<div><h3>Test <span class="g">generation</span>: “a photo of a plindor”</h3><div class="pair"><figure><img src="assets/plindor_base.jpg" alt="The untrained model draws a strange bird">before</figure><figure><img src="assets/plindor_U-inject.jpg" alt="The trained model draws a barrel">after</figure></div></div></div>
+<div class="three">
+<div><h3>Concepts</h3><p>56 objects from Objaverse, each rendered from 60 training and 20 held-out views. Each gets a made-up name that the original model does not react to.</p></div>
+<div><h3>Training</h3><p>BAGEL-7B with LoRA adapters, in seven independent runs of eight concepts. The main comparisons were fixed on the first group and then confirmed on the other six.</p></div>
+<div><h3>Scores</h3><p><b>Name matching:</b> pick the right name out of four. <b>Image retrieval:</b> does the drawing match the right object among 24, judged by DINOv2?</p></div>
+</div>
+<div class="objs" id="objs"></div>
+<p class="note">36 of the 56 objects with their made-up names.</p>
+</div></section>
+
+<section id="transfer"><div class="w">
+<h2>Concepts cross over, but the two directions differ</h2>
+<p class="lead">Every picture answers “a photo of a …” for a name the original model has never seen. Training on understanding alone is enough to change what the model draws.</p>
 <div class="grid" id="grid"></div>
-<p class="note">Selected examples, unedited. The table covers all 56 concepts.</p>
-<div class="t" style="margin-top:36px"><table>
-<thead><tr><th>Training</th><th>Name matching<br>(4 options)</th><th>Image retrieval<br>(24 objects)</th></tr></thead>
-<tbody><tr><td>None (BAGEL)</td><td>24.3%</td><td>3.9%</td></tr>
-<tr><td>Generation only</td><td>52.0%</td><td>65.3%</td></tr>
-<tr><td>Understanding only</td><td>98.9%</td><td>36.0%</td></tr>
-<tr class="us"><td>Alignment at layer 14 (ours)</td><td>89.8%</td><td>80.8%</td></tr></tbody></table></div>
-<p class="note">General text-to-image ability (GenEval, three groups) drops by 2.4% with ours, which is within noise, 7.3% with prior preservation, and 34.1% with standard generative training.</p>
+<p class="note">Selected examples, unedited. The table below covers all 56 concepts.</p>
+<div class="t" style="margin-top:34px"><table>
+<thead><tr><th>Training</th><th>Name matching<br>(4 options)</th><th>Naming, no options<br>(ranked among 56)</th><th>Image retrieval<br>(24 objects)</th></tr></thead>
+<tbody><tr><td>None (BAGEL)</td><td>24.3%</td><td>3.1%</td><td>3.9%</td></tr>
+<tr><td>Generation only</td><td>52.0%</td><td class="x">1.3%</td><td>65.3%</td></tr>
+<tr><td>Understanding only</td><td>98.9%</td><td>51.8%</td><td>36.0%</td></tr>
+<tr class="us"><td>Alignment at layer 14 (ours)</td><td>89.8%</td><td class="x">1.8%</td><td>80.8%</td></tr></tbody></table></div>
+<p style="margin:22px 0 0;max-width:52em">Recognizing a name is not the same as producing it. After generation training the model matches names well above chance, yet with the options removed it is at chance (1.8%). Only training that includes a language loss teaches the model to say the name. Our method shares this limit.</p>
 </div></section>
 
-<section id="layer"><div class="w"><h2>The layer where a concept enters decides</h2>
-<p class="lead">Here nothing is trained. We add one vector that aligns the name with the model’s own representation of the object, at a single layer. Early layers work. From layer 14 on, the model draws what it drew before.</p>
-<svg id="chart" role="img" aria-label="Image retrieval accuracy by entry layer: 32% at layer 0, 53% at 3, 58% at 7, 37% at 10, and 3 to 5% from layer 14 to 27. The base model is at 3.9%."></svg>
+<section id="layer" class="alt"><div class="w">
+<h2>Where the concept enters decides whether it transfers</h2>
+<p class="lead">We tie each name to the model’s own representation of the object at one layer, in two ways. In the <span class="u">edit</span>, every weight is frozen and we add a single vector. In <span class="g">training</span>, a small adapter learns the same alignment. Both work in the early to middle layers and fade with depth, as fewer shared layers remain to use the concept.</p>
+<svg class="ch" id="layers" role="img" aria-label="Image retrieval by entry layer. Frozen edit: 32% at layer 0, 53% at 3, 58% at 7, 37% at 10, about 4% from 14 on. Training: 60% at layer 3, 77% at 7, 80% at 10, 81% at 14, 35% at 21, 27% at 24, 20% at 26, 12% at 27."></svg>
 <div class="seg" id="seg"><button type="button" data-l="3">Layer 3</button><button type="button" data-l="7">Layer 7</button><button type="button" data-l="14">Layer 14</button></div>
 <div class="five" id="five"></div>
+<p class="note c">What the frozen model draws when the vector is added at the chosen layer. At layer 14 the edit no longer reaches the drawing.</p>
+<div class="two" style="margin-top:56px">
+<div class="fig"><img src="assets/probe.webp" alt="Scatter plot of 36 configurations: probe score against transfer, correlation 0.68, with an arrow showing that a perfect probe score leaves transfer unchanged"></div>
+<div><h3>A good probe score is not the cause</h3><p>We can measure how well a name’s hidden state points to its object. Across 36 trained configurations, this score predicts transfer (ρ = 0.68).</p><p style="margin:0">But when we push the score to a perfect 1.0 at the last layer, transfer does not improve. The concept has to be aligned early enough for the remaining layers to use it.</p></div>
+</div></div></section>
+
+<section id="format"><div class="w">
+<h2>Sharing layers is not enough</h2>
+<p class="lead">We repeated the frozen edit on four unified models. It works in the two that read images with a semantic vision encoder. In the two that read images as reconstruction codes, no layer rises clearly above the untouched model, although the same edit works there when it points to a real word.</p>
+<div class="m4" id="m4"></div>
+<p class="note">Image retrieval by relative depth of the edit. Dashed line: the untouched model.</p>
+<div class="two" style="margin-top:44px"><div><h3>A test inside one model</h3><p style="margin:0">Janus-Pro has both kinds of image path. With everything else fixed, a concept read through the semantic path transfers, and the same concept read through the reconstruction path stays near the untouched model. This supports the hypothesis that both directions must represent the concept in a common semantic format where it enters.</p></div>
+<div class="t"><table><thead><tr><th>Janus-Pro, image read through</th><th>Image retrieval</th></tr></thead><tbody><tr><td>Semantic path (SigLIP)</td><td>58.3%</td></tr><tr><td>Reconstruction path (VQ)</td><td>5.2 to 8.3%</td></tr><tr><td>Untouched model</td><td>5.2%</td></tr></tbody></table></div></div>
 </div></section>
 
-<section id="cite"><div class="w"><h2>Citation</h2>
+<section id="method" class="alt"><div class="w">
+<h2>Mid-stack Semantic Anchoring</h2>
+<p class="lead">The findings suggest a simple recipe. Read each object’s average state at layer 14 once. Then train only layers 0 to 14 so that the name’s state moves to its own object and away from the others. No image is ever generated during training.</p>
+<div class="fig"><img src="assets/method.webp" alt="Method: object images pass through frozen layers 0 to 14 to give an address; the name passes through the same layers, which are trained, and is pulled to its address and pushed from other concepts"></div>
+<div class="two" style="margin-top:44px"><div><svg class="ch" id="cost" role="img" aria-label="Image retrieval against loss of general ability for four recipes. Ours reaches 80% at 2.4% loss, joint training 76% at 5.8%, prior preservation 61% at 7.3%, standard generative training 80% at 34.1%."></svg></div>
+<div><h3>New concepts without forgetting old skills</h3><p>Standard generative training learns the objects but loses 34.1% of its general text-to-image ability, measured with GenEval. Prior preservation, the common fix, reduces the loss to 7.3% and learns less.</p><p style="margin:0">Ours reaches the same retrieval as standard training at a loss of 2.4%, which is within noise. Each step processes about 80 text tokens.</p><p class="note">Three groups of eight concepts. Each line follows one recipe as training continues.</p></div></div>
+</div></section>
+
+<section><div class="w">
+<h2>What the results do not show</h2>
+<div class="lim">
+<div><h3>Object or category</h3><p>Each retrieval set has one object per category, so drawing the right kind of object earns part of the score. Tests with two objects of the same category put this part at up to about 0.18 for generative training and 0.05 for ours.</p></div>
+<div><h3>Automatic scoring</h3><p>Drawings are judged by DINOv2 and CLIP, which agree closely. We did not run a human study.</p></div>
+<div><h3>Encoder type across models</h3><p>The four models also differ in size and backbone. The Janus-Pro test holds these fixed, but training one model twice, once with each encoder, is still to be done.</p></div>
+<div><h3>Number of concepts</h3><p>Each run teaches eight concepts. How the entry layer behaves with hundreds at once is open.</p></div>
+</div></div></section>
+
+<section class="alt" id="cite"><div class="w">
+<h2>Code and data</h2>
+<p class="lead" style="margin-bottom:16px">The repository has the rendering, training and evaluation code, the edits for all four models, and every raw result. The paper’s tables can be recomputed without a GPU:</p>
+<pre>git clone https://github.com/Zane-ZYQiu/entry-point-umm &amp;&amp; cd entry-point-umm
+python -m src.eval.aggregate_scale       # main results on 56 concepts
+python -m src.eval.aggregate_entry7g     # frozen edit, layer by layer
+python -m src.eval.aggregate_entry_arch  # the other three models</pre>
+<h2 style="margin-top:48px">Citation</h2>
 <pre>@article{qiu2026entrypoint,
   title         = {Demystifying Concept Transfer Between Understanding and Generation in
                    Unified Multimodal Models},
@@ -114,23 +198,39 @@ footer p{margin:0 0 6px}summary{cursor:pointer;padding-block:6px}
   primaryClass  = {cs.CV}
 }</pre></div></section>
 
+<div class="track"></div>
 <footer><div class="w"><p>The video is narrated by a synthetic voice (Qwen3-TTS).</p>
-<details><summary>3D model credits</summary><p>Objects from Objaverse (Sketchfab), rendered by us. <a href="https://sketchfab.com/3d-models/axe-lowpoly-8657793385c14feba16726c0313db4a8">Axe LowPoly</a> by solid3DDD, CC BY; <a href="https://sketchfab.com/3d-models/pineapple-from-poly-by-google-17f7e41a66af4603b47ec9f485e3bb8b">Pineapple from Poly by Google</a> by IronEqual, CC BY; <a href="https://sketchfab.com/3d-models/tue-23-jul-2019-174348-03c5cc9626e1456eb247ea7dcca8e133">Tue, 23 Jul 2019 17:43:48</a> by newfields-3dprinting, CC BY; <a href="https://sketchfab.com/3d-models/barrel-textured-eb700168ef994b96bc7865febae8c2ab">Barrel Textured</a> by fwjacob24, CC BY; <a href="https://sketchfab.com/3d-models/military-tactical-backpack-9fa2da2c42234b58896e8d23393cac24">Military Tactical Backpack</a> by Liam3D, CC BY; <a href="https://sketchfab.com/3d-models/personal-mug-with-logocrest-922cd7d18c6748d49fe651ded8a04cf4">Personal Mug With Logo/Crest</a> by spencertodd, CC BY; <a href="https://sketchfab.com/3d-models/brown-mushroom-357416df2f5740a183e26c8b4c74a55c">Brown Mushroom</a> by debbyuclan, CC BY; <a href="https://sketchfab.com/3d-models/geochelone-carbonaria-0bc47e68d77243efa50a22b881970626">Geochelone carbonaria</a> by The Smithsonian Institution, CC0; <a href="https://sketchfab.com/3d-models/b52-3ca2f507a0a749799e16a4eee12e456c">B52</a> by manilov.ap, CC BY; <a href="https://sketchfab.com/3d-models/h225-stormworks-creation-d20a3de366a444468ce0e7abd7117e3e">H225 Stormworks creation</a> by Wolvv, CC BY; <a href="https://sketchfab.com/3d-models/owl-f2dd0ea334df4eac831ca2c457853210">Owl</a> by FieryShade, CC BY; <a href="https://sketchfab.com/3d-models/fotogrametria-reloj-f4ff238459a34795a088e3cd4ceb762a">Fotogrametría Reloj</a> by laripreibisch, CC BY; <a href="https://sketchfab.com/3d-models/binoculara-8a3f1ff2c1c14f74915222454eba92b9">BinocularA</a> by BotondBencsik, CC BY; <a href="https://sketchfab.com/3d-models/war-hammer-texture-1b32c678cb9e4d14805e48e77891c459">War Hammer (Texture)</a> by Jen S Abbott, CC BY; <a href="https://sketchfab.com/3d-models/violao-ead85ab8ade140249ac6393267079596">Violão</a> by victorgabriel, CC BY; <a href="https://sketchfab.com/3d-models/crown-bdeedbaad80e41f19d6a50b17cbe7051">Crown</a> by Akshat, CC BY; <a href="https://sketchfab.com/3d-models/fockewulf-2ae974bf45a3436c9d2a6d5e4bdca385">Fockewulf</a> by AnirudhRao, CC BY; <a href="https://sketchfab.com/3d-models/ikea-516c67bde08140dd8f26404047fdc5cf">ドキドキしながら始めて行ったIKEAで買った目覚まし時計</a> by ShadowAssetsStore, CC BY; <a href="https://sketchfab.com/3d-models/mirage-tank-295d60432e3e4e269412002f4c316f9b">Mirage Tank</a> by 🅳🅴🆅🅷🆄🅱, CC BY; <a href="https://sketchfab.com/3d-models/banana-model-1787fb8e12f14318899702ae6c502de5">Banana model</a> by LukeDale65, CC BY; <a href="https://sketchfab.com/3d-models/jedi-lute-lowpoly-1ca95881f2d14421803246cd9b7c9a1d">Jedi Lute LowPoly</a> by Tatiana Sumarokova, CC BY; <a href="https://sketchfab.com/3d-models/barrel-341eecd25e7f4914a6d321e71e5629af">Barrel</a> by Maria Stashko, CC BY; <a href="https://sketchfab.com/3d-models/binoculars-final-885f1fe05f924bd995a89cfc3b6fe8a9">Binoculars Final</a> by lydiavonebers, CC BY; <a href="https://sketchfab.com/3d-models/birdcage-2241ea5594de44a5b4f97daf97f70b53">Birdcage</a> by emelyarules, CC BY; <a href="https://sketchfab.com/3d-models/cowboy-boots-0bf75a6aaa9c42b1bb565cb12679cc6d">Cowboy boots</a> by Joe Roechow, CC BY; <a href="https://sketchfab.com/3d-models/chandelier-kinklink-chaindelier-9c02ef66b6ad41889b324bba06805c93">Chandelier &amp; Kinklink / Chaindelier</a> by Peardian, CC BY; <a href="https://sketchfab.com/3d-models/ukulele-58874dc37c2e46088cfc1c0601c7e4a1">Ukulele</a> by haichau2412, CC BY; <a href="https://sketchfab.com/3d-models/rusty-sledgehammer-5bdc836016a3444ea140b34d47fee024">Rusty sledgehammer</a> by Rivaldragon, CC BY; <a href="https://sketchfab.com/3d-models/extra-credit-behnke-lauren-31242184-93ad19db34bc49a0b7acc24e7a5a22fd">Extra Credit Behnke Lauren 31242184</a> by laurenbehnke, CC BY; <a href="https://sketchfab.com/3d-models/pointyshroom-0bbf336a2cb2467bb34608e6b38ef3ff">PointyShroom</a> by IdinhaEVolta, CC BY; <a href="https://sketchfab.com/3d-models/pineapple-scan-1c77bd376c0940cab3ec72b037a6fc46">Pineapple Scan</a> by Franco Pizzani, CC BY; <a href="https://sketchfab.com/3d-models/scissors-by-evolvegames-001d8f96a18a49f2922d371afcca315e">Scissors by EvolveGames</a> by Evolve_Games, CC BY; <a href="https://sketchfab.com/3d-models/assessment-2-intro-organic-modelling-strawberry-36aca88f62ef4b60ade3ee360947fd53">Assessment 2-Intro Organic Modelling-Strawberry</a> by emmashanks, CC BY; <a href="https://sketchfab.com/3d-models/wed-30-oct-2019-164103-57766f8721f24d368e531768349a5487">Wed, 30 Oct 2019 16:41:03</a> by newfields-3dprinting, CC BY; <a href="https://sketchfab.com/3d-models/turtle-161e0529cd064993984fe5eee42105dc">Turtle</a> by 1674143, CC BY; <a href="https://sketchfab.com/3d-models/umbrella-40d7491a077a4b4caa91794844f8d0b5">Umbrella</a> by TahirNilin, CC BY.</p></details></div></footer>
+<details><summary>3D model credits</summary><p>Objects from Objaverse (Sketchfab), rendered by us. <a href="https://sketchfab.com/3d-models/axe-lowpoly-8657793385c14feba16726c0313db4a8">Axe LowPoly</a> by solid3DDD, CC BY; <a href="https://sketchfab.com/3d-models/pineapple-from-poly-by-google-17f7e41a66af4603b47ec9f485e3bb8b">Pineapple from Poly by Google</a> by IronEqual, CC BY; <a href="https://sketchfab.com/3d-models/tue-23-jul-2019-174348-03c5cc9626e1456eb247ea7dcca8e133">Tue, 23 Jul 2019 17:43:48</a> by newfields-3dprinting, CC BY; <a href="https://sketchfab.com/3d-models/barrel-textured-eb700168ef994b96bc7865febae8c2ab">Barrel Textured</a> by fwjacob24, CC BY; <a href="https://sketchfab.com/3d-models/military-tactical-backpack-9fa2da2c42234b58896e8d23393cac24">Military Tactical Backpack</a> by Liam3D, CC BY; <a href="https://sketchfab.com/3d-models/personal-mug-with-logocrest-922cd7d18c6748d49fe651ded8a04cf4">Personal Mug With Logo/Crest</a> by spencertodd, CC BY; <a href="https://sketchfab.com/3d-models/brown-mushroom-357416df2f5740a183e26c8b4c74a55c">Brown Mushroom</a> by debbyuclan, CC BY; <a href="https://sketchfab.com/3d-models/geochelone-carbonaria-0bc47e68d77243efa50a22b881970626">Geochelone carbonaria</a> by The Smithsonian Institution, CC0; <a href="https://sketchfab.com/3d-models/b52-3ca2f507a0a749799e16a4eee12e456c">B52</a> by manilov.ap, CC BY; <a href="https://sketchfab.com/3d-models/h225-stormworks-creation-d20a3de366a444468ce0e7abd7117e3e">H225 Stormworks creation</a> by Wolvv, CC BY; <a href="https://sketchfab.com/3d-models/owl-f2dd0ea334df4eac831ca2c457853210">Owl</a> by FieryShade, CC BY; <a href="https://sketchfab.com/3d-models/fotogrametria-reloj-f4ff238459a34795a088e3cd4ceb762a">Fotogrametría Reloj</a> by laripreibisch, CC BY; <a href="https://sketchfab.com/3d-models/binoculara-8a3f1ff2c1c14f74915222454eba92b9">BinocularA</a> by BotondBencsik, CC BY; <a href="https://sketchfab.com/3d-models/war-hammer-texture-1b32c678cb9e4d14805e48e77891c459">War Hammer (Texture)</a> by Jen S Abbott, CC BY; <a href="https://sketchfab.com/3d-models/violao-ead85ab8ade140249ac6393267079596">Violão</a> by victorgabriel, CC BY; <a href="https://sketchfab.com/3d-models/crown-bdeedbaad80e41f19d6a50b17cbe7051">Crown</a> by Akshat, CC BY; <a href="https://sketchfab.com/3d-models/fockewulf-2ae974bf45a3436c9d2a6d5e4bdca385">Fockewulf</a> by AnirudhRao, CC BY; <a href="https://sketchfab.com/3d-models/ikea-516c67bde08140dd8f26404047fdc5cf">ドキドキしながら始めて行ったIKEAで買った目覚まし時計</a> by ShadowAssetsStore, CC BY; <a href="https://sketchfab.com/3d-models/mirage-tank-295d60432e3e4e269412002f4c316f9b">Mirage Tank</a> by 🅳🅴🆅🅷🆄🅱, CC BY; <a href="https://sketchfab.com/3d-models/banana-model-1787fb8e12f14318899702ae6c502de5">Banana model</a> by LukeDale65, CC BY; <a href="https://sketchfab.com/3d-models/jedi-lute-lowpoly-1ca95881f2d14421803246cd9b7c9a1d">Jedi Lute LowPoly</a> by Tatiana Sumarokova, CC BY; <a href="https://sketchfab.com/3d-models/barrel-341eecd25e7f4914a6d321e71e5629af">Barrel</a> by Maria Stashko, CC BY; <a href="https://sketchfab.com/3d-models/binoculars-final-885f1fe05f924bd995a89cfc3b6fe8a9">Binoculars Final</a> by lydiavonebers, CC BY; <a href="https://sketchfab.com/3d-models/birdcage-2241ea5594de44a5b4f97daf97f70b53">Birdcage</a> by emelyarules, CC BY; <a href="https://sketchfab.com/3d-models/cowboy-boots-0bf75a6aaa9c42b1bb565cb12679cc6d">Cowboy boots</a> by Joe Roechow, CC BY; <a href="https://sketchfab.com/3d-models/chandelier-kinklink-chaindelier-9c02ef66b6ad41889b324bba06805c93">Chandelier &amp; Kinklink / Chaindelier</a> by Peardian, CC BY; <a href="https://sketchfab.com/3d-models/ukulele-58874dc37c2e46088cfc1c0601c7e4a1">Ukulele</a> by haichau2412, CC BY; <a href="https://sketchfab.com/3d-models/rusty-sledgehammer-5bdc836016a3444ea140b34d47fee024">Rusty sledgehammer</a> by Rivaldragon, CC BY; <a href="https://sketchfab.com/3d-models/heirloom-violin-051c3db9337c412e947887477a28bb27">Heirloom Violin</a> by Queen Rose, CC BY; <a href="https://sketchfab.com/3d-models/pointyshroom-0bbf336a2cb2467bb34608e6b38ef3ff">PointyShroom</a> by IdinhaEVolta, CC BY; <a href="https://sketchfab.com/3d-models/pineapple-scan-1c77bd376c0940cab3ec72b037a6fc46">Pineapple Scan</a> by Franco Pizzani, CC BY; <a href="https://sketchfab.com/3d-models/scissors-by-evolvegames-001d8f96a18a49f2922d371afcca315e">Scissors by EvolveGames</a> by Evolve_Games, CC BY; <a href="https://sketchfab.com/3d-models/assessment-2-intro-organic-modelling-strawberry-36aca88f62ef4b60ade3ee360947fd53">Assessment 2-Intro Organic Modelling-Strawberry</a> by emmashanks, CC BY; <a href="https://sketchfab.com/3d-models/wed-30-oct-2019-164103-57766f8721f24d368e531768349a5487">Wed, 30 Oct 2019 16:41:03</a> by newfields-3dprinting, CC BY; <a href="https://sketchfab.com/3d-models/ilya-muromets-c6c08606ed24421f82c465eda33bb6ee">Ilya Muromets</a> by manilov.ap, CC BY; <a href="https://sketchfab.com/3d-models/umbrella-40d7491a077a4b4caa91794844f8d0b5">Umbrella</a> by TahirNilin, CC BY. The method figure also shows <a href="https://sketchfab.com/3d-models/cement-elephant-95cac75020974c0a92d35bbd8c0ed0e7">Cement Elephant</a> by ஜCIHIRISஜ.</p></details></div></footer>
 <script>
 {
 const $=i=>document.getElementById(i),W=['traffle','plindor','flommer','prenzil','snorfin'],m=i=>i>2?' class="m"':'';
-$('grid').innerHTML=[['ref','Object'],['base','Before'],['U-inject','Understanding only'],['anchor_at14','Ours']].map(([k,t])=>`<b>${t}</b>`+W.map((w,i)=>`<img${m(i)} src="assets/${w}_${k}.jpg" alt="${w}: ${t}">`).join('')).join('')+'<b class="e"></b>'+W.map((w,i)=>`<i${m(i)}>${w}</i>`).join('');
-const D=[[0,32.3],[3,52.8],[7,58.4],[10,36.6],[14,4],[17,4.7],[21,3.3],[24,3.8],[27,3.9]],c=$('chart');let cur=7;
-const draw=()=>{const w=c.clientWidth,h=c.clientHeight,l=44,r=14,t=22,b=44,X=v=>l+v/27*(w-l-r),Y=v=>h-b-v/65*(h-t-b),T=(x,y,s,a='middle',f='#6B7280',q=400)=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" font-size="13" font-weight="${q}">${s}</text>`;
- c.innerHTML=[0,20,40,60].map(v=>`<path d="M${l} ${Y(v)}H${w-r}" stroke="#ECEEF1"/>`+T(l-10,Y(v)+4,v+'%','end')).join('')
- +`<path d="M${l} ${Y(3.9)}H${w-r}" stroke="#9AA1AC" stroke-dasharray="3 4"/>`+T(w-r,Y(3.9)-14,'base model, 3.9%','end')
- +`<path d="M${D.map(([a,v])=>X(a)+' '+Y(v)).join('L')}" fill="none" stroke="#2457D6" stroke-width="2.25" stroke-linejoin="round"/>`
- +D.map(([a,v])=>`<circle cx="${X(a)}" cy="${Y(v)}" r="${a===cur?6.5:4}" fill="${a===cur?'#2457D6':'#fff'}" stroke="#2457D6" stroke-width="2"/>`+T(X(a),h-b+20,a,'middle',a===cur?'#1B1F27':'#6B7280',a===cur?600:400)+(a===cur?T(X(a),Y(v)-14,v.toFixed(1)+'%','middle','#1B1F27',600):'')).join('')
- +T(l+(w-l-r)/2,h-4,'Layer where the vector is added (of 28)')};
-const show=l=>{cur=l;draw();document.querySelectorAll('#seg button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.l===l));
+const U='#0B69D4',G='#F0541E',K='#15202B',M='#66727D',T=(x,y,s,a='middle',f=M,q=400,z=13)=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${f}" font-size="${z}" font-weight="${q}">${s}</text>`;
+$('objs').innerHTML=["snorfin", "vekkle", "zabbin", "plindor", "traffle", "wuzzle", "flommer", "yolquin", "morvath", "prenzil", "zhukkel", "gwelter", "jimbrel", "krupnar", "nabbeth", "oxbelly", "purvlok", "xylophin", "hunterel", "quimble", "yendral", "lumbrix", "hazzent", "ruvnash", "zorbeck", "warblent", "xanthril", "tarnovyl", "glimshaw", "urbeck", "brulmet", "vondrel", "ebbinox", "quenzel", "roskin", "wexanth"].map((n,i)=>`<figure><img loading="lazy" src="assets/obj_${i}.jpg" alt="Object named ${n}">${n}</figure>`).join('');
+$('grid').innerHTML=[['ref','Object'],['base','Before'],['G-inject','Generation only'],['U-inject','Understanding only'],['anchor_at14','Ours']].map(([k,t])=>`<b>${t}</b>`+W.map((w,i)=>`<img${m(i)} src="assets/${w}_${k}.jpg" alt="${w}: ${t}">`).join('')).join('')+'<b class="e"></b>'+W.map((w,i)=>`<i${m(i)}>${w}</i>`).join('');
+const E=[[0,32.3],[3,52.8],[7,58.4],[10,36.6],[14,4],[17,4.7],[21,3.3],[24,3.8],[27,3.9]],A=[[3,60.2],[7,76.9],[10,80],[14,80.8],[21,35.2],[24,27.1],[26,20.2],[27,11.5]];let cur=7;
+const line=(D,X,Y,c,w=2.5)=>`<path d="M${D.map(([a,v])=>X(a)+' '+Y(v)).join('L')}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"/>`;
+const layers=()=>{const c=$('layers'),w=c.clientWidth,h=c.clientHeight,l=44,r=16,t=18,b=66,X=v=>l+v/27*(w-l-r),Y=v=>h-b-v/90*(h-t-b),yy=h-b+18,s=w<560;
+ c.innerHTML=[0,20,40,60,80].map(v=>`<path d="M${l} ${Y(v)}H${w-r}" stroke="#DDE3E5"/>`+T(l-10,Y(v)+4,v+'%','end')).join('')
+ +`<path d="M${l} ${Y(3.9)}H${w-r}" stroke="#87939C" stroke-dasharray="3 4" stroke-width="1.4"/>`+line(A,X,Y,G)+line(E,X,Y,U)+A.map(([a,v])=>`<circle cx="${X(a)}" cy="${Y(v)}" r="4" fill="#fff" stroke="${G}" stroke-width="2.2"/>`).join('')
+ +E.map(([a,v])=>`<circle cx="${X(a)}" cy="${Y(v)}" r="${a===cur?7.5:4}" fill="${a===cur?'#FFC42E':'#fff'}" stroke="${a===cur?K:U}" stroke-width="2.2"/>`+(a===cur?T(X(a),Y(v)-15,v.toFixed(1)+'%','middle',K,600):'')).join('')
+ +T(X(15),Y(83),'training','start','#CB3F0E',600,14)+T(X(10.6),Y(41),'frozen edit','start',U,600,14)+T(X(0)+2,Y(3.9)-9,s?'untouched: 3.9%':'untouched model: 3.9%','start')
+ +`<path d="M${l-14} ${yy-3}H${w-r+14}" stroke="${U}" stroke-width="6"/><path d="M${l-14} ${yy+3}H${w-r+14}" stroke="${G}" stroke-width="6"/>`
+ +[...Array(28).keys()].map(i=>`<circle cx="${X(i)}" cy="${yy}" r="${i===cur?8:s?3.6:5.2}" fill="${i===cur?'#FFC42E':'#fff'}" stroke="${K}" stroke-width="${s?1.6:2.4}"/>`).join('')
+ +[0,3,7,10,14,17,21,24,27].map(i=>T(X(i),yy+25,i,'middle',i===cur?K:M,i===cur?650:400)).join('')+T(l+(w-l-r)/2,h-3,'Layer where the concept enters')};
+const R=[['Ours',[[.4,79.7],[1,80.2],[2.4,80.2]],'#E0A100',3],['Joint training',[[1.2,44.3],[5.7,62.5],[5.8,76.3]],U,2.2],['Prior preservation',[[1.2,19.8],[5.5,39.8],[7.3,60.9]],M,2.2],['Standard generative',[[10.4,18.8],[14,34.6],[21.5,60.4],[38,71.1],[34.1,79.9]],G,2.2]];
+const cost=()=>{const c=$('cost'),w=c.clientWidth,h=c.clientHeight,l=44,r=14,t=26,b=46,X=v=>l+v/40*(w-l-r),Y=v=>h-b-v/90*(h-t-b);
+ c.innerHTML=[0,20,40,60,80].map(v=>`<path d="M${l} ${Y(v)}H${w-r}" stroke="#DDE3E5"/>`+T(l-10,Y(v)+4,v+'%','end')).join('')+[0,10,20,30,40].map(v=>T(X(v),h-b+20,v+'%')).join('')
+ +R.map(([n,D,k,s])=>line(D,X,Y,k,s)+D.map(([a,v],i)=>`<circle cx="${X(a)}" cy="${Y(v)}" r="${i===D.length-1?5.5:3}" fill="${k}"/>`).join('')).join('')
+ +T(X(2.4)+2,Y(80.2)-13,'ours','middle','#8A6300',650,14)+T(X(5.8)+11,Y(76.3)+5,'joint training','start',U,550)+T(X(7.3)+9,Y(60.9)+19,w<420?'prior pres.':'prior preservation','start',M,550)+T(w-r,Y(79.9)-13,'standard generative','end','#CB3F0E',550)
+ +T(l+(w-l-r)/2,h-4,'Loss of general text-to-image ability')+T(l-34,12,'Image retrieval','start')};
+const Z=[['BAGEL','semantic encoder',28,3.6,[[0,32.3],[3,52.8],[7,58.4],[10,36.6],[14,4],[17,4.7],[21,3.3],[24,3.8],[26,3.7]],1],['Janus-Pro','semantic encoder',24,5.2,[[0,34.4],[2,58.3],[3,42.7],[5,28.1],[8,14.6],[12,13.5],[16,9.4],[20,6.2]],1],['Omni-Diffusion','reconstruction codes',28,25,[[0,0],[2,25],[3,0],[7,16.7],[10,8.3],[14,25],[21,8.3],[24,8.3]],0],['Lumina-DiMOO','reconstruction codes',32,10.4,[[0,9.4],[3,4.2],[4,1],[8,9.4],[11,7.3],[16,12.5],[24,16.7],[27,10.4]],0]];
+$('m4').innerHTML=Z.map((z,i)=>`<div><h3>${z[0]}</h3><p>${z[1]}</p><svg class="ch" id="z${i}" role="img" aria-label="${z[0]}: best layer ${Math.max(...z[4].map(d=>d[1]))}%, untouched model ${z[3]}%"></svg></div>`).join('');
+const small=()=>Z.forEach(([n,,L,base,D,ok],i)=>{const c=$('z'+i),w=c.clientWidth,h=c.clientHeight,l=32,X=v=>l+(v+1)/L*(w-l-4),Y=v=>h-22-v/62*(h-32);
+ c.innerHTML=[0,30,60].map(v=>`<path d="M${l} ${Y(v)}H${w}" stroke="#E4E9EB"/>`+T(l-6,Y(v)+4,v+(v===60?'%':''),'end',M,400,11.5)).join('')+`<path d="M${l} ${Y(base)}H${w}" stroke="#87939C" stroke-dasharray="3 4" stroke-width="1.5"/>`+line(D,X,Y,ok?U:'#A3AEB6',2.4)+T(l,h-4,'first layer','start',M,400,11.5)+T(w,h-4,'last','end',M,400,11.5)});
+const show=l=>{cur=l;layers();document.querySelectorAll('#seg button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.l===l));
  $('five').innerHTML=W.map((w,i)=>`<div${m(i)}><img src="assets/${w}_patch_at_L${l}.jpg" alt="${w}, vector added at layer ${l}">${w}</div>`).join('')};
 $('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.l)});
-show(7);const ro=new ResizeObserver(draw);ro.observe(c);
+show(7);const all=()=>{layers();cost();small()};const ro=new ResizeObserver(all);ro.observe($('layers'));
 addEventListener('load',()=>W.forEach(w=>[3,14].forEach(k=>{new Image().src=`assets/${w}_patch_at_L${k}.jpg`})));
 }
 </script>
